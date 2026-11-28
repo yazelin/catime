@@ -3130,5 +3130,43 @@
       "color_palette": "Retro Faded Tones"
     },
     "comment_id": 7237864375
+  },
+  {
+    "avoid_list": [
+      "深夜美術館與博物館特展",
+      "老街美食與市集攤販",
+      "全息擴增實境AR投影",
+      "鼠尾草綠與象牙白配色",
+      "深紅天鵝絨與暗綠對比",
+      "正午硬光日照與銳利陰影",
+      "用嘴銜起物品或觸控筆",
+      "伸出前爪輕拍撥弄食物或落葉",
+      "維多利亞黑色鑄鐵雕花欄杆",
+      "服裝多視角展示面板構圖",
+      "星雲星塵與宇宙輝光特效",
+      "金箔質感與象牙描金裝飾"
+    ],
+    "story": "花店老闆受邀參與屋頂綠化實驗後，鈴鈴便愛上了這片在太陽能板庇護下的秘密夜花園。深夜裡，她頂著蓬鬆如雲朵的白毛與微翹的耳尖毛，小心翼翼地避開滴水的水管，專注地觀察植物葉片上閃爍著藍青色微光的露珠，連身上的鈴鐺都安靜了下來。",
+    "inspiration": "澳洲西雪梨一項為期一年的屋頂實驗證實，在319片太陽能板下方種植14,000株植物，能透過植物蒸散作用有效降溫並大幅提升太陽能發電效率。",
+    "comment_id": 7244176039,
+    "character": "lingling",
+    "idea": "採用銀河星空攝影風格與極簡留白負空間構圖，畫面主體為戴著粉紅蝴蝶結鈴鐺項圈的純白長毛貓鈴鈴，她正蹲在屋頂太陽能板下的夜間生態實驗花園裡，好奇地低頭嗅聞一株剛噴灑完水霧、葉片上凝結著晶瑩水珠且帶有天然生物微光的夜光苔蘚與藍螢光菇。整體畫面籠罩在冷色調的藍青色夜幕與深邃銀河下，展現真實生態攝影的細膩水珠濕膚肌理。",
+    "number": 3672,
+    "news_inspiration": [
+      "英國劍橋大學研究團隊透過基因分析，成功破解全球最長壽陸生動物、194歲巨龜強納森體內高達287種有助於修復DNA與抑制癌症的抗衰老基因秘密。",
+      "美國科羅拉多州拉克絲珀附近的25號州際公路啟用北美最大野生動物天橋10個月後，成功讓當地車輛與野生動物的碰撞事故大幅減少了91%。",
+      "澳洲西雪梨一項為期一年的屋頂實驗證實，在319片太陽能板下方種植14,000株植物，能透過植物蒸散作用有效降溫並大幅提升太陽能發電效率。",
+      "經過長達十年的基層棲地復育，阿根廷大查科地區的自動相機近日睽違39年首度捕捉到野生大食蟻獸重返家園的珍貴身影。"
+    ],
+    "title": "星夜屋頂的藍光微旅",
+    "character_name": "鈴鈴",
+    "prompt": "Candid astrophotography and wildlife macro-inspired night shot, captured with a 24mm f/1.4 wide-angle lens, long-exposure night-sky clarity, subtle film grain, and crisp natural lighting. Under a dark night sky with a vivid Milky Way arching across a dense starfield in deep cosmic blues and purples, a minimalist negative space composition places the small subject off-center in calm, uncluttered framing with expansive breathing room. Beneath angled rooftop solar panels in an experimental night garden, Lingling—an extremely fluffy, pure white (#FFFFFF) Ragdoll-like longhair cat with voluminous cloud-like fur, an enormous feathery white plume tail, pale pink (#FFB6C1) nose and inner ears, huge round sapphire-blue (#0F52BA) eyes, and a pink (#FF69B4) ribbon bow collar with a centered, clearly visible small golden (#FFD700) bell—crouches carefully beside dripping irrigation tubes. She leans her small round furry face down to curiously sniff glowing moss and blue bioluminescent mushrooms freshly misted with water. Glistening beads of water droplets cling to the dewy plant surfaces and wet organic textures with reflective micro-highlights and a fresh wet sheen. Illuminated by the deep blue-green radiance and phosphorescent bioluminescent lighting of the living organisms, the scene features cool blue-teal color grading, icy undertones, and a serene atmosphere. In the corner, clean white digital camera timestamp text reads '2026-11-28 18:54 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "style_picks": {
+      "art_style": "Astrophotography",
+      "composition": "Negative Space Composition",
+      "lighting": "Bioluminescence",
+      "texture": "Water Droplets on Skin",
+      "color_palette": "Cool Tones (Blue / Teal)"
+    }
   }
 ]
