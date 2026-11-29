@@ -34792,5 +34792,18 @@
     "number": 3674,
     "model": "gpt-image-2 (codex-image-service / $imagegen)",
     "character_name": "船長"
+  },
+  {
+    "status": "success",
+    "is_seasonal": true,
+    "season": "autumn",
+    "inspiration": "original",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "number": 3675,
+    "timestamp": "2026-11-29 17:46 UTC",
+    "character_name": "麻糬",
+    "character": "mochi",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-11/cat_2026-11-29_1746_UTC.webp",
+    "title": "靛夜炭火旁的胖麻糬"
   }
 ]
