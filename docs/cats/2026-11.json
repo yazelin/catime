@@ -3168,5 +3168,36 @@
       "texture": "Water Droplets on Skin",
       "color_palette": "Cool Tones (Blue / Teal)"
     }
+  },
+  {
+    "story": "寒冷的平安夜裡，老鐘錶匠在布拉格工坊裡趕修最後一座座鐘，四足白貓跳上工作台，循著機油味好奇地嗅探散落的銀白齒輪。牠在寶藍色絨布墊上打滾、伸展，又趴在放大鏡旁緊盯著轉動的發條，彷彿在為每一聲滴答計時。玻璃球殼外的暖光穿透蕾絲鏤空雕花，將這對跨物種搭檔的溫馨瞬間永久封存。",
+    "number": 3673,
+    "prompt": "Whimsical digital illustration in a cohesive multi-panel character montage layout, comic-style cells showcasing a four-legged white cat in several expressive poses inside a transparent glass Christmas bauble diorama of a historic Prague Old Town clockmaker's workshop on Christmas Eve. Across the grid panels, the fluffy white cat crouches low on a sapphire-blue velvet workbench pad to intensely sniff and gently nudge tiny silver watch gears with its nose, stretches and rolls playfully, and peers intently next to a magnifying glass at spinning clockwork mainsprings alongside an elderly clockmaker repairing a mantel clock. The glass bauble shell features delicate lace openwork texture with fine translucent filigree, floral cutout patterns, and elegant scalloped edges. Dramatic backlighting with glowing rim light outlines the cat's fur and silhouette edges, casting a warm magical glow through the perforated lace shell with cinematic reflections. Rich royal-blue dominance with silvery white highlights and fine gold accents creates a cool regal jewel-toned luxury palette. An antique brass clock dial or engraved workshop plaque clearly displays the timestamp '2026-11-29 00:34 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "深夜美術館與博物館特展",
+      "老街美食與市集攤販",
+      "全息擴增實境AR投影",
+      "鼠尾草綠與象牙白配色",
+      "深紅天鵝絨與暗綠對比",
+      "正午硬光日照與銳利陰影",
+      "用嘴銜起物品或觸控筆",
+      "伸出前爪輕拍撥弄食物或落葉",
+      "維多利亞黑色鑄鐵雕花欄杆",
+      "服裝多視角展示面板構圖",
+      "星雲星塵與宇宙輝光特效",
+      "金箔質感與象牙描金裝飾"
+    ],
+    "idea": "多格角色拼貼構圖，呈現一隻四足白貓在布拉格老城區鐘錶維修工坊內，正伏低身子專注嗅聞並用鼻尖輕推齒輪零件的聖誕裝飾球微縮模型。整體以寶藍、銀白與細緻描金為主色調，搭配蕾絲鏤空質感球殼與柔和背光輪廓光，勾勒出貓咪與老鐘錶匠並肩工作的生動神態。",
+    "comment_id": 7248251789,
+    "news_inspiration": [],
+    "inspiration": "original",
+    "style_picks": {
+      "art_style": "Christmas Ornament Diorama",
+      "composition": "Multi-Panel Character Montage",
+      "lighting": "Backlighting / Rim Light",
+      "texture": "Lace Openwork Texture",
+      "color_palette": "Sapphire Blue, Silver and Gold"
+    },
+    "title": "琉璃球裡的鐘錶夜"
   }
 ]
