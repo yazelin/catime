@@ -1269,6 +1269,26 @@
       "zh": "星砂亮片禮服人像",
       "en": "Stardust Sequin Gown Portrait",
       "prompt": "stardust sequin gown portrait, glittering star-flecked evening dress, flowing sparkles of light, dreamy glamorous atmosphere"
+    },
+    {
+      "zh": "異形投影概念靜物",
+      "en": "Mismatched Shadow Conceptual Still Life",
+      "prompt": "mismatched shadow conceptual still life, a single everyday object on a plain seamless surface casting a shadow of an entirely different shape, hard directional light, clean minimalist set, witty visual metaphor, crisp studio photography"
+    },
+    {
+      "zh": "秋日豐收時尚插畫",
+      "en": "Autumn Harvest Fashion Illustration",
+      "prompt": "autumn harvest fashion illustration, elegant figure in layered fall attire surrounded by pumpkins, wheat sheaves, ripe fruit and falling leaves, loose expressive linework with warm washes, cozy seasonal editorial charm"
+    },
+    {
+      "zh": "童話公主半寫實插畫",
+      "en": "Semi-Realistic Fairytale Princess Illustration",
+      "prompt": "semi-realistic fairytale princess illustration, softly rendered storybook heroine in a voluminous ball gown and delicate tiara, smooth painterly skin and luminous eyes, enchanted castle or garden backdrop, sparkling magical romantic atmosphere"
+    },
+    {
+      "zh": "森林精靈寫實人像",
+      "en": "Photoreal Woodland Elf Portrait",
+      "prompt": "photoreal woodland elf portrait, ethereal fairy-like figure with pointed ears and a floral crown among forest or orchard trees, sheer nature-toned gown, sun backlight glowing through leaves and hair, lifelike skin detail, enchanted fantasy photography"
     }
   ],
   "composition": [
@@ -1531,6 +1551,11 @@
       "zh": "月洞圓窗背景構圖",
       "en": "Moon Gate Backdrop Composition",
       "prompt": "subject framed by a circular moon gate window, round opening as backdrop, classical Chinese garden architecture, symmetrical centered framing"
+    },
+    {
+      "zh": "樹枝棲坐構圖",
+      "en": "Perched-on-a-Branch Composition",
+      "prompt": "subject perched sitting on a tree branch, limb sweeping across the frame as a natural seat, legs dangling, foliage framing around the figure, slightly low viewing angle, airy elevated storybook framing"
     }
   ],
   "lighting": [
@@ -2207,6 +2232,16 @@
       "zh": "祖母綠星光",
       "en": "Emerald and Starlight Glow",
       "prompt": "deep emerald green palette, shimmering starlight highlights, jewel-toned richness, luminous sparkling accents"
+    },
+    {
+      "zh": "柿橙青瓷綠象牙白",
+      "en": "Persimmon Orange, Celadon Green and Ivory",
+      "prompt": "persimmon orange, celadon green and ivory palette, ripe warm orange accents against soft grey-green celadon, creamy ivory ground, gentle autumnal oriental harmony"
+    },
+    {
+      "zh": "全白同色調",
+      "en": "Tonal White-on-White",
+      "prompt": "tonal white-on-white palette, layered shades of pure white, cream and pale pearl grey, form defined only by subtle shadow and texture, serene pristine minimalism"
     }
   ]
 }
