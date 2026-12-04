@@ -34876,5 +34876,18 @@
     "number": 3682,
     "character": "momo",
     "status": "success"
+  },
+  {
+    "timestamp": "2026-12-04 16:57 UTC",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-04_1657_UTC.webp",
+    "season": "winter",
+    "is_seasonal": true,
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "inspiration": "original",
+    "number": 3683,
+    "character": "captain",
+    "character_name": "船長",
+    "title": "風雪燈塔下的守望",
+    "status": "success"
   }
 ]

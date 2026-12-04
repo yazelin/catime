@@ -148,5 +148,45 @@
     "character": "momo",
     "prompt": "Dreamy digital oil painting and multi-panel character montage with comic-style cells in a cohesive collage layout, depicting Momo, a sleek, slender solid-black #0A0A0A Bombay-style shorthair cat with satin-sheen fur, athletic proportions, long prominent white whiskers, a single small gold hoop earring #FFD700 on the mid-ear edge of the LEFT ear ONLY (viewer perspective), a tiny natural white locket tuft #FFFFFF on the ventral chest as the sole white marking, a single dark-grey #696969 ring near the slight upward-curled tail tip, and large luminous golden-amber #D4A017 eyes, with no collar or clothing. Across the panels on a winter night inside a museum restoration studio, Momo perches on a vivid crimson velvet cushion overlooking a workbench, playfully pawing at open Renaissance art reproductions from the Louvre and crisp geometric Origami paper sculptures with sharp angular folds, and squinting proudly as a restorer's hand gently scratches beneath the chin. Surrounded by muted sage-green antique book covers and folded paper accents, the scene features soft painterly brush strokes, mixed impasto and smooth transitions, desaturated moody shadows, and warm orange flickering candlelight and fireplace glow reflecting in the golden-amber eyes with ethereal light bokeh. The date and time '2026-12-04 07:52 UTC' is neatly inscribed in gold calligraphy on a sage-green archival label in the corner. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
     "number": 3682
+  },
+  {
+    "season": "winter",
+    "comment_id": 7418431594,
+    "style_picks": {
+      "art_style": "Frosted Paper-Glass",
+      "composition": "Mucha Arched Frame Composition",
+      "lighting": "Backlighting / Rim Light",
+      "texture": "Lace Openwork Texture",
+      "color_palette": "Orange and Violet Complementary"
+    },
+    "news_inspiration": [
+      "日本東京的傳統工藝博物館近日推出結合擴增實境技術的江戶切子玻璃展覽，吸引大批年輕遊客體驗傳統美學與現代科技的融合。",
+      "英國倫敦的邱園（Kew Gardens）植物學家宣布成功在溫室中培育出極度瀕危的稀有蘭花品種，為全球植物保育工作寫下重要里程碑。",
+      "澳洲雪梨港在初夏週末舉辦年度水上帆船嘉年華，數百艘色彩繽紛的帆船齊聚海灣，展現當地獨特的海洋休閒文化。",
+      "加拿大溫哥華的一家社區圖書館推出了「借閱種子」計畫，鼓勵市民在冬季為來年春天做準備並推廣都市永續園藝。"
+    ],
+    "idea": "採用霧面紙玻璃風格與穆夏式拱框構圖，描繪身披迷你航海外套、戴著深色眼罩與褪色紅頭巾的壯碩棕黑虎斑貓船長，四足穩健地蹲踞在暴風雪中的漁港燈塔高處欄杆旁，用厚實的白手套前爪為瑟縮在牠身側的小流浪貓擋住紛飛雪花，畫面融合蕾絲鏤空冰霜質感與強烈的橘紫互補色背光輪廓光。",
+    "prompt": "Translucent frosted glass-paper style illustration in a symmetrical Art Nouveau Mucha-style arched frame composition against a clean white background, enclosing a large, stocky, muscular four-legged brown classic tabby cat with bold black stripes, a scruffy untidy coarse coat, a distinctive forehead M-mark, a prominent V-shaped notch on its left ear, a thick sturdy tail, a white chest bib, and four white mitten paws. The cat's left eye is permanently concealed by a natural dark brown pigmented fur patch with no straps or fabric eye patch, while its single right eye shines piercing emerald green. Wearing a loosely tied faded red bandana and draped in a small winter maritime coat over its shoulders, the cat crouches solidly on all fours beside a high fishing harbor lighthouse railing during a winter blizzard, shielding a shivering stray kitten huddled against its side with its sturdy white mitten forepaw and winter coat. The ornamental rounded arch and decorative border halo blend delicate lace openwork frost textures, floral cutout patterns, and translucent filigree with scalloped edges. Dramatic backlighting creates glowing silhouette rim light along the cats and swirling snowflakes, rendered in a striking orange and violet complementary color palette with vivid warm orange light contrasting against deep purple shadows. The text '2026-12-04 16:57 UTC' is clearly inscribed within the Art Nouveau border. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "story": "凜冬暴風雪席捲漁港碼頭，壯碩的船長披著迷你航海外套踏上燈塔高台巡視水域。儘管冷風呼嘯，牠依然沉穩地用厚實毛軀與外套為身旁發抖的小貓築起避風港，翠綠右眼在橘紫霞光中堅定守護著整座港口。",
+    "is_seasonal": true,
+    "inspiration": "original",
+    "number": 3683,
+    "character": "captain",
+    "character_name": "船長",
+    "title": "風雪燈塔下的守望",
+    "avoid_list": [
+      "純白長毛貓鈴鈴",
+      "四足貓伏低身軀嗅聞輕推",
+      "東京夜間點燈祭典",
+      "靛藍冷色調夜景",
+      "生物發光與水下焦散光",
+      "棉花糖般蓬鬆毛髮質感",
+      "粉紅蝴蝶結與小金鈴項圈",
+      "三花貓專注凝視奇幻物體",
+      "日系底片攝影與膠片顆粒",
+      "復古懷舊與老舊場域",
+      "藍寶石大圓眼特寫",
+      "微縮模型與玻璃球造景"
+    ]
   }
 ]
