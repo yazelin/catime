@@ -221,5 +221,41 @@
     "prompt": "Candid neo-Chinese studio photograph in black and white monochrome with selective color accents on the cat, shot on 50mm lens, f/2.0, shallow depth of field, subtle film grain. On a florist studio workbench, an extremely fluffy pure white #FFFFFF longhair cat with voluminous cloud-like fur and an enormous feathery plume tail clumsily bats with both front paws at a giant puffy inflatable PVC butterfly ornament with a high-gloss balloon-like surface. The cat has a small round face, huge round sapphire-blue #0F52BA eyes, pale pink #FFB6C1 nose and inner ears, and wears a pink #FF69B4 ribbon bow collar with a small golden #FFD700 bell clearly visible and centered beneath the bow knot. Directly behind them, an opened translucent oiled-paper parasol forms a ribbed circular halo frame against layered sheer silk gauze drapes and a misty ink-wash studio backdrop. Strong backlighting pierces through the silk gauze, creating bright silver-white rim light and glowing silhouette edges along the cat's ear tufts, fluffy tail, and the air-filled tension of the glossy PVC butterfly wings, with high contrast, rich tonal range, and soft diffused studio shadows. A small printed studio exhibition card on the workbench corner clearly displays the text '2026-12-04 20:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
     "title": "紗影驚蝶",
     "news_inspiration": []
+  },
+  {
+    "title": "琥珀大廳的抽籤客",
+    "inspiration": "美國華盛頓特區將於今日舉行 2026 年國際足總世界盃最終分組抽籤儀式，全球球迷正屏息以待各國強權的對戰組合揭曉。",
+    "news_inspiration": [
+      "日本東京的年度冬季燈飾盛會於本週末正式點亮街頭，數百萬顆節能 LED 燈將表參道與丸之內打造成夢幻的冬季仙境。",
+      "美國華盛頓特區將於今日舉行 2026 年國際足總世界盃最終分組抽籤儀式，全球球迷正屏息以待各國強權的對戰組合揭曉。",
+      "法國巴黎聖母院在完成歷史性修復工程並重新開放迎賓滿兩週年之際，於今日舉辦特別的古典音樂會與文化導覽活動慶祝重生。",
+      "澳洲雪梨的塔龍加動物園宣布一隻稀有的樹袋鼠寶寶健康誕生並首次公開亮相，為當地的野生動物保育計畫帶來振奮人心的好消息。"
+    ],
+    "style_picks": {
+      "art_style": "GTA Style",
+      "composition": "Forced Perspective Reach",
+      "lighting": "Soft Diffused Natural Light",
+      "texture": "Marble",
+      "color_palette": "Warm Tones (Amber / Autumn)"
+    },
+    "number": 3685,
+    "prompt": "Bold cel-shaded illustration in Grand Theft Auto art style with thick sharp ink outlines, saturated colors, and urban attitude. A tabby cat lies on a long table inside a grand classical marble hall in Washington D.C. during a World Cup final draw rehearsal, nudging open a plastic World Cup draw ball containing a small paper slip with its nose. Dynamic confrontational framing with forced perspective composition and exaggerated foreshortening as the cat thrusts one front paw straight toward the viewer with splayed paw pads, engaging the camera directly. In the background, amused security guards and photographers watch beside towering classical columns and a polished marble podium with natural vein patterns and a cool smooth finish. A digital broadcast monitor or event banner in the hall clearly displays the English text '2026-12-04 23:53 UTC'. Illuminated by soft diffused natural light from an overcast sky streaming into the high-ceilinged hall, creating even illumination with gentle tones and no harsh shadows, enhanced by warm amber color grading and an autumn palette of golden yellows, burnt orange, and cozy nostalgic warmth. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "idea": "採用粗獷銳利線條與高飽和美式插畫質感的GTA風格，描繪一隻虎斑貓趴在華盛頓特區古典大理石大廳的長桌上，正用鼻子頂開一顆世界盃抽籤塑膠球。畫面採強制透視構圖，貓咪將一隻前腿筆直向前伸向鏡頭並張開肉墊，整座挑高建築在琥珀與秋日暖色調的自然漫射光中顯得格外戲劇化。",
+    "story": "在2026年世界盃最終分組抽籤儀式的彩排現場，這隻虎斑貓趁著工作人員轉身時溜上了大理石講台。牠對決定各國命運的紙條毫無興趣，只顧著用鼻尖推滾桌上的塑膠抽籤球，並對著鏡頭伸出前腿宣示主權。大廳裡的保安與攝影師全被這場突如其來的「貓咪抽籤」逗得哭笑不得。",
+    "avoid_list": [
+      "半透明油紙傘圓形背景框",
+      "黑白單色搭配局部重點色彩",
+      "強烈背光勾勒銀白輪廓光",
+      "雙眼放大兩倍的圓潤大眼",
+      "用前爪撥弄物品的動作",
+      "半透明薄紗濾鏡與光影",
+      "搖曳燭光投射溫暖光影",
+      "暴風雪夜景與飄落雪花",
+      "水下焦散光波紋光影",
+      "棉花糖般蓬鬆白色長毛",
+      "幾何與色票邊框作品集構圖",
+      "拱形裝飾邊框與對稱構圖"
+    ],
+    "comment_id": 7427667915
   }
 ]
