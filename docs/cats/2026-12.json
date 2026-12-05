@@ -427,5 +427,46 @@
     "inspiration": "在阿拉伯聯合大公國阿布達比舉行的本季F1賽車最終站排位賽中，法國車手伊薩克·哈賈爾（Isack Hadjar）奪得個人職業生涯首座F1桿位。",
     "story": "排位賽夜裡突如其來的沙漠雷雨讓維修區一陣忙碌，剛奪下桿位的車隊技師們正忙著核對數據。趁著大夥不注意，這隻常駐車庫的流浪貓溜進了堆滿羽絨保暖衣的休息間，對著地上滑動的零件展開激烈追逐。在閃電劈開夜幕的瞬間，鏡子裡的牠彷彿正與另一個平行時空的自己賽跑，為這場歷史性的勝利添上一筆俏皮的註腳。",
     "number": 3690
+  },
+  {
+    "character": "lingling",
+    "number": 3691,
+    "inspiration": "original",
+    "is_seasonal": true,
+    "season": "winter",
+    "character_name": "鈴鈴",
+    "news_inspiration": [
+      "美國紐約時報廣場出現溫馨一幕，一名女子買下巨型廣告看板版面，公開致敬剛退休的卡車司機父親數十年來的辛勞，感人畫面在網路上引發熱烈迴響。",
+      "科學家在坦尚尼亞等東非地區的生態調查中，新發現了多達 940 種新物種，其中包含一種以電影虛構王國命名、體色呈現紫粉相間的「瓦干達」魚類。",
+      "越南胡志明市正在舉辦第六屆「胡志明市旅遊週」，結合文化、美食與馬拉松等運動觀光活動，吸引大批國內外遊客共襄盛舉。",
+      "英國曼徹斯特的惠特沃斯美術館（The Whitworth）正式推出《威廉·莫里斯：共同天堂》特展，透過經典工藝設計作品探討永續消費與美好未來的願景。"
+    ],
+    "prompt": "Fashion editorial photography, full-body vertical portrait, entire figure centered in a tall frame, 50mm lens, f/2.8, soft diffused natural light under an overcast winter sky with even illumination and no harsh shadows. An extremely fluffy pure white longhair cat with voluminous cloud-like fur, huge round sapphire-blue eyes, pale pink nose and inner ears, and an enormous feathery white plume tail, wearing only a pink ribbon bow collar with a small golden bell centered beneath the bow knot, mid-leap playful pose chasing dried flower petals through fresh snow. Behind and around the cat are round fluffy paw prints in the snow and outdoor geometric crystalline planters with flat triangular metallic facets in warm coral pink and deep Prussian blue. Crisp natural film grain, shallow depth of field, candid editorial composition with an engraved metallic plaque on a foreground planter clearly displaying '2026-12-05 20:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "橘紫互補色調",
+      "半透明充氣PVC物件",
+      "工作台與桌面場景",
+      "低頭嗅聞物品",
+      "前爪撥弄或推物",
+      "麵包店與可頌",
+      "美術館與展櫃",
+      "黑光螢光與紫色陰影",
+      "薄透紗網與絲紗材質",
+      "幾何線框透明疊加",
+      "背光銀白輪廓光",
+      "黑白單色局部重點色",
+      "新藝術與拱框裝飾"
+    ],
+    "title": "雪地裡的紅蝴蝶結",
+    "comment_id": 7444837831,
+    "idea": "時尚編輯攝影，全身居中直幅構圖，自然漫射光灑落在一座雪覆的戶外幾何雕塑花園。寶石藍眼的蓬鬆白貓鈴鈴戴著聖誕紅蝴蝶結鈴鐺項圈，正在低多邊形切面的珊瑚粉與普魯士藍金屬花器之間跳躍穿梭，蓬鬆的白毛與毛茸茸的雪地腳印在清冷冬日裡顯得格外醒目。",
+    "story": "冬日初雪覆蓋了街角的現代花藝雕塑花園，花店老闆剛將幾座低多邊形設計的幾何花器搬到戶外。鈴鈴脖上的聖誕紅蝴蝶結隨著她蹦跳的步伐叮鈴作響，她好奇地追逐著被風吹落的乾燥花瓣，在潔白雪地上踩出一串圓滾滾的蓬鬆腳印，完全忘了寒冷。",
+    "style_picks": {
+      "art_style": "Fashion Editorial",
+      "composition": "Full-Body Vertical Portrait",
+      "lighting": "Soft Diffused Natural Light",
+      "texture": "Low Poly",
+      "color_palette": "Coral Pink and Prussian Blue"
+    }
   }
 ]
