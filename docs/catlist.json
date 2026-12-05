@@ -34971,5 +34971,18 @@
     "title": "雪地裡的紅蝴蝶結",
     "model": "gpt-image-2 (codex-image-service / $imagegen)",
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-05_2025_UTC.webp"
+  },
+  {
+    "season": "winter",
+    "character": "captain",
+    "timestamp": "2026-12-05 23:14 UTC",
+    "status": "success",
+    "number": 3692,
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-05_2314_UTC.webp",
+    "character_name": "船長",
+    "title": "風雪鏡影守港人",
+    "inspiration": "original",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "is_seasonal": true
   }
 ]

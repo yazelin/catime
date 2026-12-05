@@ -468,5 +468,46 @@
       "texture": "Low Poly",
       "color_palette": "Coral Pink and Prussian Blue"
     }
+  },
+  {
+    "season": "winter",
+    "avoid_list": [
+      "橘紫互補色調",
+      "半透明充氣PVC物件",
+      "工作台與桌面場景",
+      "低頭嗅聞物品",
+      "前爪撥弄或推物",
+      "麵包店與可頌",
+      "美術館與展櫃",
+      "黑光螢光與紫色陰影",
+      "薄透紗網與絲紗材質",
+      "幾何線框透明疊加",
+      "背光銀白輪廓光",
+      "黑白單色局部重點色",
+      "新藝術與拱框裝飾"
+    ],
+    "comment_id": 7447460257,
+    "prompt": "Handcrafted textile art, embroidered illustration with visible needlework on linen fabric using satin stitch and French knots, styled in a bold duotone color treatment of deep navy blue and warm gold with visible film grain, analog texture, subtle noise, and organic photographic imperfections. In a mirror selfie composition with casual framing and an intimate close-up perspective, a large, stocky, four-legged brown classic tabby cat with bold black stripes, a forehead M-mark, scruffy untidy coarse fur, a white chest bib, and white mitten paws crouches on a wooden crate beside a snowy harbor lighthouse lookout during a winter blizzard. His viewer-perspective left eye is permanently concealed by a natural dark-pigmented fur patch with no fabric eye patch or straps, his single right eye is piercing emerald green, his left ear has a prominent V-shaped notch, and a faded red bandana is tied loosely around his neck beneath a thick winter nautical coat draped over his back, sheltering small kittens huddled behind him from the snow. Framed through the visible reflection of a round brass-rimmed ship mirror leaning against a snow-covered railing, the cat firmly presses one white mitten paw onto a fluttering harbor patrol sea chart while classic three-point lighting—a key light with soft shadows, fill light, and subtle rim light separation—highlights the layered embroidery stitches of his scruffy coat and the stitched timestamp '2026-12-05 23:14 UTC' clearly displayed in the corner. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "character": "captain",
+    "number": 3692,
+    "character_name": "船長",
+    "style_picks": {
+      "art_style": "Embroidery",
+      "composition": "Mirror Selfie Composition",
+      "lighting": "Three-Point Lighting",
+      "texture": "Film Grain",
+      "color_palette": "Duotone"
+    },
+    "story": "暴風雪襲擊老漁港的夜晚，船長依然穩健地巡視著防波堤與燈塔，厚實的迷你航海外套為依偎在身邊的小貓們擋去了刺骨寒風。他將一塊從廢棄船艙撿來的銅框圓鏡架在雪堆裡，一邊透過鏡面警戒後方海域的動靜，一邊用粗壯的白掌按住被風吹得作響的碼頭地圖，守護著整座港灣的安寧。",
+    "idea": "一幅細膩的立體刺繡藝術作品，呈現出底片顆粒質感與深藍配暖金的雙色調色彩。在風雪交加的港口燈塔瞭望台旁，身形壯碩、戴著深色左眼罩與褪色紅頭巾的棕黑虎斑貓「船長」，穿著迷你航海外套趴在木箱上，透過一塊倚靠在欄杆上的老舊船用圓鏡反射出鏡子自拍般的構圖，三點打光凸顯出他蓬亂毛髮的針腳層次與正用白手套前爪按住一張港口巡邏海圖的堅毅神情，背後則有幾隻小貓躲在他的航海外套下避雪。",
+    "news_inspiration": [
+      "在瑞士格林德瓦的布薩爾普（Bussalp, Switzerland），著名的雪橇公園於本週末正式開放冬季滑道，吸引眾多滑雪橇愛好者前往體驗高山雪地樂趣。",
+      "在印度新德里（New Delhi, India），第12屆印度國際舞蹈與音樂節盛大登場，匯集來自亞、非、歐13個國家的157位國際藝術家同台交流傳統音樂與舞蹈。",
+      "在東非坦尚尼亞（Tanzania）的東弧山脈等地，科學家近期發表共計940種新發現物種的生態調查成果，其中包括外型宛如《黑豹》電影靈感的「瓦干達（Wakanda）」魚類與擁有特殊共鳴翅膀的灌木蟋蟀。",
+      "在美國賓夕法尼亞州（Pennsylvania, USA）的薩斯奎哈納河，研究人員分析數百條體長可逾四英尺的平頭鯰魚後驚喜發現，這群大型掠食者的主要食物之一竟是另一種外來入侵物種鏽斑螯蝦。"
+    ],
+    "title": "風雪鏡影守港人",
+    "inspiration": "original",
+    "is_seasonal": true
   }
 ]
