@@ -295,5 +295,36 @@
     },
     "character_name": "麻糬",
     "number": 3686
+  },
+  {
+    "comment_id": 7434155593,
+    "story": "製琴師轉身去拿調音器的空檔，橘白貓「阿吉」熟門熟路地跳上了鋪滿紫外線設計藍圖的胡桃木工作台。牠沿著緊繃的琴弦方向一路嗅聞，彷彿在替這把即將完工的電吉他做最後的品管把關。在柔和的棚燈照映下，橘色毛髮與工作室的深紫背景交織出令人屏息的專業質感。",
+    "style_picks": {
+      "art_style": "Studio Portrait",
+      "composition": "Leading Lines Composition",
+      "lighting": "Soft Diffused Natural Light",
+      "texture": "Wireframe Overlay",
+      "color_palette": "Orange and Violet Complementary"
+    },
+    "number": 3687,
+    "idea": "採用棚拍人像攝影風格，在佈滿木質琴頸與紫羅蘭色吸音泡棉的頂級製琴師工作室內，一隻橘白相間的短毛貓正四足穩立於長工作台上，低頭專注地輕嗅並檢查一條剛拉直的銅製吉他弦。畫面利用成排吉他指板與繃緊的琴弦構成強烈的引導線構圖，大片柔光箱模擬的自然漫射光灑落，搭配疊加在製琴設計圖紙與工具輪廓上的細膩線框透明質感，展現出鮮明的橘紫互補色視覺張力。",
+    "prompt": "A candid, natural photograph shot with a 35mm lens at f/2.4 with subtle film grain, capturing an orange and white domestic short-hair cat on all fours atop a busy luthiers workbench in a guitar workshop. The cat is leaned down, intently sniffing a newly installed copper guitar string on an unfinished guitar. On the workbench around it are design blueprints, luthier tools (rasps, clamps, rulers), and wood shavings, with some areas of the blueprint showing subtle translucent geometric grid overlays and wireframe-like lines. In the background, shelves packed with wooden guitar necks and bodies are visible, alongside deep violet acoustic foam panels lining the wall. Soft, diffused lighting from large softboxes simulates natural overcast light, avoiding harsh shadows. The camera is positioned slightly above the workbench, creating a strong leading-line composition with the parallel rows of fretboards, the workbench’s edge, and the guitar string guiding the eye toward the sniffing cat, highlighting a complementary orange and violet color scheme. In the lower right corner, the date and time '2026-12-05 07:25 UTC' is visually displayed in a subtle, digital timestamp font, appearing slightly aged. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "inspiration": "original",
+    "title": "弦線上的品管員",
+    "news_inspiration": [],
+    "avoid_list": [
+      "半透明油紙傘圓形背景框",
+      "黑白單色搭配局部重點色彩",
+      "強烈背光勾勒銀白輪廓光",
+      "雙眼放大兩倍的圓潤大眼",
+      "用前爪撥弄物品的動作",
+      "半透明薄紗濾鏡與光影",
+      "搖曳燭光投射溫暖光影",
+      "暴風雪夜景與飄落雪花",
+      "水下焦散光波紋光影",
+      "棉花糖般蓬鬆白色長毛",
+      "幾何與色票邊框作品集構圖",
+      "拱形裝飾邊框與對稱構圖"
+    ]
   }
 ]
