@@ -719,5 +719,46 @@
       "texture": "Chinese Indigo Blue Calico",
       "color_palette": "Vermilion and Gilt"
     }
+  },
+  {
+    "inspiration": "original",
+    "idea": "時尚編輯攝影風格，採用側臉特寫構圖與全白同色調美學，展現一隻全身蓬鬆如雲朵、戴著聖誕紅蝴蝶結鈴鐺項圈的白色長毛貓鈴鈴，在堆滿積雪的白色大理石花店露天陽台上，正用粉紅肉球好奇地撥弄一顆落雪的銀色聖誕球，背後留下一串蓬鬆的雪地腳印。冬日斜陽穿過玻璃溫室頂棚灑下清晰的體積光，照亮她寶石藍的大眼睛、耳尖翹起的白毛以及飛揚的白色花瓣。",
+    "character_name": "鈴鈴",
+    "is_seasonal": true,
+    "story": "花店老闆在雪季休業這天，把白色大理石露台布置成銀白冬日花園。鈴鈴脖子上戴著應景的聖誕紅蝴蝶結鈴鐺，踩著一串蓬鬆腳印走過積雪，卻被滾落在雪堆裡、閃閃發亮的銀色裝飾球吸引。她歪著小巧圓臉伸出爪子輕輕一撥，清脆的叮鈴聲在冬日陽光與細雪中迴盪開來。",
+    "news_inspiration": [
+      "美國加州洛杉磯近郊正式啟用全球最大的野生動物天橋，讓山獅與鳥類等野生動物能安全跨越繁忙的高速公路。",
+      "中國北方多個地區近期擴大推行學生「雪假」試點計畫，鼓勵青少年參與冬季冰雪運動並帶動當地冬季旅遊熱潮。",
+      "加拿大育空地區梅奧村（Mayo）的原住民族群與渥太華卡爾頓大學合作，利用逼真的全息投影技術記錄長老們的教誨，藉此保存瀕危的北圖瓊語與古老文化。",
+      "南非開普敦的一對年輕機器人雙人組連續第三次在國際賽事中代表國家出征，展現青少年在科技創新領域的亮眼表現。",
+      "法屬玻里尼西亞的法圖伊瓦島傳來保育喜訊，全球最瀕危鳥類之一的法圖伊瓦王鶲（Fatu Hiva Monarch）成功孵化出4隻雛鳥，使該物種的總數量回升至22隻。"
+    ],
+    "prompt": "Fashion editorial photography, candid shot captured on an 85mm lens at f/2.0 with shallow depth of field and subtle film grain. Side profile portrait and elegant lateral framing of Lingling, a literal four-legged Ragdoll-like longhair cat with extremely fluffy, voluminous cloud-like pure white #FFFFFF fur and an enormous feathery white plume tail. Viewed from the side with a clean silhouette of her pale pink #FFB6C1 nose and chin, her small round face is nearly hidden in fur, featuring huge round sapphire-blue #0F52BA eyes with a gentle sparkle and pale pink inner ears with white ear-tip tufts. Around her neck is a bright pink #FF69B4 ribbon bow collar with a small golden #FFD700 bell clearly visible and centered beneath the bow knot, with no other accessories. Positioned on a snow-dusted polished white marble florist terrace with natural vein patterns, cool smooth finish, and classical elegance, she extends a fluffy white paw revealing pale pink paw pads to playfully bat at a snow-sprinkled silver Christmas ornament bauble resting in the snow, leaving a trail of soft paw prints behind her. Low winter sunlight streams through a glass greenhouse roof, creating dramatic volumetric lighting, visible light rays through the atmosphere, god rays, floating dust particles, and drifting white flower petals catching the light. Tonal white-on-white aesthetic featuring layered shades of pure white, cream, and pale pearl grey, with forms defined by subtle shadow and texture in serene pristine minimalism. At the bottom corner, a sleek minimalist glass florist sign cleanly displays the date and time '2026-12-06 21:25 UTC' in crisp white serif typography. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "season": "winter",
+    "style_picks": {
+      "art_style": "Fashion Editorial",
+      "composition": "Side Profile Portrait",
+      "lighting": "Volumetric Light",
+      "texture": "Marble",
+      "color_palette": "Tonal White-on-White"
+    },
+    "title": "白大理石上的雪鈴",
+    "number": 3699,
+    "comment_id": 7465263164,
+    "character": "lingling",
+    "avoid_list": [
+      "低頭專注嗅聞",
+      "橘白貓麻糬",
+      "粉紅鼻頭小橘點",
+      "柔光漫射照明",
+      "鏡面反射構圖",
+      "右半臉橘斑",
+      "線框網格疊加",
+      "深夜突襲搗蛋",
+      "高飽和互補色調",
+      "底片顆粒質感",
+      "琥珀色圓大眼",
+      "時間戳記標示"
+    ]
   }
 ]
