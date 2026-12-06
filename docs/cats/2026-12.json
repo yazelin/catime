@@ -509,5 +509,42 @@
     "title": "風雪鏡影守港人",
     "inspiration": "original",
     "is_seasonal": true
+  },
+  {
+    "style_picks": {
+      "art_style": "De Stijl",
+      "composition": "Ultra Wide Angle",
+      "lighting": "Golden Hour",
+      "texture": "Gold Foil Flecks",
+      "color_palette": "Bamboo Jade Green"
+    },
+    "story": "當暮色為洛杉磯十線道高速公路披上金輝，橫跨其上的生態綠廊成了野生動物的秘密通道。一隻敏捷的虎斑貓趁著黃金時刻巡視這座空中森林，在交錯的翠綠植被與幾何光影間穿梭，向遠處觀望的美洲獅宣告這片新生棲息地的平靜。",
+    "number": 3693,
+    "comment_id": 7449974266,
+    "news_inspiration": [
+      "英國倫敦近日舉辦一年一度的聖誕柯基犬遊行，約 150 隻穿上聖誕毛衣的柯基犬與飼主一同在公園漫步，向已故女王伊莉莎白二世致敬並傳遞節慶歡樂。",
+      "美國加州洛杉磯於本週正式啟用全球最大的野生動物天橋「沃利斯安嫩伯格野生動物通道」，橫跨十線道繁忙高速公路，協助美洲獅等野生動物安全往返棲息地。",
+      "新加坡陸路交通管理局公布最新數據，當地 30 輛獲准上路的自動駕駛車輛今年前九個月累計行駛近 19 萬公里且未發生任何造成人員傷亡的事故，乘客滿意度高達 98%。",
+      "法屬玻里尼西亞法圖希瓦島的極度瀕危鳥類「法圖希瓦王鶲」迎來保育曙光，近期成功孵化並育出 4 隻雛鳥，使全球僅存族群總數增加至 22 隻。"
+    ],
+    "title": "翠影金箔上的越嶺者",
+    "avoid_list": [
+      "橘紫互補色調",
+      "半透明充氣PVC物件",
+      "工作台與桌面場景",
+      "低頭嗅聞物品",
+      "前爪撥弄或推物",
+      "麵包店與可頌",
+      "美術館與展櫃",
+      "黑光螢光與紫色陰影",
+      "薄透紗網與絲紗材質",
+      "幾何線框透明疊加",
+      "背光銀白輪廓光",
+      "黑白單色局部重點色",
+      "新藝術與拱框裝飾"
+    ],
+    "prompt": "以風格派（De Stijl）演繹超廣角視角的洛杉磯野生動物天橋，夕陽黃金時刻下，一隻四足虎斑貓正穩健地小跑過翠綠竹影色調的幾何色塊步道，下方十線道車流化作純粹的水平與垂直色帶，畫面點綴細碎金箔潑點肌理。. The date and time '2026-12-06 02:25 UTC' is visually displayed in the image. De Stijl art, neoplasticism, primary colors with black and white, geometric abstraction, horizontal and vertical lines, Mondrian-inspired, ultra wide angle 12-18mm lens, dramatic perspective distortion, expansive field of view, golden hour lighting, warm sunset glow, long soft shadows, golden rim light on subject, gold foil flecks texture, scattered metallic gold leaf shards, glinting gilded specks, luxurious shimmering accents, hand-applied foil splatter, bamboo jade-green palette, fresh emerald and malachite tones, cool verdant serenity, elegant oriental green harmony IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "idea": "以風格派（De Stijl）演繹超廣角視角的洛杉磯野生動物天橋，夕陽黃金時刻下，一隻四足虎斑貓正穩健地小跑過翠綠竹影色調的幾何色塊步道，下方十線道車流化作純粹的水平與垂直色帶，畫面點綴細碎金箔潑點肌理。",
+    "inspiration": "美國加州洛杉磯於本週正式啟用全球最大的野生動物天橋「沃利斯安嫩伯格野生動物通道」，橫跨十線道繁忙高速公路，協助美洲獅等野生動物安全往返棲息地。"
   }
 ]
