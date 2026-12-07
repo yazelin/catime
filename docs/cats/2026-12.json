@@ -832,5 +832,35 @@
       "texture": "Wireframe Overlay",
       "color_palette": "Ivory and Gold"
     }
+  },
+  {
+    "avoid_list": [
+      "蝴蝶結鈴鐺項圈",
+      "伸爪撥弄物體",
+      "夢幻數位油畫",
+      "鏡面反射構圖",
+      "雪地蓬鬆腳印",
+      "底片顆粒質感",
+      "淺景深光斑",
+      "工程師實驗室",
+      "冬日花店雪景",
+      "極致蓬鬆白貓",
+      "聚光燈冷白光"
+    ],
+    "inspiration": "original",
+    "idea": "",
+    "title": "貓咪日常",
+    "comment_id": 7475044438,
+    "story": "一隻可愛的貓咪正在享受美好的一天。",
+    "news_inspiration": [],
+    "style_picks": {
+      "art_style": "Pen-and-Wash Illustration",
+      "composition": "Inside-the-Glass-Vessel Composition",
+      "lighting": "Fluorescent Lighting",
+      "texture": "Chunky Knit Sweater Texture",
+      "color_palette": "Lavender and Mountain Green"
+    },
+    "prompt": "A cute cat with the date and time '2026-12-07 07:25 UTC' displayed in the image, high quality, detailed",
+    "number": 3702
   }
 ]
