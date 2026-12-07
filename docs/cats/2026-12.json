@@ -760,5 +760,42 @@
       "琥珀色圓大眼",
       "時間戳記標示"
     ]
+  },
+  {
+    "avoid_list": [
+      "蝴蝶結鈴鐺項圈",
+      "伸爪撥弄物體",
+      "夢幻數位油畫",
+      "鏡面反射構圖",
+      "雪地蓬鬆腳印",
+      "底片顆粒質感",
+      "淺景深光斑",
+      "工程師實驗室",
+      "冬日花店雪景",
+      "極致蓬鬆白貓",
+      "聚光燈冷白光"
+    ],
+    "character_name": "船長",
+    "comment_id": 7468906809,
+    "inspiration": "original",
+    "style_picks": {
+      "art_style": "Majestic Landscape Photography",
+      "composition": "Ultra Wide Angle",
+      "lighting": "Blacklight / UV Glow",
+      "texture": "Inflatable PVC",
+      "color_palette": "Vermilion and White"
+    },
+    "character": "captain",
+    "title": "夜潮下的紅艇巡禮",
+    "story": "夜巡防波堤時，船長在擱淺的朱紅色充氣救生艇裡發現了這個發著幽光的海洋訪客。原本以為是美味大魚而瞬間破功、流露貪吃神情的牠，湊近一聞才發現只是隻水母，隨即又恢復了老碼頭霸主的沉穩威嚴。",
+    "idea": "壯麗自然風景攝影結合超廣角視角，戴著深色眼罩與褪色紅頭巾的壯碩棕黑虎斑貓「船長」，正趴在海邊防波堤盡頭一艘半漏氣的朱紅色充氣PVC救生艇上，低頭用長白鬍鬚嗅探著一隻剛被海浪拍上岸的螢光水母。夜色中的海天一線呈現朱紅與留白的極簡對比，紫外線黑光燈照亮了水母的生物螢光與PVC艇面的光滑反光。",
+    "news_inspiration": [
+      "美國普立茲獎得主保羅・薩洛佩克（Paul Salopek）歷經十三年徒步環球壯舉後，近日正式抵達美國西雅圖，持續沿著人類遷徙足跡記錄世界故事。",
+      "英國倫敦大學學院（UCL）揭幕名為「Helios」的九公尺巨型太陽雕塑，這件結合科學與藝術的作品由超過四十萬張真實太陽表面影像拼貼而成。",
+      "日本東京大學天文學家領導的研究團隊發現一顆極端系外巨行星，該行星僅需兩天即可繞行一顆熾熱恆星一週。",
+      "法屬玻里尼西亞法圖希瓦島（Fatu Hiva）的保育團隊成功人工培育出第四隻極度瀕危的法圖希瓦王鶲雛鳥，讓全球僅存的該物種總數增加至二十二隻。"
+    ],
+    "prompt": "Candid outdoor landscape photograph shot on an ultra wide angle 14mm lens, f/8, deep depth of field, sweeping natural vista with dramatic perspective distortion and expansive field of view at the end of a seaside concrete breakwater at night. A large stocky brown classic tabby cat with bold black stripes, broad muscular build, scruffy untidy coarse fur, white chest bib, four white mitten paws, thick sturdy tail, and M-mark on forehead crouches on a half-deflated glossy vermilion inflatable PVC life raft with puffy rounded forms and specular surface reflections. From viewer perspective, the cat's left eye is permanently concealed by a natural dark-pigmented fur patch covering the eye socket with no strap, its single right eye is piercing emerald green, its left ear has a prominent V-shaped notch, and a faded red bandana is tied loosely around its neck. The cat leans forward, sniffing with long white whiskers at a bioluminescent jellyfish washed ashore on the wet breakwater. Blacklight UV illumination makes the jellyfish's fluorescent pigments glow in vibrant neon cyan and magenta against the dark night background, while illuminating glossy highlights on the cinnabar red PVC raft. Minimalist composition featuring bold vermilion red against clean white sea mist and pale horizon negative space for crisp graphic balance. In the bottom right corner, a crisp digital camera timestamp reads '2026-12-07 01:25 UTC' in clean white font. Fine film grain, realistic candid photography. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "number": 3700
   }
 ]
