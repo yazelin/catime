@@ -1289,6 +1289,21 @@
       "zh": "森林精靈寫實人像",
       "en": "Photoreal Woodland Elf Portrait",
       "prompt": "photoreal woodland elf portrait, ethereal fairy-like figure with pointed ears and a floral crown among forest or orchard trees, sheer nature-toned gown, sun backlight glowing through leaves and hair, lifelike skin detail, enchanted fantasy photography"
+    },
+    {
+      "zh": "紫藤垂花空靈人像",
+      "en": "Wisteria Cascade Ethereal Portrait",
+      "prompt": "wisteria cascade ethereal portrait, figure standing beneath long hanging racemes of lilac-purple wisteria, blossoms draping down around the face and shoulders like a curtain, soft diffused light filtering through the petals, airy flowing dress, dreamy romantic fine-art photography"
+    },
+    {
+      "zh": "幾何色帶疊印版畫人像",
+      "en": "Geometric Color-Band Overprint Portrait",
+      "prompt": "geometric color-band overprint portrait, face crossed by flat translucent stripes and blocks of ink that overlap into darker mixed tones, slightly misregistered layers, screenprint and risograph printmaking feel, limited spot-color palette, bold graphic poster aesthetic"
+    },
+    {
+      "zh": "鏤空移位相片拼貼",
+      "en": "Cut-Out Displacement Photo Collage",
+      "prompt": "cut-out displacement photo collage, sections of a photograph cleanly sliced out and shifted away from their original position, empty silhouette gaps left behind revealing flat color or a second image, crisp cut edges with subtle drop shadows, conceptual analog collage aesthetic"
     }
   ],
   "composition": [
@@ -1556,6 +1571,11 @@
       "zh": "樹枝棲坐構圖",
       "en": "Perched-on-a-Branch Composition",
       "prompt": "subject perched sitting on a tree branch, limb sweeping across the frame as a natural seat, legs dangling, foliage framing around the figure, slightly low viewing angle, airy elevated storybook framing"
+    },
+    {
+      "zh": "嵌入相片剪貼人物構圖",
+      "en": "Inset Photo with Cutout Figure Composition",
+      "prompt": "inset photo with cutout figure composition, rectangular photograph panel set into a plain or graphic background, cut-out figure overlapping and breaking out past the panel edges, layered depth between frame and subject, editorial magazine collage layout"
     }
   ],
   "lighting": [
