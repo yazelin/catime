@@ -1092,5 +1092,41 @@
     "idea": "在白底去背棚光與正交投影的構圖中，以暗底粉彩幽靈插畫與細密點刻肌理呈現戴著深色眼罩與褪色紅頭巾的壯碩棕黑虎斑貓船長，正伏低身軀專注啃咬老舊魚市場木攤上的新鮮秋刀魚，並用寬厚身軀替一旁淋濕的小橘貓遮擋水花。畫面融合祖母綠星光色調，凸顯牠白手套前爪、左耳V型缺口與蓬亂粗糙毛髮的獨特質感。",
     "character": "captain",
     "title": "魚攤前的溫柔守護"
+  },
+  {
+    "avoid_list": [
+      "低頭舔舐物體",
+      "低頭嗅聞物品",
+      "低俗藝術混媒插畫",
+      "粉彩幽靈插畫風格",
+      "白底去背棚光",
+      "衝浪板與海灘場景",
+      "閃電電光高對比照明",
+      "樹脂光澤質感",
+      "戴紅頭巾的獨眼虎斑貓",
+      "背對轉身忙碌的人類配角",
+      "象牙白復古色調",
+      "偷吃食物的貓咪"
+    ],
+    "style_picks": {
+      "art_style": "Gond Painting",
+      "composition": "Full-Bleed Frame Fill",
+      "lighting": "Neon Lighting",
+      "texture": "Fur / Plush Texture",
+      "color_palette": "Warm Tones (Amber / Autumn)"
+    },
+    "number": 3710,
+    "news_inspiration": [
+      "美國太空總署（NASA）在美國華盛頓特區舉行的地球物理聯盟年會上，正式公布了南希·葛蕾絲·羅曼太空望遠鏡拍攝的首批七張高解析度深空宇宙影像。",
+      "在瑞士日內瓦舉行的世界西洋棋錦標賽第11局中，印度現任棋王古克什（Gukesh Dommaraju）歷時近五個半小時擊敗烏茲別克挑戰者辛達羅夫，成功將總比分追近至5比6。",
+      "第28屆國家及地區奧委會協會（ANOC）全體代表大會今日在中國香港盛大開幕，吸引全球206個國家及地區奧委會代表齊聚並頒發年度體育大獎。",
+      "世界衛生組織（WHO）正式認證非洲國家納米比亞（首都溫荷克）成功消除了致盲性眼疾「砂眼」的公共衛生威脅，成為全球第35個達成此里程碑的國家。"
+    ],
+    "story": "經歷了五個半小時的漫長對弈，賽場內的觀眾都屏息以待最後的勝負。就在棋手陷入沉思之際，這隻溜進賽場的橘貓悄悄躍上棋桌，果斷地用肉球替棋王推開了致勝的一步。在秋日琥珀色的霓虹光影下，這場世紀棋局迎來了最意想不到的轉折。",
+    "prompt": "A full-bleed, frame-filling close-up Gond painting in traditional Indian tribal folk art style, depicting a fluffy orange tabby cat on a wooden chessboard in Geneva pushing a wooden carved knight chess piece forward across a grid line with its paw. The entire scene is intricately rendered in traditional Gond art technique, overflowing with dense, rhythmic dot-and-line patterns, stylized nature motifs, swirling dots, geometric hatched textures, and decorative tribal ornamentation that covers every surface from edge to edge with no empty margins. A crouching four-legged ginger cat, with its soft fuzzy fur depicted through fine, dense, radiating Gond dots and dashed lines in golden yellow, burnt orange, ochre, and warm amber tones, extends its front paw to nudge a hand-carved wooden knight piece across the square border. On the wooden chessboard, intricate patterns adorn every dark and light square, with scattered chess pieces ornamented in tribal motifs. Beside the cat sits a classic tournament chess clock, illuminated by warm amber and autumn-toned neon glowing light reflections, featuring a prominent display clearly showing the text '2026-12-08 11:25 UTC' on its face. The background and surroundings suggest a crowded Geneva tournament hall, densely filled with stylized folk art spectators, glowing neon autumn lanterns, and intricate patterned motifs. Warm amber, deep burnt orange, golden yellow, terracotta, and deep indigo color palette with luminous, cozy nostalgic warmth and glowing neon accents. Hand-painted tribal illustration, rich textile-like textural detail, fine craftsmanship of traditional Indian Gond folk art. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "inspiration": "在瑞士日內瓦舉行的世界西洋棋錦標賽第11局中，印度現任棋王古克什（Gukesh Dommaraju）歷時近五個半小時擊敗烏茲別克挑戰者辛達羅夫，成功將總比分追近至5比6。",
+    "idea": "採用印度傳統貢德畫（Gond Painting）風格，滿版特寫描繪日內瓦西洋棋賽場的木質棋盤上，一隻四足橘貓正用前爪將一枚木雕騎士棋子推過格線，身旁棋鐘映照著暖琥珀與秋日色調的霓虹燈光。繁複的細密點線紋理勾勒出貓咪蓬鬆的絨毛皮草質感，整幅畫面充滿生動的民間圖騰律動感。",
+    "comment_id": 7515532260,
+    "title": "琥珀棋局的爪印"
   }
 ]
