@@ -1161,5 +1161,41 @@
       "象牙白復古色調",
       "偷吃食物的貓咪"
     ]
+  },
+  {
+    "style_picks": {
+      "art_style": "Retro Hanbok Poster Illustration",
+      "composition": "Encircled-by-Blossoms Composition",
+      "lighting": "Giant Moon Glow",
+      "texture": "Leather",
+      "color_palette": "Navy Crimson and White"
+    },
+    "idea": "韓服復古海報插畫風格，採用花簇環繞構圖與靛藍、緋紅及純白的經典配色。在首爾傳統韓屋的木製屋簷下，一隻四足三花貓正蹲伏在攤開的舊皮革星象圖卷軸上，用前爪撥弄著一旁穿著韓服的天文觀測員留下的黃銅渾天儀，背後是巨月輝映的夜空與盛開的木槿花叢。",
+    "prompt": "韓服復古海報插畫風格，採用花簇環繞構圖與靛藍、緋紅及純白的經典配色。在首爾傳統韓屋的木製屋簷下，一隻四足三花貓正蹲伏在攤開的舊皮革星象圖卷軸上，用前爪撥弄著一旁穿著韓服的天文觀測員留下的黃銅渾天儀，背後是巨月輝映的夜空與盛開的木槿花叢。. The date and time '2026-12-08 16:39 UTC' is visually displayed in the image. retro hanbok poster illustration, Korean beauty in jeogori and full chima with sweeping silhouette, vintage print texture and typographic border, muted nostalgic palette, refined traditional Korean elegance, encircled-by-blossoms composition, subject framed on all sides by dense flower clusters, lush floral wreath border, blooms pressing into the frame, romantic botanical surround, giant moon glow, an enormous lunar disc filling the sky behind the subject, pale silver backlight rimming the silhouette, luminous halo and long cold shadows, epic nocturnal atmosphere, genuine leather texture, rich grain pattern, warm aged patina, supple creased surface, artisanal craftsmanship, navy, crimson and white palette, deep indigo grounds with vivid crimson accents and crisp white highlights, bold tricolor contrast, striking graphic harmony IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "news_inspiration": [
+      "日本東京的冬季燈飾季迎來高峰，新宿與六本木等地的璀璨燈海吸引大批國內外遊客前來感受濃厚節慶氛圍。",
+      "美國國家航空暨太空總署（NASA）位於佛羅里達州甘迺迪太空中心的團隊持續推進阿提米絲（Artemis）登月計畫的各項測試，為人類重返月球做準備。",
+      "挪威特羅姆瑟（Tromsø）近期迎來極光觀賞旺季，來自世界各地的旅客紛紛前往這座北極圈城市追尋絢麗的歐若拉女神。",
+      "澳洲雪梨著名的邦代海灘（Bondi Beach）隨著南半球夏季來臨，舉辦了多場戶外衝浪與沙灘文化活動，展現熱情的夏日生活風格。"
+    ],
+    "avoid_list": [
+      "低頭舔舐物體",
+      "低頭嗅聞物品",
+      "低俗藝術混媒插畫",
+      "粉彩幽靈插畫風格",
+      "白底去背棚光",
+      "衝浪板與海灘場景",
+      "閃電電光高對比照明",
+      "樹脂光澤質感",
+      "戴紅頭巾的獨眼虎斑貓",
+      "背對轉身忙碌的人類配角",
+      "象牙白復古色調",
+      "偷吃食物的貓咪"
+    ],
+    "comment_id": 7523939107,
+    "story": "夜深人靜時，觀星台的年輕女天文官暫時離席去沏茶，留下滿桌的皮革星圖與古老儀器。好奇的三花貓躍上案頭，在巨大滿月的銀白清輝下，專注地用肉球輕推著黃銅星環，彷彿正在為遠方的阿提米絲登月船隊校準通往月宮的航道。",
+    "inspiration": "美國國家航空暨太空總署（NASA）位於佛羅里達州甘迺迪太空中心的團隊持續推進阿提米絲（Artemis）登月計畫的各項測試，為人類重返月球做準備。",
+    "number": 3712,
+    "title": "月下撥星圖"
   }
 ]

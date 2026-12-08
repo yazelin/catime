@@ -35175,5 +35175,14 @@
     "character": "momo",
     "character_name": "墨墨",
     "model": "gpt-image-2 (codex-image-service / $imagegen)"
+  },
+  {
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "inspiration": "美國國家航空暨太空總署（NASA）位於佛羅里達州甘迺迪太空中心的團隊持續推進阿提米絲（Artemis）登月計畫的各項測試，為人類重返月球做準備。",
+    "timestamp": "2026-12-08 16:39 UTC",
+    "number": 3712,
+    "title": "月下撥星圖",
+    "status": "success",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-08_1639_UTC.webp"
   }
 ]
