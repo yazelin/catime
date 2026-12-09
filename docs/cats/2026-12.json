@@ -1345,5 +1345,40 @@
       "texture": "Impasto Oil Texture",
       "color_palette": "Sapphire Blue, Silver and Gold"
     }
+  },
+  {
+    "idea": "水墨畫風格搭配沙質紙本紋理與大地色系，在日光燈照明的半開放式植物園花卉溫室積雪步道上，一隻毛量極度蓬鬆如雲朵、擁有寶石藍大眼與粉紅鼻頭的純白布偶長毛貓鈴鈴，脖戴聖誕紅蝴蝶結與粉紅鈴鐺項圈，被四周盛開的冬日山茶花簇環繞，正高高抬起頭追逐一隻飛舞的寒冬蝴蝶，在薄雪地上留下一串蓬鬆的梅花腳印。",
+    "prompt": "Chinese ink wash painting, sumi-e style, black ink on rice paper with fine sand texture, warm golden granules, wind-sculpted ripples, and natural grain detail. An extremely fluffy pure white #FFFFFF longhair Ragdoll-like cat named Lingling with voluminous cloud-like fur, an enormous feathery white plume tail, a small round face nearly hidden in fur, huge round sapphire-blue #0F52BA eyes occupying one-third of her face, pale pink #FFB6C1 nose and inner ears, wearing a pink #FF69B4 ribbon bow collar with a small golden #FFD700 bell clearly visible and centered beneath the bow knot, with no other accessories. She is walking on four legs along a light snow-dusted sandy path inside a semi-open botanical conservatory greenhouse, leaving behind round fluffy paw prints in the thin snow while tilting her head high to playfully chase a fluttering white winter butterfly beneath low-hanging branches. Encircled-by-blossoms composition, framed on all sides by dense blooming winter camellia flower clusters forming a lush floral wreath border pressing into the frame, rendered with minimalist brushwork and flowing gradients. Earth tone palette of terracotta, olive green, and warm brown in natural organic harmony, illuminated by overhead fluorescent lighting, neutral white 5000K institutional flat illumination with no shadows. Visually display the text '2026-12-09 10:25 UTC' cleanly in the corner. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "comment_id": 7548022424,
+    "news_inspiration": [],
+    "character": "lingling",
+    "title": "雪徑追蝶",
+    "is_seasonal": true,
+    "inspiration": "original",
+    "style_picks": {
+      "art_style": "Chinese Ink Wash",
+      "composition": "Encircled-by-Blossoms Composition",
+      "lighting": "Fluorescent Lighting",
+      "texture": "Sand Texture",
+      "color_palette": "Earth Tones"
+    },
+    "season": "winter",
+    "story": "冬日寒流來襲，植物園溫室的玻璃天窗沒關嚴，讓細雪飄進了花叢間的泥沙小徑。脖子上叮鈴作響的鈴鈴戴著喜氣的聖誕紅蝴蝶結，一發現躲在山茶花簇裡的白色冬蝶，立刻興奮地仰頭邁步追去，完全沒注意到頭頂低垂的樹枝，只在雪地上留下一串圓滾滾的蓬鬆腳印。",
+    "number": 3717,
+    "avoid_list": [
+      "貓咪低頭舔舐食物或物品",
+      "前爪撥動或推動物件",
+      "紫外黑光與霓虹螢光",
+      "四足蹲伏或伏低身軀",
+      "UTC時間戳記與標牌文字",
+      "復古與懷舊手工質感",
+      "暖色與冷色高對比光影",
+      "人類角色在旁專注或忙碌",
+      "古老地圖或星象儀器元素",
+      "液態光澤或晶瑩材質質感",
+      "繁複裝飾邊框與拼貼層次",
+      "夜間或閉館後安靜氛圍"
+    ],
+    "character_name": "鈴鈴"
   }
 ]

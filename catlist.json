@@ -35224,5 +35224,18 @@
     "timestamp": "2026-12-09 06:25 UTC",
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-09_0625_UTC.webp",
     "model": "gpt-image-2 (codex-image-service / $imagegen)"
+  },
+  {
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "character": "lingling",
+    "timestamp": "2026-12-09 10:25 UTC",
+    "title": "雪徑追蝶",
+    "is_seasonal": true,
+    "status": "success",
+    "inspiration": "original",
+    "season": "winter",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-09_1025_UTC.webp",
+    "number": 3717,
+    "character_name": "鈴鈴"
   }
 ]
