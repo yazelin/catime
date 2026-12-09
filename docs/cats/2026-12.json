@@ -1380,5 +1380,38 @@
       "夜間或閉館後安靜氛圍"
     ],
     "character_name": "鈴鈴"
+  },
+  {
+    "news_inspiration": [],
+    "inspiration": "original",
+    "idea": "以大膽色塊與網點表現的普普藝術風格，在自然漫射光下的白天漁港魚市場中，戴著深色左眼罩與褪色紅頭巾的壯碩棕黑虎斑貓「船長」，正叼著一條金黃色大魚大步邁向纏繞著鐵絲網的防波堤高處，畫面採用巨獸前景並置構圖，將船長巨大的毛茸茸側臉與背後遠處小型海鮮拍賣攤位並置，主色調為華麗的孔雀藍描金。",
+    "character_name": "船長",
+    "story": "平日總在碼頭巡邏、威風凜凜的漁港老大船長，一踏進白天的魚市場就徹底破功。牠無視背後正在進行的漁獲拍賣，嘴裡緊緊叼著剛到手的鮮魚，邁開白色四掌穩健地穿過纏繞鐵絲網的防波堤，準備找個最高處獨自享用這頓大餐。",
+    "avoid_list": [
+      "貓咪低頭舔舐食物或物品",
+      "前爪撥動或推動物件",
+      "紫外黑光與霓虹螢光",
+      "四足蹲伏或伏低身軀",
+      "UTC時間戳記與標牌文字",
+      "復古與懷舊手工質感",
+      "暖色與冷色高對比光影",
+      "人類角色在旁專注或忙碌",
+      "古老地圖或星象儀器元素",
+      "液態光澤或晶瑩材質質感",
+      "繁複裝飾邊框與拼貼層次",
+      "夜間或閉館後安靜氛圍"
+    ],
+    "prompt": "A bold, vibrant pop art illustration inspired by Roy Lichtenstein and Andy Warhol, using a rich, regal peacock blue (#004F6E) and lustrous metallic gold (#D4AF37) palette, heavily featuring Ben-Day dots, coarse screenprint halftone textures, and thick black ink outlines traced with metallic gold highlights. Composition: Beast-foreground companion composition with dramatic side-by-side scale pairing and layered depth. Taking up the massive near-foreground on the left (occupying half the frame in a looming, close-up colossal view) is 'Captain', a huge, stocky, four-legged brown (#5C4033) classic tabby cat. Captain is depicted in a gigantic close-up side-profile view from the chest up as he strides upward toward the crest of a concrete breakwater covered in tangled, coiled rusted wire mesh and barbed wire strands. Character details: Captain is a literal, rugged, muscular cat with scruffy, coarse, untidy brown fur with bold black (#1A1A1A) tabby stripes, a prominent forehead 'M' marking, a scruffy white (#FFFFFF) chest bib, and white mitten paws. Around his thick neck is a faded red (#CD5C5C) bandana tied loosely. His left ear has a distinct prominent V-shaped notch. The cat's left eye (viewer perspective) is permanently closed and entirely covered by a natural dark blackish-brown (#2B1B0E) fur marking that covers the eye socket—this is entirely a NATURAL, flat, continuous patch of dark fur on his face, a natural coat pattern with NO fabric, NO leather, NO eye patch, NO strap, NO string, NO cord whatsoever. His face is 100% bare natural cat fur without any wearable eye patch. His right eye is a single piercing emerald green (#50C878) eye looking forward with gritty focus. In his jaws, he firmly grips a large golden-yellow fish crosswise, its gold scales and tail glistening with yellow and metallic gold pop art screenprint dots. Background: In dramatic scale contrast, juxtaposed far in the lower-right background, is the distant seaside daytime fish market at a low-angle harbor pier: tiny human figures, small seafood auction stalls with Traditional Chinese signage reading '漁港海鮮拍賣' and '魚市', small fishing boats docked at the wharf, and a calm peacock-blue bay under a soft diffused overcast sky rendered in delicate Ben-Day dots. Color & Style: Deep peacock blue and teal backdrop, metallic gold outlines and shading, faded red accent on the bandana, golden yellow fish, bold Ben-Day dots across the sky and harbor, thick comic-book line art, layered depth, soft diffused natural daylight. Visually displayed prominently in the lower left corner within a crisp graphic pop art banner/box with a solid gold and black border: '2026-12-09 14:25 UTC'. Literal cat on all four paws, non-anthropomorphic. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "number": 3718,
+    "style_picks": {
+      "art_style": "Pop Art",
+      "composition": "Beast-Foreground Companion Composition",
+      "lighting": "Soft Diffused Natural Light",
+      "texture": "Tangled Wire Mesh",
+      "color_palette": "Peacock Blue and Gold"
+    },
+    "character": "captain",
+    "title": "孔雀藍港灣的漁獲霸主",
+    "comment_id": 7554289442
   }
 ]
