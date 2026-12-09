@@ -1233,5 +1233,41 @@
       "在中國北京落幕的 2026 年世界短池游泳錦標賽（25公尺）為期六天的賽程中共刷新了 32 項世界紀錄，展現了這座城市舉辦國際頂級體育賽事的熱潮。",
       "美國地球物理聯盟（AGU）年會在美國舊金山發布了第 21 份年度《北極報告卡》，揭示北極地區正變得更加綠意盎然，同時北極熊族群因海冰消融呈現多樣化的生態適應變化。"
     ]
+  },
+  {
+    "number": 3714,
+    "comment_id": 7535880286,
+    "idea": "採用銀河星空攝影風格，一隻四腳著地的俄羅斯藍貓蹲伏在倫敦自然史博物館的天文館磨砂玻璃觀景台上，正伸出前爪撥動桌面上發光的復古黄銅星象儀齒輪；畫面以半透明的古地圖星圖疊底構圖呈現，館內黑光螢光燈與窗外深藍銀河交織出強烈的藍黃互補色調，身旁幾位參觀特展的旅客正透過玻璃仰望夜空。",
+    "title": "星圖上的貓爪軌跡",
+    "news_inspiration": [
+      "美國佛羅里達州卡納維爾角太空軍基地迎來新的商業航太任務準備階段，吸引眾多太空迷與觀光客前往當地海灘觀賞火箭升空景象。",
+      "日本東京澀谷與新宿等地近日點亮冬季限定聖誕燈飾，濃厚的節慶氛圍帶動大量國際旅客前往朝聖體驗冬季旅遊。",
+      "英國倫敦自然史博物館推出年度冬季互動特展，結合最新數位科技讓民眾近距離探索古生物演化奧秘。",
+      "澳洲雪梨邦代海灘隨著南半球夏季到來迎來衝浪熱潮，當地舉辦的社區衝浪與海洋保育活動吸引大批民眾參與。"
+    ],
+    "style_picks": {
+      "art_style": "Astrophotography",
+      "composition": "Antique Map and Star-Chart Underlay",
+      "lighting": "Blacklight / UV Glow",
+      "texture": "Frosted Glass",
+      "color_palette": "Blue and Yellow Complementary"
+    },
+    "inspiration": "英國倫敦自然史博物館推出年度冬季互動特展，結合最新數位科技讓民眾近距離探索古生物演化奧秘。",
+    "prompt": "Astrophotography style candid shot captured with a 24mm wide-angle lens at f/2.0, long-exposure night-sky clarity, film grain. Inside the Natural History Museum London planetarium gallery, a Russian Blue cat crouches on all fours on a frosted glass observation deck, extending a front paw to nudge the glowing brass gears of an antique astrolabe on the table. Translucent matte surface with diffused light transmission and soft blurred shapes visible behind. Antique map and star-chart underlay composition, with the scene layered over aged cartography, constellation diagrams, and a translucent parchment overlay creating a scholarly collage backdrop. Blacklight UV illumination makes fluorescent pigments glow with vibrant neon highlights against the dark interior, contrasting warm yellow projected constellation dots and golden brass reflections against the deep cosmic blues and purples of a vivid Milky Way arching across a dense starfield outside the glass window. Nearby museum visitors look up through the glass at the night sky. A digital museum display screen on the console clearly shows the white text '2026-12-09 00:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "低頭舔舐物體",
+      "低頭嗅聞物品",
+      "低俗藝術混媒插畫",
+      "粉彩幽靈插畫風格",
+      "白底去背棚光",
+      "衝浪板與海灘場景",
+      "閃電電光高對比照明",
+      "樹脂光澤質感",
+      "戴紅頭巾的獨眼虎斑貓",
+      "背對轉身忙碌的人類配角",
+      "象牙白復古色調",
+      "偷吃食物的貓咪"
+    ],
+    "story": "閉館前的特展廳裡，紫外線導覽燈將地面的古航海星圖照得泛起幽微螢光，這隻常駐博物館的藍貓熟門熟路地跳上觀星台。牠專注地用肉球輕推黃銅星象儀的刻度盤，讓投射在磨砂玻璃上的黃色星座光點與窗外真實的深藍銀河緩緩重疊，引得一旁準備離場的遊客紛紛駐足屏息。"
   }
 ]
