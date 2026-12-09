@@ -1269,5 +1269,41 @@
       "偷吃食物的貓咪"
     ],
     "story": "閉館前的特展廳裡，紫外線導覽燈將地面的古航海星圖照得泛起幽微螢光，這隻常駐博物館的藍貓熟門熟路地跳上觀星台。牠專注地用肉球輕推黃銅星象儀的刻度盤，讓投射在磨砂玻璃上的黃色星座光點與窗外真實的深藍銀河緩緩重疊，引得一旁準備離場的遊客紛紛駐足屏息。"
+  },
+  {
+    "idea": "以精緻立體刺繡與等距3D插圖風格呈現的雪梨塔龍加動物園陽光溫室，一隻白底藍紋的貓咪正仰頭與剛探出育兒袋的樹袋鼠寶寶隔著樹枝對望嗅聞。碳纖維編織的溫室支架與青花藍白絲線繡出的熱帶蕨類交織，葉片間散發著柔和的生物發光，勾勒出細膩的針腳紋理。",
+    "inspiration": "澳洲雪梨塔龍加動物園迎來一隻珍稀的樹袋鼠寶寶，園方公開牠首次探出育兒袋的可愛畫面，吸引大批民眾關注保育計畫。",
+    "news_inspiration": [
+      "日本東京的國立科學博物館於今日宣布，成功透過最新掃描技術在江戶時代古籍中發現失傳已久的傳統天文觀測手繪星圖。",
+      "法國巴黎羅浮宮正式啟用全新沉浸式數位修復展廳，讓來自世界各地的旅客能透過互動投影近距離欣賞文藝復興時期畫作的筆觸細節。",
+      "澳洲雪梨塔龍加動物園迎來一隻珍稀的樹袋鼠寶寶，園方公開牠首次探出育兒袋的可愛畫面，吸引大批民眾關注保育計畫。",
+      "冰島雷克雅維克近日出現罕見的強烈極光爆發，當地旅遊局特別延長夜間觀星巴士班次，讓冬季造訪的遊客能盡情捕捉夜空奇景。"
+    ],
+    "title": "青花樹梢的初見",
+    "number": 3715,
+    "style_picks": {
+      "art_style": "Embroidery",
+      "composition": "Isometric 3D Illustration",
+      "lighting": "Bioluminescence",
+      "texture": "Carbon Fiber",
+      "color_palette": "Porcelain Blue and White"
+    },
+    "story": "午後的陽光穿過碳纖維溫室頂棚，一隻好奇的貓咪順著青花藍白絲線繡成的藤蔓爬上樹梢，恰巧遇見了剛從媽媽育兒袋裡探出頭的樹袋鼠寶寶。牠們在散發著微弱生物發光的蕨類叢間輕輕碰了碰鼻子，展開了一場跨越物種的奇妙初見。",
+    "prompt": "A 3D isometric illustration and handcrafted textile art piece blending embroidered illustration with visible needlework on linen fabric, featuring satin stitch and French knots. Inside a sunlit Taronga Zoo Sydney conservatory with clean geometric forms and a glossy clear coat carbon fiber weave structural frame, a porcelain blue-and-white patterned cat climbs up embroidered vines and tilts its head upward to gently touch noses and sniff a baby tree kangaroo peeking out from its mother's pouch across a branch. Lush tropical ferns embroidered in cobalt indigo and white silk threads interlace with the modern industrial carbon fiber beams, emitting a soft bioluminescent lighting with deep blue-green radiance and underwater phosphorescence that highlights the fine stitch textures. Warm afternoon ethereal natural light streams through the conservatory canopy, harmonizing with soft pastel colors, crisp two-tone oriental elegance, and calm scholarly restraint in a polished playful rendering. Embroidered neatly onto a linen corner banner is the text '2026-12-09 02:34 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "貓咪低頭舔舐食物或物品",
+      "前爪撥動或推動物件",
+      "紫外黑光與霓虹螢光",
+      "四足蹲伏或伏低身軀",
+      "UTC時間戳記與標牌文字",
+      "復古與懷舊手工質感",
+      "暖色與冷色高對比光影",
+      "人類角色在旁專注或忙碌",
+      "古老地圖或星象儀器元素",
+      "液態光澤或晶瑩材質質感",
+      "繁複裝飾邊框與拼貼層次",
+      "夜間或閉館後安靜氛圍"
+    ],
+    "comment_id": 7538374685
   }
 ]
