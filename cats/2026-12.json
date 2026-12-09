@@ -1305,5 +1305,45 @@
       "夜間或閉館後安靜氛圍"
     ],
     "comment_id": 7538374685
+  },
+  {
+    "character": "mochi",
+    "inspiration": "original",
+    "number": 3716,
+    "prompt": "A neo-Chinese blue-green landscape and impasto oil painting combining modern qinglv shanshui with thick, tactile palette-knife oil texture, raised three-dimensional paint ridges, and visible brush gestures. In the foreground, forced perspective and exaggerated foreshortening focus on Mochi, a chubby, round shorthair cat, nestled inside a traditional winter kotatsu (warm table blanket) at an old-street market food stall. Mochi is a literal, four-legged chubby cat with short smooth fur, a pure white coat, and solid orange patches without tabby stripes. Mochi has a distinct orange patch covering only the right half of its face from nose bridge across the right cheek and ear (viewer's right), while the left half of its face remains entirely pure white. It has large, round amber-gold eyes reflecting circular ring-light catchlights, a pink nose with a tiny orange dot, and short stubby legs. Mochi thrusts its solid orange right front paw (like an orange mitten) directly toward the camera in extreme forced perspective, reaching hungrily to snatch a puffed, roasted, bubbling white mochi rice cake on the tabletop in front of it. Its left front paw remains tucked, pure white. A heart-shaped orange saddle patch is visible on its upper back emerging from the kotatsu blanket, and a hint of white belly shows. On the kotatsu table surface, a small wooden text plaque or stamped banner displays '2026-12-09 06:25 UTC' in crisp typography. Behind the cat and food stall, the bustling old street market stalls seamlessly transform into fantastical, layered qinglv shanshui mountain peaks painted in rich mineral pigments of malachite green, azurite, deep sapphire blue, silvery white snow-capped crests, and fine gold-outlined peaks with shimmering metallic accents. Thick impasto strokes build up the steam from the grill and the textured ridges of the mountain-like market canopy. Rich royal-blue, malachite, silver, and gold palette with warm ambient market illumination, beauty-portrait frontal lighting, dynamic framing, and fine gold line details tracing the mountain-stall layers under winter early morning light. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "貓咪低頭舔舐食物或物品",
+      "前爪撥動或推動物件",
+      "紫外黑光與霓虹螢光",
+      "四足蹲伏或伏低身軀",
+      "UTC時間戳記與標牌文字",
+      "復古與懷舊手工質感",
+      "暖色與冷色高對比光影",
+      "人類角色在旁專注或忙碌",
+      "古老地圖或星象儀器元素",
+      "液態光澤或晶瑩材質質感",
+      "繁複裝飾邊框與拼貼層次",
+      "夜間或閉館後安靜氛圍"
+    ],
+    "idea": "採用新中式青綠山水結合厚塗油彩肌理與寶藍銀白描金配色，畫面呈現老街傳統市場中，橘白圓胖的麻糬窩在暖桌裡只露出呆萌圓臉，並以強制透視伸出整隻橘色手套般的右前腳朝鏡頭前烤得膨脹的年糕抓去，頭頂環形燈映出琥珀色大眼中的眼神光，周圍市場攤位則化作層疊的青綠描金山巒背景。",
+    "title": "暖桌青綠年糕夢",
+    "season": "winter",
+    "comment_id": 7542526547,
+    "news_inspiration": [
+      "美國華盛頓特區的史密森尼國家動物園於12月9日宣布，園區內深受遊客喜愛的大熊貓寶寶在冬季首場降雪中首次外出玩雪，可愛模樣吸引大批民眾線上觀看直播。",
+      "日本東京澀谷區於12月9日正式點亮年度冬季藍洞燈飾，長達數百公尺的櫸木大道化身為夢幻藍色光廊，為當地市民與國際旅客帶來濃厚的節慶氛圍。",
+      "歐洲太空總署（ESA）位於法國巴黎的總部今日發布最新觀測成果，韋伯太空望遠鏡在距離地球數百光年的系外行星大氣中偵測到清晰的水蒸氣與特殊雲層結構。",
+      "澳洲雪梨歌劇院今日宣布推出全新的夏季屋頂導覽與日出瑜珈體驗活動，讓遊客能從獨特的高空視角俯瞰雪梨港灣美景。"
+    ],
+    "is_seasonal": true,
+    "character_name": "麻糬",
+    "story": "冬日清晨的老街市場冷風颼颼，貪吃的麻糬鑽進熟食攤老闆特設的暖桌被窩裡取暖，只探出那顆右臉帶橘斑的圓腦袋。一看到桌面上擺著剛烤好、香氣四溢的白胖年糕，牠的琥珀色大眼瞬間放大兩倍，迫不及待地伸出橘色右前爪朝年糕猛力一撈，連暖桌外的喧鬧早市都彷彿化作了奇幻的青綠山水畫卷。",
+    "style_picks": {
+      "art_style": "Neo-Chinese Blue-Green Landscape",
+      "composition": "Forced Perspective Reach",
+      "lighting": "Ring Light",
+      "texture": "Impasto Oil Texture",
+      "color_palette": "Sapphire Blue, Silver and Gold"
+    }
   }
 ]

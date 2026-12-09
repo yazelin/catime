@@ -35211,5 +35211,18 @@
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-09_0234_UTC.webp",
     "timestamp": "2026-12-09 02:34 UTC",
     "status": "success"
+  },
+  {
+    "character": "mochi",
+    "inspiration": "original",
+    "number": 3716,
+    "status": "success",
+    "title": "暖桌青綠年糕夢",
+    "season": "winter",
+    "is_seasonal": true,
+    "character_name": "麻糬",
+    "timestamp": "2026-12-09 06:25 UTC",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-09_0625_UTC.webp",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)"
   }
 ]
