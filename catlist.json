@@ -35322,5 +35322,18 @@
     "status": "success",
     "timestamp": "2026-12-10 18:25 UTC",
     "model": "gpt-image-2 (codex-image-service / $imagegen)"
+  },
+  {
+    "season": "winter",
+    "timestamp": "2026-12-10 22:25 UTC",
+    "status": "success",
+    "inspiration": "聯合航空於2026年12月11日正式開通美國舊金山直飛日本札幌的季節性航班，讓北美旅客在冬季能更便捷地前往北海道體驗雪祭與聖誕市集。",
+    "character": "lingling",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-10_2225_UTC.webp",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "number": 3727,
+    "character_name": "鈴鈴",
+    "is_seasonal": true,
+    "title": "白雪市集的融冰玫瑰"
   }
 ]
