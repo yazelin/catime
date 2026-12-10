@@ -1647,5 +1647,36 @@
     "prompt": "An expressionist oil painting with exaggerated gestural brushwork and bold distorted forms, captured from an inside-the-glass-vessel composition peering through the thick, refractive glass border of a massive antique apothecary jar containing dried herbs. Inside this contained miniature world framing, a four-legged tabby cat stands on a wooden counter, reaching out its front paw to play with the tiny weights of a vintage brass balance scale, causing the pans to sway. Behind the cat hangs a sheer gauze mesh dust curtain with fine translucent netting and gossamer layered transparency, softly diffusing the background. Harsh midday sunlight streams intensely through the curved glass, casting hard edge shadows, high contrast natural daylight, and distorted light patterns across the scene. The apothecary cabinets in the background are warped into rough geometric color blocks rendered in a Morandi muted color palette of desaturated sage green, dusty pink, and terracotta with dusty grey undertones. Stamped cleanly onto the glass jar label or wooden counter edge is the exact text '2026-12-10 14:25 UTC', blending quiet elegance with gritty, emotional intensity. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
     "story": "正午的烈日毫無保留地曬進百年藥鋪，穿過裝滿乾燥草藥的玻璃大罐，在地上投下扭曲的光斑。趁著老藥師去後院曬藥材的空檔，店貓跳上櫃檯，專注地用肉墊把玩著天平上的小砝碼，讓兩端銅盤在紗簾微風中上下晃動。",
     "inspiration": "original"
+  },
+  {
+    "inspiration": "original",
+    "news_inspiration": [],
+    "number": 3726,
+    "avoid_list": [
+      "氣象觀測站與暴風雪",
+      "貓低頭用鼻尖嗅聞物體",
+      "黃金時刻暖光與夕陽輪廓光",
+      "新中式描金線條與東方配色",
+      "植物園溫室與冬季白雪",
+      "建築或學術機構深夜室內",
+      "背景人員伏案工作或記錄",
+      "藍橙互補色調與冷暖光對比",
+      "金屬光澤與細膩金箔勾邊",
+      "生物發光與微光粒子效果",
+      "貓趴在桌上或工作台檢視物品",
+      "畫面角落嵌入UTC時間戳銘牌"
+    ],
+    "title": "蕾絲方格裡的線軸舞",
+    "idea": "以風格派幾何分割與垂直水平黑線構圖的鳥瞰視角，描繪一隻四腳著地的虎斑貓在布魯日古董蕾絲工坊的木地板上，正用前爪撥弄散落的緋紅色與蒼綠色線軸，周圍鋪展著精細的蕾絲鏤空織物。自然漫射光透過高窗均勻灑落，使蕾絲的孔洞在色塊間投下細膩紋理，一旁幾隻鴿子正停在窗台邊好奇張望。",
+    "style_picks": {
+      "art_style": "De Stijl",
+      "composition": "Bird's-Eye View",
+      "lighting": "Soft Diffused Natural Light",
+      "texture": "Lace Openwork Texture",
+      "color_palette": "Crimson and Sage Green"
+    },
+    "comment_id": 7596254961,
+    "prompt": "A neoplasticist De Stijl art piece, geometric abstract painting from a strict bird's-eye view looking directly top-down at an antique Bruges lace workshop. The composition is structured by a geometric grid of bold horizontal and vertical black lines forming rectangular planes and blocks across an aged wooden floor, inspired by Piet Mondrian. In the center, a domestic tabby cat on all fours bats playfully with its front paw at scattered crimson red and sage green wooden spools, pulling trailing threads across the floor. Intricate antique lace openwork fabrics with delicate floral cutout patterns, perforated textiles, and fine translucent filigree with scalloped edges are spread across rectangular grid sections, casting fine ornamental textures on color blocks of crimson, sage green, cream, natural wood tones, and black and white. In an upper geometric section, a window sill is seen from above with several curious pigeons perched and looking down into the workshop. Soft, diffused natural light from an overcast sky evenly illuminates the top-down scene, highlighting wood grain and delicate lace holes. Neatly painted in a lower right geometric rectangle is the text '2026-12-10 18:25 UTC' in crisp traditional typography. Gouache and oil painting on textured canvas, neoplasticism geometric abstraction, miniature world effect, muted vintage color harmony. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "story": "午後的布魯日蕾絲工坊裡，織娘剛起身去倒茶，虎斑貓便溜進了由緋紅與蒼綠布料劃分出的幾何方陣中。牠靈巧地用肉墊推滾著彩色木線軸，將原本整齊的絲線拉扯成穿過蕾絲鏤空花紋的新軌跡。窗台上的鴿子歪頭看著這場無聲的惡作劇，直到陽光在地板上織出一幅誰也無法複製的抽象畫。"
   }
 ]
