@@ -1752,5 +1752,38 @@
     "character": "mochi",
     "inspiration": "original",
     "news_inspiration": []
+  },
+  {
+    "comment_id": 7608753598,
+    "title": "巨浪與繁花間的歸航",
+    "style_picks": {
+      "art_style": "Kaiju Scale Composite",
+      "composition": "Encircled-by-Blossoms Composition",
+      "lighting": "Window Light",
+      "texture": "Iridescent Holographic",
+      "color_palette": "Persimmon Orange, Celadon Green and Ivory"
+    },
+    "inspiration": "original",
+    "news_inspiration": [],
+    "number": 3729,
+    "story": "剛從海上歸航的漁民與海鳥紛紛仰望，這尊守護碼頭的巨大虎斑貓神『船長』在防波堤上輕拍滿載魚獲的巨網，微風吹動牠脖子上的褪色紅頭巾。雖然體型如神獸般龐大，牠那隻銳利的翠綠色右眼卻緊盯著網裡跳躍的鮮魚，流露出威嚴中帶著一絲嘴饞的溫柔。",
+    "character": "captain",
+    "character_name": "船長",
+    "prompt": "Massive scale composite photography, wide-angle 35mm lens, f/4, natural film grain, photorealistic VFX compositing with impossible Attack on Titan proportions against an aerial coastal harbor and cityscape backdrop. A colossal, mountain-sized stocky brown classic tabby cat (#5C4033) with bold black stripes (#1A1A1A), a broad muscular build, thick sturdy tail, and scruffy, untidy coarse fur of uneven lengths lies majestically along a seaside breakwater pier. The giant four-legged cat has a distinctive M-mark on its forehead, a prominent V-shaped notch on its left ear, a white chest bib (#FFFFFF), four white mitten paws, and a faded red bandana (#CD5C5C) tied loosely around its neck fluttering in the sea breeze. Its left eye (viewer perspective) is permanently concealed by a natural dark-pigmented fur patch (#2B1B0E) covering the eye socket with no fabric patch or straps, while its single piercing emerald green right eye (#50C878) gazes intently down at a giant airborne fishing net filled with jumping silver fish, gently batting the net with one massive white-mittened paw. Tiny fishermen, pedestrians, and wheeling seagulls on the pier below look up in awe for dramatic scale contrast. The giant fishing net and coastal pier structures feature shimmering translucent iridescent holographic PVC film with pastel rainbow color shifts and bubble-like prismatic reflections. Encircled-by-blossoms composition framing the giant cat on all sides with dense clusters of lush seaside wildflowers pressing into the foreground edges like a botanical wreath. Lit by soft directional daylight resembling gentle window light with smooth falloff into shadow, harmonizing persimmon orange flowers, soft grey-green celadon sea tones, and creamy ivory highlights. A weathered harbor sign on the breakwater clearly displays the text '2026-12-11 03:25 UTC' in crisp English lettering. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "idea": "在融合巨人尺寸合成與虹彩全息質感的超現實海邊防波堤，一隻小山般巨大的獨眼虎斑貓『船長』威嚴地臥在海面堤防上，正伸出巨爪輕拍起飛的漁網，四周被繁茂盛開的海濱野花簇環繞，在如窗邊透射的柔和自然光下展現震撼視覺。",
+    "avoid_list": [
+      "氣象觀測站與暴風雪",
+      "貓低頭用鼻尖嗅聞物體",
+      "黃金時刻暖光與夕陽輪廓光",
+      "新中式描金線條與東方配色",
+      "植物園溫室與冬季白雪",
+      "建築或學術機構深夜室內",
+      "背景人員伏案工作或記錄",
+      "藍橙互補色調與冷暖光對比",
+      "金屬光澤與細膩金箔勾邊",
+      "生物發光與微光粒子效果",
+      "貓趴在桌上或工作台檢視物品",
+      "畫面角落嵌入UTC時間戳銘牌"
+    ]
   }
 ]
