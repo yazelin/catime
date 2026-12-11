@@ -1818,5 +1818,45 @@
       "工坊或老店鋪內的貓咪惡作劇"
     ],
     "number": 3730
+  },
+  {
+    "character_name": "墨墨",
+    "number": 3731,
+    "prompt": "An authentic Japanese ukiyo-e woodblock print (mokuhanga) featuring an extreme fisheye wide-angle lens perspective and severe barrel distortion, creating a curved, sweeping 360-degree spherical view inside the Marunouchi Antique Museum on a quiet winter evening. In the exaggerated foreground, a sleek, slender four-legged solid-black Bombay-style shorthair cat named Momo is curled elegantly on a rich velvet cushion in front of a burning brick-and-stone fireplace, intensely focused on an open antique illustrated book of deep-sea creatures, with one natural front paw gently resting on the page. The cat is completely natural and literal, with smooth satin-sheen solid black fur, a tiny natural white locket tuft on its ventral chest, and a single dark-grey ring at the tip of its tail. On its left ear (viewer perspective left), Momo wears a single small 3mm gold hoop earring at the mid-ear edge, with no other jewelry, collars, or accessories. Large luminous golden-amber eyes shine in the warm firelight as it gazes down at the book depicting bioluminescent deep-sea fish and wave patterns. Long, prominent white whiskers catch the breeze and firelight. The extreme fisheye distortion curves the fireplace, mantel, wood-paneled walls, ceiling beams, and a large side window showing Tokyo winter illumination outside, where a gentle draft ruffles decorative wave-patterned curtains. Soft pale mist-blue light from the window mingles with warm amber hearth fire, casting subtle shadows. Traditional woodblock carving textures, bold sumi ink outlines, flat color planes, fine wood grain impression on fibrous aged washi paper, and dynamic airy details in the wind-stirred fabric. A traditional rectangular woodblock cartouche in the upper right clearly displays the text '2026-12-11 11:25 UTC' alongside '丸之內古董美術館' in Traditional Chinese calligraphic print script. Palette dominated by deep inky black, pale mist blue, soft powder-blue, and muted charcoal with glowing amber-gold accents. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "season": "winter",
+    "inspiration": "美國舊金山的科學團隊在今日發表最新海洋探索成果，透過深海遙控載具在加州外海發現多種過去未曾紀錄的發光深海生物，為海洋生態研究寫下新頁。",
+    "news_inspiration": [
+      "日本東京的冬季點燈季本週正式邁入高峰，六本木與丸之內街道換上數百萬顆節能LED燈飾，吸引大量國內外旅客體驗浪漫的年末旅遊氛圍。",
+      "英國倫敦自然歷史博物館今日揭曉年度野生動物攝影師大賽觀眾票選入圍名單，多幅捕捉極地動物與城市生態互動的溫馨作品引發熱烈迴響。",
+      "澳洲雪梨邦代海灘迎來南半球初夏的晴朗好天氣，當地衝浪俱樂部舉辦年度慈善衝浪嘉年華，數百名身穿聖誕老人裝扮的衝浪好手齊聚海上同樂。",
+      "美國舊金山的科學團隊在今日發表最新海洋探索成果，透過深海遙控載具在加州外海發現多種過去未曾紀錄的發光深海生物，為海洋生態研究寫下新頁。"
+    ],
+    "is_seasonal": true,
+    "story": "東京點燈季的夜晚，丸之內古董美術館內卻一片靜謐。黑貓墨墨挑中了天鵝絨靠墊最溫暖的位置，爐火在牠金琥珀色的瞳孔中跳躍，而牠正一動也不動地盯著畫冊裡發光的深海生物，彷彿在盤算著下一場奇幻冒險。",
+    "title": "爐火與霧藍書影",
+    "idea": "以浮世繪木刻版畫風格與誇張魚眼鏡頭視角，描繪戴著左耳小金環、胸前有一撮白毛與尾端深灰環紋的純黑貓墨墨，正優雅地窩在丸之內古董美術館壁爐前的天鵝絨靠墊上，專注凝視著翻開的深海生物圖鑑並用前爪輕按書頁，窗邊柔光與壁爐暖火映照出牠金琥珀色的雙眼，微風吹拂窗簾帶動幾縷凌亂的白鬍鬚與細毛，整體以墨黑與淡霧藍為主色調。",
+    "comment_id": 7618996399,
+    "style_picks": {
+      "art_style": "Ukiyo-e",
+      "composition": "Fisheye Lens",
+      "lighting": "Window Light",
+      "texture": "Windswept Flowing Hair",
+      "color_palette": "Ink Black and Pale Mist Blue"
+    },
+    "character": "momo",
+    "avoid_list": [
+      "高山氣象觀測站與暴風雪",
+      "貓伸前爪撥弄小物",
+      "貓低頭專注嗅聞物品",
+      "復古木桌上互動特寫",
+      "人類職人背景模糊陪襯",
+      "深夜工作室或實驗室場景",
+      "冬季冰雪與寒冬市集元素",
+      "強烈冷暖雙色調對比光影",
+      "黃金時刻暖陽與藍色夜調",
+      "水彩與手繪線稿復古插畫風",
+      "微縮模型與玻璃容器內視角",
+      "工坊或老店鋪內的貓咪惡作劇"
+    ]
   }
 ]
