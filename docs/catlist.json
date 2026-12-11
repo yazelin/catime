@@ -35335,5 +35335,16 @@
     "character_name": "鈴鈴",
     "is_seasonal": true,
     "title": "白雪市集的融冰玫瑰"
+  },
+  {
+    "timestamp": "2026-12-11 00:05 UTC",
+    "number": 3728,
+    "character": "mochi",
+    "title": "紅豆微光中的試吃巡禮",
+    "status": "success",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "character_name": "麻糬",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-11_0005_UTC.webp",
+    "inspiration": "original"
   }
 ]

@@ -1719,5 +1719,38 @@
     "is_seasonal": true,
     "title": "白雪市集的融冰玫瑰",
     "idea": "復古海報風格的側臉特寫，在札幌聖誕市集的純白雪雕攤位前，蓬鬆如棉花糖的白貓鈴鈴正用粉紅肉球撥弄一顆融化滴水的冰雕玫瑰，全白同色調的冰雪背景中，正午硬光日照穿透她耳朵與鼻尖的細密水珠，脖間的聖誕紅蝴蝶結鈴鐺格外醒目。"
+  },
+  {
+    "prompt": "A warm, intimate watercolor anime illustration with soft transparent washes and visible rough watercolor paper texture, capturing a healing slice-of-life scene in a traditional Taiwanese night-market dessert preparation kitchen. At a rustic wooden table in a dimly lit historic ice fruit shop (冰果室), the plump, rounded shorthair cat Mochi is lying on its belly on the table, eagerly reaching forward with its solid orange right front paw (orange mitten) to curious-gently poke at the glossy surface of a ceramic bowl brimming with freshly cooked, translucent glistening sweet candied red beans (蜜漬紅豆) emitting faint curls of steam. Next to Mochi sits a neat row of traditional steamed brown sugar faguo (紅糖發粿) and translucent yellow gelatinous peng-kuei (粉粿) waiting to be sliced. On the table nearby, a small handwritten receipt or paper tag clearly and legibly displays '2026-12-11 00:05 UTC' in neat fountain pen script. Mochi is a chubby, spherical shorthair cat with short stubby legs, a pure white coat, and solid bright orange patches with zero tabby stripes: from the viewer's perspective, the right half of its face has a solid bright orange mask from the nose bridge across the right cheek to the right ear, while the left half of its face is completely pure white; large round curious amber eyes; a pink nose with a tiny orange center dot; a heart-shaped solid orange saddle centered on its upper back; an orange-and-white ringed banded tail; a pure white belly; its extended right front paw is solid orange to the wrist, while its left front paw resting on the table is pure white. The artwork uses an intimate close-up composition with shallow depth of field, focused sharply on Mochi's expressive face and reaching orange paw, against a creamy softly blurred background of retro kitchen utensils, traditional ceramic bowls, and steam. Rendered in a glowing amber and deep indigo duotone color palette, illuminated by the warm, dancing flickering light of a melting candle on the wooden prep counter, creating soft, intimate shadows. Delicate decorative embellishments resemble tiny glistening beaded rhinestones, faceted crystalline glints, and shimmering micro-sparkles on the steam, sugar glaze, and candle glow, creating a whimsical jeweled-surface texture. Gentle bleeding pastel watercolor edges, soft bokeh circles, authentic hand-painted anime aesthetics. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "story": "夜市收攤後，冰果室老闆點亮蠟燭準備明日的糖水配料。貪吃的麻糬趁人不注意溜進後廚，被燭光下甜滋滋的蜜紅豆吸引，忍不住伸出圓滾滾的橘色手爪撥弄著溫熱的糖豆，琥珀大眼在微光中興奮放大，嘴邊還沾著一抹期待的呆萌神情。",
+    "number": 3728,
+    "title": "紅豆微光中的試吃巡禮",
+    "avoid_list": [
+      "氣象觀測站與暴風雪",
+      "貓低頭用鼻尖嗅聞物體",
+      "黃金時刻暖光與夕陽輪廓光",
+      "新中式描金線條與東方配色",
+      "植物園溫室與冬季白雪",
+      "建築或學術機構深夜室內",
+      "背景人員伏案工作或記錄",
+      "藍橙互補色調與冷暖光對比",
+      "金屬光澤與細膩金箔勾邊",
+      "生物發光與微光粒子效果",
+      "貓趴在桌上或工作台檢視物品",
+      "畫面角落嵌入UTC時間戳銘牌"
+    ],
+    "idea": "在老街古早味冰果室的深夜甜點備料桌前，圓滾滾的橘白貓「麻糬」正趴在一整排待切的紅糖發粿與粉粿旁，伸出戴著橘色手套的右前爪，好奇撥弄著一碗剛煮好、晶瑩剔透的蜜漬紅豆，畫面採用水彩動漫插畫風格，以燭光微光渲染與琥珀、靛青雙色調呈現，帶有珠飾水鑽般的微光鑲嵌質感與淺景深特寫。",
+    "comment_id": 7604908264,
+    "character_name": "麻糬",
+    "style_picks": {
+      "art_style": "Watercolor Anime Illustration",
+      "composition": "Shallow Depth-of-Field Close-up",
+      "lighting": "Candlelight",
+      "texture": "Beaded Rhinestone Embellishment",
+      "color_palette": "Duotone"
+    },
+    "character": "mochi",
+    "inspiration": "original",
+    "news_inspiration": []
   }
 ]
