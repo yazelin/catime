@@ -1785,5 +1785,38 @@
       "貓趴在桌上或工作台檢視物品",
       "畫面角落嵌入UTC時間戳銘牌"
     ]
+  },
+  {
+    "story": "頂樓時裝秀開場前十分鐘，後台化妝桌上打翻了一盒銀白閃粉。白貓順勢跳上寶藍色粗針織毯，一邊理毛一邊望著面前那面無限延伸的鑲珠化妝鏡。在如巨輪般升起的滿月照耀下，牠毛尖上的細碎金銀珠光與遠處模特兒的禮服交相輝映。",
+    "title": "鏡月星屑理毛時",
+    "inspiration": "original",
+    "style_picks": {
+      "art_style": "Glitter Jewel Beauty Close-up",
+      "composition": "Recursive / Droste Effect",
+      "lighting": "Giant Moon Glow",
+      "texture": "Chunky Knit Sweater Texture",
+      "color_palette": "Sapphire Blue, Silver and Gold"
+    },
+    "news_inspiration": [
+      "無法取得 2026 年 12 月 11 日的即時新聞，因為目前系統沒有可用的搜尋工具來檢索當日最新資訊。"
+    ],
+    "idea": "採用閃粉珠飾美妝特寫攝影風格，一隻四足白貓正趴在露天頂樓時尚後台的寶藍色粗針織毛毯上，用舌頭舔拭自己沾了銀箔碎屑的毛髮，身旁擺放著一面鑲滿金珠的化妝鏡，鏡面以遞迴德羅斯特效應無限映照出貓咪與身後巨型滿月的銀白清輝。身旁兩位模特兒正整理著寶藍與描金禮服，與毛絨質感交織出華麗而真實的微距光影。",
+    "prompt": "A close-up editorial fashion photograph taken at night on an outdoor rooftop fashion show backstage, captured on a 35mm lens, f/1.8, shallow depth of field, natural film grain, candid shot. In the foreground, a white four-legged domestic cat with fine silver foil flakes and shimmering glitter dust scattered on its white fur is curled on a thick, sapphire blue chunky cable-knit wool blanket, leaning down using its tongue to lick and groom its own silver-flecked paw and fur. On the blanket next to the cat sits an ornate round backstage vanity mirror encrusted with golden beads, pearls, and sparkling rhinestones, its glass surface creating a recursive Droste effect repeating infinitely inward, showing nested pictures within pictures of the cat, the sapphire blanket, and the giant moon. In the soft-focus background, two models in royal blue gowns with gold embroidery adjust their garments. An enormous, glowing full lunar disc fills the night sky, casting a pale silver backlight that rims the cat's silhouette with a luminous halo and long cold shadows. On the tabletop near the blanket, a digital backstage production timer clearly displays '2026-12-11 07:25 UTC' in crisp digital lettering. Rich royal-blue dominance, glistening silvery white highlights, fine gold accents, macro beauty campaign lighting, tactile thick woolen yarn textures, and subtle lens flare. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "comment_id": 7613359191,
+    "avoid_list": [
+      "高山氣象觀測站與暴風雪",
+      "貓伸前爪撥弄小物",
+      "貓低頭專注嗅聞物品",
+      "復古木桌上互動特寫",
+      "人類職人背景模糊陪襯",
+      "深夜工作室或實驗室場景",
+      "冬季冰雪與寒冬市集元素",
+      "強烈冷暖雙色調對比光影",
+      "黃金時刻暖陽與藍色夜調",
+      "水彩與手繪線稿復古插畫風",
+      "微縮模型與玻璃容器內視角",
+      "工坊或老店鋪內的貓咪惡作劇"
+    ],
+    "number": 3730
   }
 ]
