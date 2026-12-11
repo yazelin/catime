@@ -1889,5 +1889,41 @@
     "story": "午後的陽光穿過搭建在古羅馬鬥獸場遺址上方的巨幅遮陽紗網，將整座古老圓形劇場染成深邃的黑與耀眼的金。當微風捲起表演者遺落的金箔緞帶時，這隻常駐遺址的黑貓立刻化身敏捷的獵手，在空曠的沙地上展開一場華麗的追逐戰。盤旋的鴿群紛紛停下腳步，彷彿成了這場專屬貓咪的金色劇目最忠實的觀眾。",
     "news_inspiration": [],
     "title": "金網下的圓舞曲"
+  },
+  {
+    "avoid_list": [
+      "高山氣象觀測站與暴風雪",
+      "貓伸前爪撥弄小物",
+      "貓低頭專注嗅聞物品",
+      "復古木桌上互動特寫",
+      "人類職人背景模糊陪襯",
+      "深夜工作室或實驗室場景",
+      "冬季冰雪與寒冬市集元素",
+      "強烈冷暖雙色調對比光影",
+      "黃金時刻暖陽與藍色夜調",
+      "水彩與手繪線稿復古插畫風",
+      "微縮模型與玻璃容器內視角",
+      "工坊或老店鋪內的貓咪惡作劇"
+    ],
+    "style_picks": {
+      "art_style": "Astrophotography",
+      "composition": "Mucha Arched Frame Composition",
+      "lighting": "Cinematic Lighting",
+      "texture": "Iridescent Holographic",
+      "color_palette": "Warm Tones (Amber / Autumn)"
+    },
+    "idea": "採用銀河星空攝影風格，在一座肯亞稀樹草原的露天觀星塔圓形拱門內，一隻三花貓正跨過低矮的木欄杆追逐一隻停在望遠鏡鏡筒上的大型非洲蛾，遠處野生象群正緩步走過地平線。畫面以穆夏式拱框構圖框住建築弧線與璀璨星河，結合電影感打光與琥珀色暖調營火微光，鏡片與露水反射出虹彩全息般的光澤。",
+    "number": 3733,
+    "prompt": "A night photograph taken with a 24mm f/1.4 lens from inside a circular stone and rustic wood ornamental arched entryway of an open-air stargazing tower in the Kenyan savanna. The arched architecture frames the composition like an Art Nouveau curved portal, with natural climbing vegetation and curved timber detailing creating a Mucha-inspired circular frame around the starry sky. On the wooden platform in the foreground, a calico cat is captured mid-motion, agilely stepping over a low weathered wooden railing as it swats at and chases a large African moth perched on the brass and metal barrel of a tripod-mounted optical telescope. The telescope's glass lens and dew-covered surface catch faint prismatic rainbow flares and iridescent optical reflections. Beyond the railing, the dark Kenyan savanna stretches to the horizon, where a distant herd of wild elephants walks in silhouette against the low night sky. Above, a dense, clear Milky Way galaxy arches across the deep cosmic blue and violet sky in vivid astrophotography exposure. Warm amber light from a nearby ground lantern and campfire glows softly from the side, illuminating the cat's calico fur, the worn wood railing, and the stone archway with warm golden-orange highlights. In the bottom right corner, a small, subtle digital camera timestamp reads '2026-12-11 18:25 UTC'. Shot on high-ISO full-frame camera, 20-second exposure blended for stars, natural night photography grain, deep shadows, cinematic low-light realism, authentic documentary wildlife and astrophotography aesthetic. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "story": "保育營地的夜色深沉，剛野放的小象們正跟著象群在遠方草叢中低鳴前行。三花貓沿著石砌拱門輕巧躍上觀星平台，全神貫注地追趕著被望遠鏡金屬鏡筒反光吸引的夜蛾，在滿天星斗與營地暖黃燈火的映照下劃出一道靈動的剪影。",
+    "inspiration": "肯亞奈洛比的野生動物保育中心成功野放了三隻由人工撫養長大的小象，牠們順利融入了當地的野生象群。",
+    "comment_id": 7630625907,
+    "title": "星河拱門下的追光者",
+    "news_inspiration": [
+      "日本東京的國立科學博物館舉辦了一場特別的深海生物展覽，吸引了大批家庭前來一睹罕見的發光水母與巨型等足蟲風采。",
+      "義大利羅馬的歷史中心區本週末啟動了冬季傳統手工藝市集，讓來自世界各地的遊客體驗製作道地玻璃吹製藝術與聖誕裝飾。",
+      "肯亞奈洛比的野生動物保育中心成功野放了三隻由人工撫養長大的小象，牠們順利融入了當地的野生象群。",
+      "冰島雷克雅維克夜空出現了今年冬季以來最壯觀的強烈極光大爆發，吸引眾多攝影師與旅客在寒夜中駐足觀賞。"
+    ]
   }
 ]
