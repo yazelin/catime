@@ -2171,5 +2171,41 @@
       "texture": "Liquid Metal",
       "color_palette": "Black and Dusty Rose"
     }
+  },
+  {
+    "title": "樹冠上的艷陽行者",
+    "idea": "採用立體花卉渲生雕塑風格與細膩紙質肌理，從極低角度仰望哥斯大黎加雨林樹冠層的繩索橋，一隻四足花貓正穩健地踩著高飽和鮮豔色的編織繩索橫越空中通道，一旁樹懶正慢悠悠地掛在藤蔓旁注視著牠。正午強烈的硬光日照穿透層疊的摺紙花瓣與珊瑚狀葉片，在明豔的植物雕塑與貓咪身上投下銳利的光影。",
+    "inspiration": "哥斯大黎加的保育團體在樹冠層架設了多達 410 座繩索橋，幫助樹懶與其他樹棲動物無須冒險下地，就能安全穿越馬路與電線區域。",
+    "story": "正午的烈日炙烤著熱帶雨林，地面車流喧囂，樹冠層卻架起了一座安全的空中走廊。花貓沒有冒險走上柏油路，而是輕巧地踏上保育團體搭建的繩索橋，與一隻好奇張望的樹懶擦身而過。在鮮豔如珊瑚與紙雕花朵的枝葉簇擁下，牠們共同享有這片不受打擾的陽光高空秘境。",
+    "style_picks": {
+      "art_style": "Surreal Floral-Coral Sculpture",
+      "composition": "Extreme Low Angle",
+      "lighting": "Harsh Midday Sun",
+      "texture": "Paper Texture",
+      "color_palette": "High Saturation Vivid"
+    },
+    "comment_id": 7661983976,
+    "prompt": "Surreal floral-coral sculpture and dreamlike biomorphic art object style with a textured paper surface, visible fiber grain, and tactile watercolor paper feel. Extreme low angle shot looking up at a dramatic towering perspective of a Costa Rican rainforest canopy rope bridge. A quadrupedal calico cat walks steadily across high-saturation vivid woven ropes high in the air, while a curious sloth hangs from a nearby vine watching the cat pass. Surrounding foliage is crafted from organic blossoms morphing into coral-like growths, layered origami petals, and glossy databent forms in bold vibrant hues and an energetic palette. Harsh midday sunlight and strong directional sun pierce through the dense canopy, casting hard edge shadows and high contrast natural daylight across the cat and colorful botanical sculptures. A small rustic wooden conservation sign attached to the bridge support clearly displays the text '2026-12-12 23:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "number": 3741,
+    "avoid_list": [
+      "劇院與時裝秀後台化妝鏡",
+      "夜間美術館與展覽廳場景",
+      "貓咪追逐飛蛾或蝴蝶",
+      "貓咪追逐光斑與飄落緞帶",
+      "深藍與黑金色調搭配",
+      "底片顆粒與35mm紀實攝影",
+      "對稱與拱框圓形構圖",
+      "星塵星河與宇宙奇幻光芒",
+      "微風吹拂凌亂鬍鬚與細毛",
+      "復古懷舊與斑駁舊化材質",
+      "低頭嗅聞與舔舐食物或毛髮",
+      "琥珀色暖光與冷色夜光對比"
+    ],
+    "news_inspiration": [
+      "在瑞士日內瓦舉行的 2026 年國際象棋世界冠軍賽圓滿落幕，烏茲別克棋手辛達羅夫（Javokhir Sindarov）在賽場大廳中贏得榮耀並寫下西洋棋歷史新篇章。",
+      "美國洛杉磯歷時四年打造的全球最大野生動物天橋「沃利斯安納伯格野生動物通道」（Wallis Annenberg Wildlife Crossing）正式啟用，讓山獅、鹿群與郊狼能安全橫跨十線道的 101 號公路。",
+      "英國卡地夫大學的科學家利用先進電腦斷層掃描（CT）技術，成功破解了 1583 年於威爾斯海岸沉沒的古船「安法蘭西斯號」上那把封存逾四百年的黃銅密碼鎖秘密。",
+      "哥斯大黎加的保育團體在樹冠層架設了多達 410 座繩索橋，幫助樹懶與其他樹棲動物無須冒險下地，就能安全穿越馬路與電線區域。"
+    ]
   }
 ]
