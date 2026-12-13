@@ -2243,5 +2243,43 @@
     ],
     "prompt": "A mixed media digital glitch art and tactile textile illustration, fusing digital corruption aesthetics with raised, dimensional embroidery texture. In the historic glasshouse of the Royal Botanic Garden Sydney, an inquisitive calico cat is perched on a rustic wooden railing, leaning forward with focused intensity as it reaches out a furry front paw to swat and touch a glowing, glitching digital informational touchscreen mounted on the wooden barrier. Immediately beside it rises the colossal, towering spadix of a blooming Titan Arum (Amorphophallus titanum). The digital touchscreen features corrupted graphical interfaces, scan lines, and pixel displacement, with the date and time '2026-12-13 00:02 UTC' clearly and legibly displayed in crisp digital typography on an upper status bar alongside Traditional Chinese text '巨花魔芋 (Titan Arum)'. The artwork blends glitch art, digital distortion, RGB channel shifts, corrupted data artifacts, and horizontal scan-line displacement with tactile, raised three-dimensional satin-stitch embroidery, dense thread relief, coiled-flower threadwork, and gold-couched ornamental textile textures, making fragmented pixels interlace with intricate embroidered floral patterns. Soft, dreamy pastel color palette of gentle pink, pale lavender, mint green, baby blue, cream, and shimmering gold thread accents. Intimate shallow depth-of-field close-up composition focusing sharply on the cat's expressive face, whiskers, and paw against the glowing screen. Overhead butterfly lighting creates a soft, symmetrical shadow beneath the cat's nose, illuminating its intent expression. In the creamy, heavily blurred background, the glasshouse's arched iron-and-glass structure, lush tropical foliage, and a queued crowd of out-of-focus plant enthusiasts dissolve into chromatic bokeh, soft pastel haze, and fragmented, horizontal signal line artifacts. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
     "inspiration": "澳洲雪梨皇家植物園宣布園內一株罕見的巨花魔芋今日清晨正式綻放，吸引大批植物迷排隊一睹其奇特風采。"
+  },
+  {
+    "character": "mochi",
+    "character_name": "麻糬",
+    "title": "暖冬櫥窗前的試吃員",
+    "idea": "採用雙重曝光藝術攝影風格與滿版特寫構圖，圓滾滾的橘白短毛貓麻糬趴在老街麵包店櫥窗邊，右半邊臉與右前腳的橘斑、粉色帶橘點的鼻頭清晰可見，牠正伸出橘色「手套」前掌輕拍剛出爐的菠蘿麵包；暴風雪朦朧光線與粗針織毛衣織紋疊印在牠圓胖的輪廓中，整體呈現烏黑與灰粉玫瑰的柔和色調。",
+    "story": "冬日寒流來襲的清晨，老街麵包店剛拉開鐵門，麻糬便準時蹲守在溫熱的玻璃櫃旁「驗貨」。牠那雙琥珀色大圓眼緊盯著剛出爐的麵包，圓鼓鼓的身子緊貼著玻璃，忍不住伸出橘色右前掌隔空輕拍。麵包師傅笑著將一塊微溫的邊角料推到門邊，這顆會走路的花生麻糬立刻窩進裝麵粉的厚實針織麻布袋裡，滿足地瞇眼打起呼來。",
+    "prompt": "Double exposure fine art photograph shot on 50mm lens, f/2.0, with natural film grain, full-bleed frame-filling composition cropped tightly to the edges with no empty margins, immersive overwhelming scale, and dense edge-to-edge detail. A chubby, spherical shorthair cat with short stubby legs and a white base coat crouches beside a warm old-street bakery display window, reaching out to gently pat freshly baked pineapple buns through the glass. The cat has solid bright orange patches with no tabby stripes: a solid orange mask covers ONLY the viewer's right half-face from the nose bridge across the right cheek to the right ear while the left face remains completely white; a heart-shaped solid orange saddle sits on the upper back; the white belly is visible; the right front paw is a solid orange mitten to the wrist while the left front paw is pure white; the tail has orange-and-white ringed bands; large round amber eyes focus intently on the pastries, and the pink nose has a tiny orange center dot. Two overlapping exposures blend seamlessly: the cat's plump silhouette is superimposed with thick chunky cable-knit woolen yarn texture and a wintry snowstorm street scene featuring a heavy falling snow veil, fogged distance, and visibility obscured by flurries under muted diffused daylight. Graded in moody contrast with deep jet black, soft grey-pink accents, and muted dusty rose pink tones. A small glass plaque on the bakery counter clearly displays the printed text '2026-12-13 03:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "style_picks": {
+      "art_style": "Double Exposure",
+      "composition": "Full-Bleed Frame Fill",
+      "lighting": "Snowstorm Haze",
+      "texture": "Chunky Knit Sweater Texture",
+      "color_palette": "Black and Dusty Rose"
+    },
+    "comment_id": 7665156797,
+    "news_inspiration": [
+      "日本東京淺草寺今日舉辦年度歲末傳統羽毛球板市集（羽子板市），吸引大批遊客與當地民眾前來祈求新年好運並欣賞精美的職人手作工藝。",
+      "美國舊金山海灣大橋的經典藝術燈光秀在冬季慶典期間每晚點亮，為當地居民與冬季旅客帶來迷人的夜間景觀。",
+      "英國倫敦自然歷史博物館的戶外季節性溜冰場今日迎來週末人潮，民眾在維多利亞式建築與璀璨聖誕燈飾的環繞下享受冬季滑冰樂趣。",
+      "澳洲雪梨邦代海灘今日舉辦年度聖誕衝浪者大集合活動，數百名身穿聖誕老人服飾的衝浪愛好者齊聚海面，展現獨特的南半球夏季聖誕風情。"
+    ],
+    "number": 3743,
+    "inspiration": "original",
+    "avoid_list": [
+      "劇院與時裝秀後台化妝鏡",
+      "夜間美術館與展覽廳場景",
+      "貓咪追逐飛蛾或蝴蝶",
+      "貓咪追逐光斑與飄落緞帶",
+      "深藍與黑金色調搭配",
+      "底片顆粒與35mm紀實攝影",
+      "對稱與拱框圓形構圖",
+      "星塵星河與宇宙奇幻光芒",
+      "微風吹拂凌亂鬍鬚與細毛",
+      "復古懷舊與斑駁舊化材質",
+      "低頭嗅聞與舔舐食物或毛髮",
+      "琥珀色暖光與冷色夜光對比"
+    ]
   }
 ]

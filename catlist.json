@@ -35484,5 +35484,16 @@
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-13_0002_UTC.webp",
     "inspiration": "澳洲雪梨皇家植物園宣布園內一株罕見的巨花魔芋今日清晨正式綻放，吸引大批植物迷排隊一睹其奇特風采。",
     "model": "gpt-image-2 (codex-image-service / $imagegen)"
+  },
+  {
+    "character": "mochi",
+    "character_name": "麻糬",
+    "title": "暖冬櫥窗前的試吃員",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-13_0325_UTC.webp",
+    "status": "success",
+    "timestamp": "2026-12-13 03:25 UTC",
+    "number": 3743,
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "inspiration": "original"
   }
 ]
