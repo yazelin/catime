@@ -2390,5 +2390,43 @@
       "texture": "Wireframe Overlay",
       "color_palette": "Ivory Red and Black Triad"
     }
+  },
+  {
+    "number": 3747,
+    "idea": "以誇張漫畫風格呈現，居中構圖聚焦於一隻壯碩的棕黑虎斑公貓，牠戴著深色左眼罩與褪色紅頭巾，左耳有V型缺口，正四腳穩踏在瑞士聖莫里茨高山滑雪場的木製起跑台頂端，雙眼死死盯著雪地上的一尾新鮮銀鮭而流下誇張口水，完全忘卻身旁飛馳的滑雪選手。整體畫面採用高調明亮光線，突顯牠蓬亂粗糙卻帶有立體絨毛皮草質感的寬厚身軀，並以清新的鼠尾草綠松林與象牙白雪地作為背景色調。",
+    "avoid_list": [
+      "圓胖橘白貓麻糬偷吃食物",
+      "貓伸前爪撥弄或輕拍物品",
+      "黑貓墨墨與青花瓷西洋棋",
+      "灰粉玫瑰與深黑反差色調",
+      "正上方蝴蝶光打在鼻尖",
+      "刺繡拼布與紡織品立體肌理",
+      "深藍靛藍與金色幾何對稱",
+      "四足三花貓在雪梨場景",
+      "高對比硬光與百葉窗條紋光影",
+      "老街傳統市場或麵包店櫥窗",
+      "底片顆粒感與紙質纖維肌理",
+      "螺旋幾何或無限遞歸背景"
+    ],
+    "character_name": "船長",
+    "story": "向來在漁港稱霸的「船長」意外跟著遠洋貨輪來到瑞士雪山，原本威風凜凜地站在最高處視察雪道，卻在看見雪地補給站掉落的一條鮮魚時瞬間破功。哪怕身旁高山滑雪世界盃的選手正呼嘯而過，這隻老江湖也只是趴低身子、死死守住眼前的美味，毫無碼頭老大的架子。",
+    "prompt": "An editorial cartoon and caricature illustration with exaggerated proportions, comical distortion, and humorous expressive features, rendered in a centered subject composition with balanced symmetrical framing and clean surrounding space. Dead center is a large, stocky, muscular four-legged brown classic tabby cat with bold black stripes, a distinctive M-mark on its forehead, a white chest bib, four white mitten paws, and a thick sturdy tail. Its fur has a scruffy, untidy, coarse texture with uneven lengths, rendered with tactile plush fibers and fuzzy velvety strands catching the light. From the viewer's perspective, the cat's left eye is permanently concealed by a natural dark brown pigmented fur patch covering the eye socket with no fabric eye patch or strap, while its single right eye is wide and piercing emerald green. Its left ear features a prominent V-shaped notch, and a faded red bandana is tied loosely around its neck. Crouching low on all fours atop a wooden starting gate platform at the St. Moritz alpine ski resort in Switzerland, the cat stares intensely at a fresh silver salmon lying on the snow in front of it, drooling comically while completely ignoring tiny alpine skiers whizzing past in the background. A wooden trail sign or digital race board clearly displays the text '2026-12-13 17:25 UTC'. High-key bright lighting creates an airy, luminous atmosphere with soft even illumination, minimal shadows, and a dreamy pastel mood, set against a serene sage green pine forest and warm ivory off-white snow palette in low-contrast harmony. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "style_picks": {
+      "art_style": "Caricature",
+      "composition": "Centered Subject Composition",
+      "lighting": "High-Key Bright Lighting",
+      "texture": "Fur / Plush Texture",
+      "color_palette": "Sage Green and Ivory"
+    },
+    "news_inspiration": [
+      "在美國猶他州鹽湖城舉行的國際滑冰總會（ISU）花式滑冰大獎賽總決賽中，美國選手伊利亞·馬里寧（Ilia Malinin）於2026年12月中旬的男子單人滑自由滑項目中成功完成多記高難度四周跳並奪得冠軍。",
+      "英國倫敦著名的邱園（Kew Gardens）於2026年12月冬季期間舉辦年度「聖誕節在邱園」燈光藝術展，沿著園區步道展示多組結合自然植物與聲光效果的大型戶外燈飾裝置。",
+      "瑞士聖莫里茨（St. Moritz）於2026年12月中旬迎來高山滑雪世界盃賽事，當地滑雪場在冬季降雪後開放多條經典賽道迎接來自世界各地的選手與冬季運動旅客。",
+      "日本北海道札幌市的大通公園在2026年12月冬季舉辦「札幌白色燈樹節」與慕尼黑聖誕市集，吸引大量旅客在雪景中欣賞數十萬顆燈泡點亮的冬季街景。"
+    ],
+    "inspiration": "瑞士聖莫里茨（St. Moritz）於2026年12月中旬迎來高山滑雪世界盃賽事，當地滑雪場在冬季降雪後開放多條經典賽道迎接來自世界各地的選手與冬季運動旅客。",
+    "comment_id": 7676877184,
+    "title": "雪山上的破功船長",
+    "character": "captain"
   }
 ]

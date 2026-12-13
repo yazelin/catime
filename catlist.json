@@ -35526,5 +35526,16 @@
     "timestamp": "2026-12-13 13:22 UTC",
     "number": 3746,
     "status": "success"
+  },
+  {
+    "number": 3747,
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-13_1725_UTC.webp",
+    "character_name": "船長",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "timestamp": "2026-12-13 17:25 UTC",
+    "inspiration": "瑞士聖莫里茨（St. Moritz）於2026年12月中旬迎來高山滑雪世界盃賽事，當地滑雪場在冬季降雪後開放多條經典賽道迎接來自世界各地的選手與冬季運動旅客。",
+    "status": "success",
+    "title": "雪山上的破功船長",
+    "character": "captain"
   }
 ]
