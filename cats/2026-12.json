@@ -2359,5 +2359,36 @@
     "character": "lingling",
     "title": "琉璃光影下的追蝶記",
     "prompt": "Real captured photo with a perfectly isometric angle, no miniature effect, shot on a 50mm telephoto lens at f/4, crisp natural daylight with soft cinematic lighting and subtle film grain, set against a clean white background. Inside a minimalist patisserie crafted in a translucent frosted glass-paper style, a four-legged pure white longhair Ragdoll-like cat with voluminous cloud-like fur (#FFFFFF), an enormous feathery white plume tail, pale pink nose and inner ears (#FFB6C1), and huge round sapphire-blue eyes (#0F52BA) taking up a third of her small round face, wears a bright pink ribbon bow collar (#FF69B4) with a clearly visible golden bell (#FFD700) centered beneath the knot and no other accessories. The fluffy white cat tilts her head upward on pink tiled flooring beside a frosted glass display case, playfully gazing up and reaching toward a vibrant blue morpho butterfly perched high on the translucent frosted glass ceiling. Underwater caustic lighting casts blue-green aquatic glow, refracted sun shafts, and rippling water light patterns dancing across the cat and the layered architectural interior, evoking a submerged dreamlike atmosphere. High saturation vivid colors and bold vibrant hues of colorful macarons fill the frosted counters, accented with scattered metallic gold leaf shards, glinting gilded specks, and hand-applied gold foil flecks texture across the scene for eye-catching contrast. On a minimalist frosted glass counter plaque, clean Traditional Chinese-compatible English typography clearly displays the timestamp '2026-12-13 11:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
+  },
+  {
+    "idea": "水彩畫風格中，一隻四足暹羅貓正俯身在航空母艦飛行甲板指揮室的海圖桌上，用鼻尖推著一架微縮紅色模型戰機沿著航線滑行，後方兩名穿黑衣的戰術官正低頭商討航向。畫面採用對角線構圖與倫勃朗光，米白、紅、黑三色水彩暈染出濃郁戲劇張力，並疊加一層精密的半透明數位線框質感。",
+    "avoid_list": [
+      "圓胖橘白貓麻糬偷吃食物",
+      "貓伸前爪撥弄或輕拍物品",
+      "黑貓墨墨與青花瓷西洋棋",
+      "灰粉玫瑰與深黑反差色調",
+      "正上方蝴蝶光打在鼻尖",
+      "刺繡拼布與紡織品立體肌理",
+      "深藍靛藍與金色幾何對稱",
+      "四足三花貓在雪梨場景",
+      "高對比硬光與百葉窗條紋光影",
+      "老街傳統市場或麵包店櫥窗",
+      "底片顆粒感與紙質纖維肌理",
+      "螺旋幾何或無限遞歸背景"
+    ],
+    "prompt": "A dramatic watercolor painting with soft transparent pigments, bleeding edges, wet-on-wet washes, and visible paper texture, featuring a four-legged Siamese cat crouched on a nautical chart table inside an aircraft carrier flight deck command room, using its nose to push a miniature red model fighter jet along a plotted course toward an ink-black storm zone. In the background, two tactical officers in black uniforms lean over to confer on the heading with subtle smiles. Dynamic diagonal composition with slanted lines, tilted framing, off-axis tension, and kinetic visual flow. Lit by Rembrandt lighting from a single 45-degree light source casting dramatic chiaroscuro and a signature triangle of light across shadowed faces. An intricate translucent digital blueprint overlay of glowing geometric wireframe mesh lines and technical grid weaves across the scene. Styled in a restrained ivory, red, and black triadic palette with a warm off-white ground, bold crimson accents, and jet-black shadows. A glowing tactical radar display in the corner clearly displays the crisp digital timestamp '2026-12-13 13:22 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "comment_id": 7673114208,
+    "title": "甲板上的紅線推演",
+    "inspiration": "original",
+    "news_inspiration": [],
+    "story": "夜航演習開始前，艦橋指揮室裡一片肅靜，唯有雷達螢幕閃爍著微光。艦長飼養的暹羅貓跳上鋪滿航海圖的長桌，專注地嗅聞著標記艦隊位置的紅色模型，一路將它推向代表暴風圈的墨黑海域。戰術官們看著這場意外的兵棋推演，忍不住相視一笑，決定重新檢視那條險峻的航線。",
+    "number": 3746,
+    "style_picks": {
+      "art_style": "Watercolor",
+      "composition": "Diagonal Composition",
+      "lighting": "Rembrandt Lighting",
+      "texture": "Wireframe Overlay",
+      "color_palette": "Ivory Red and Black Triad"
+    }
   }
 ]
