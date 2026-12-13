@@ -2428,5 +2428,36 @@
     "comment_id": 7676877184,
     "title": "雪山上的破功船長",
     "character": "captain"
+  },
+  {
+    "title": "紅燈籠下的絲綢守護",
+    "prompt": "A handmade stop-motion claymation film still shot with tilt-shift miniature photography, capturing a cozy backstage dressing room in an ancient Kyoto theater. In the sharp selective focus band, a small sculpted clay Siamese cat with visible fingerprint textures and expressive beaded eyes is crouching low on a weathered wooden floor, carefully gripping in its teeth a flowing, opulent emerald-green silk costume sash with shimmering starlight highlights, helping an elderly clay puppet master doll who is adjusting his traditional theatrical robe while sitting before a glowing vanity mirror. Nearby on a wooden stand sits an intricate miniature Japanese puppet. The background and foreground are softly blurred in a miniature toy-like depth of field. Warm crimson light spills from tiny hanging red paper lanterns, casting a soft red-orange glow on the clay characters and wooden surfaces, mixing with deep jewel-toned emerald greens. Tiny handcrafted backstage props clutter the room: miniature wooden trunks, makeup jars, ropes, masks, and a small vintage wooden plaque mounted on the rustic wall clearly displaying the printed text '2026-12-13 21:25 UTC'. Stop-motion animation aesthetic with tangible handcrafted clay textures, tiny textile folds, miniature scale, and rich dramatic theatrical lighting. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "圓胖橘白貓麻糬偷吃食物",
+      "貓伸前爪撥弄或輕拍物品",
+      "黑貓墨墨與青花瓷西洋棋",
+      "灰粉玫瑰與深黑反差色調",
+      "正上方蝴蝶光打在鼻尖",
+      "刺繡拼布與紡織品立體肌理",
+      "深藍靛藍與金色幾何對稱",
+      "四足三花貓在雪梨場景",
+      "高對比硬光與百葉窗條紋光影",
+      "老街傳統市場或麵包店櫥窗",
+      "底片顆粒感與紙質纖維肌理",
+      "螺旋幾何或無限遞歸背景"
+    ],
+    "number": 3748,
+    "style_picks": {
+      "art_style": "Claymation",
+      "composition": "Tilt-Shift Miniature",
+      "lighting": "Red Lantern Glow",
+      "texture": "Silk",
+      "color_palette": "Emerald and Starlight Glow"
+    },
+    "inspiration": "original",
+    "news_inspiration": [],
+    "comment_id": 7680723109,
+    "story": "開演前的後台總是忙碌而充滿魔力，暹羅貓阿墨卻是劇團裡最可靠的助手。每當偶戲師忙著調整人偶關節時，牠總能精準咬住滑落的絲綢戲服，在紅燈籠與星光般的翠綠布景映照下，安靜守護著整場演出的完美序幕。",
+    "idea": "採用手作黏土動畫風格與移軸微縮視角，一隻四足暹羅貓正蹲伏在京都古老劇院的後台化妝間裡，用牙齒小心銜起一條散發祖母綠星光色澤的華麗絲綢戲服腰帶，協助正在對鏡整裝的偶戲師調整衣擺；周遭懸掛的紅燈籠暖光與微縮舞台道具交織出深邃的戲劇張力。"
   }
 ]
