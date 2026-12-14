@@ -2669,5 +2669,35 @@
     "title": "朱紅燈影銜好運",
     "idea": "採用傳統印度米提拉畫（Madhubani Painting）風格與粉彩顆粒肌理，以朱紅與留白為主色調，描繪一隻四足白貓在深夜的東京淺草寺羽子板市集攤位前，正低頭用嘴銜起一支彩繪羽子板並轉頭回眸望向身後遊客，攤位上發光的生物螢光燈籠映照出繁複幾何花紋。",
     "comment_id": 7712884108
+  },
+  {
+    "title": "方塊活字間的貓爪",
+    "prompt": "Playful 3D voxel art and Minecraft-style 3D render with pixelated cubes, blocky textures, and a perfectly symmetrical, centered composition with mirror-like architectural framing. In the center of a vintage movable-type printing workshop, a voxel-style four-legged tabby cat made of pixelated blocks with distinct striped patterns crouches on a central wooden workbench, delicately nudging small cubic lead-type printing blocks with its front paw. The cubical lead type blocks are arranged in neat, balanced arrays in celadon green and ivory white. Scattered symmetrically around the workbench are decorative persimmon-orange papers with fine, delicate feather-like textures, layered soft plumage patterns, and downy edges catching light. At the front-center base of the workbench, clearly visible and etched onto a prominent voxel block plaque, is the text '2026-12-14 22:30 UTC'. Symmetrical workshop background with repeating type cases and shelves. Overhead butterfly key lighting casts a precise, centered downward glow, illuminating the cat's focused face and casting a small, symmetrical shadow under its nose. Soft even illumination, gentle autumnal oriental harmony featuring ripe warm persimmon orange accents against soft grey-green celadon and creamy ivory ground. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "inspiration": "original",
+    "news_inspiration": [],
+    "comment_id": 7716158810,
+    "style_picks": {
+      "art_style": "Voxel / Minecraft Style",
+      "composition": "Symmetrical Composition",
+      "lighting": "Butterfly Lighting",
+      "texture": "Feather Texture",
+      "color_palette": "Persimmon Orange, Celadon Green and Ivory"
+    },
+    "idea": "採用體素/我的世界風格與嚴謹的對稱構圖，一隻四足虎斑貓伏在復古活字印刷廠的中央工作台上，正用前爪小心翼翼地撥動青瓷綠與象牙白相間的方塊鉛字，四周散落著具有細膩羽毛肌理的柿橙色裝飾紙張，頂部投射下的蝴蝶光精準照亮貓咪專注的臉龐。",
+    "number": 3755,
+    "story": "午後的方塊印刷廠裡，老師傅暫時離開去泡茶，留下滿桌尚未排版的活字方塊。這隻好奇的四足貓咪跳上工作台，伸出肉球把柿橙色的羽毛紋紙張與青瓷綠鉛字推成整齊的左右對稱陣列，彷彿在為街角的小報社編排明日的頭條新聞。",
+    "avoid_list": [
+      "粉紅蝴蝶結鈴鐺項圈",
+      "寶石藍眼蓬鬆白貓",
+      "磨砂玻璃光影",
+      "水下焦散光斑",
+      "中式月洞圓窗",
+      "蛇鱗紋理肌理",
+      "低頭用嘴銜物",
+      "5000K冷白日光燈",
+      "水彩暈染紙張肌理",
+      "金箔點綴特效",
+      "夜間場景UTC時間戳"
+    ]
   }
 ]
