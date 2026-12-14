@@ -1304,6 +1304,26 @@
       "zh": "鏤空移位相片拼貼",
       "en": "Cut-Out Displacement Photo Collage",
       "prompt": "cut-out displacement photo collage, sections of a photograph cleanly sliced out and shifted away from their original position, empty silhouette gaps left behind revealing flat color or a second image, crisp cut edges with subtle drop shadows, conceptual analog collage aesthetic"
+    },
+    {
+      "zh": "半寫實厚塗休閒人像",
+      "en": "Semi-Realistic Painterly Casual Portrait",
+      "prompt": "semi-realistic painterly casual portrait, relaxed everyday subject in simple modern clothing, soft visible digital brushwork over smooth realistic anatomy, natural candid pose and gentle expression, warm ambient light, understated lifestyle illustration mood"
+    },
+    {
+      "zh": "空靈霧景閃粉繪畫",
+      "en": "Ethereal Misty Glitter Painting",
+      "prompt": "ethereal misty glitter painting, dreamy scene veiled in pale luminous fog, soft blurred painterly forms fading into haze, fine shimmering glitter particles drifting through the air, delicate pastel light, quiet enchanted fairy-tale atmosphere"
+    },
+    {
+      "zh": "林瀑仙裙空靈人像",
+      "en": "Waterfall Ethereal Gown Portrait",
+      "prompt": "waterfall ethereal gown portrait, figure in a long flowing sheer gown standing before a misty forest waterfall, silky cascading water and moss-covered rocks, fabric trailing in the spray, soft diffused light through the trees, serene fairy-like fine-art photography"
+    },
+    {
+      "zh": "風格化3D動畫電影",
+      "en": "Stylized 3D Animated Film",
+      "prompt": "stylized 3D animated feature film still, expressive characters with exaggerated appealing proportions and large emotive eyes, smooth subsurface-scattered skin, richly detailed cinematic set, warm global illumination, polished family-animation studio rendering"
     }
   ],
   "composition": [
@@ -1576,6 +1596,11 @@
       "zh": "嵌入相片剪貼人物構圖",
       "en": "Inset Photo with Cutout Figure Composition",
       "prompt": "inset photo with cutout figure composition, rectangular photograph panel set into a plain or graphic background, cut-out figure overlapping and breaking out past the panel edges, layered depth between frame and subject, editorial magazine collage layout"
+    },
+    {
+      "zh": "上下疊坐構圖",
+      "en": "Stacked Totem Composition",
+      "prompt": "stacked totem composition, several characters or animals perched one on top of another in a vertical column, each balanced on the head or shoulders of the one below, centered upright tower silhouette, playful vertical stacking"
     }
   ],
   "lighting": [
