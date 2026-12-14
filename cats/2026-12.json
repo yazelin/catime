@@ -2495,5 +2495,36 @@
     "title": "月窗雪徑遇企鵝",
     "story": "大雪紛飛的午後，園內的國王企鵝們搖搖擺擺地踏上每日限定的雪地散步路線。駐守在月洞門旁舊皮革長椅上的長毛貓，忍不住探出頭來，對著這群穿著黑白燕尾服的訪客專注嗅聞，橘紫交錯的藍曬光影將這場跨物種的冬日相遇定格成一首靜謐的詩。",
     "idea": "一幅結合橘紫互補色調的藍曬法（Cyanotype Print）藝術作品，描繪一隻四足長毛貓正趴在札幌動物園木棧道旁的復古皮革長椅上，好奇地低頭嗅聞並尾隨著列隊散步的國王企鵝；背景透過園內中式庭園的月洞圓窗框住漫天飛舞的暴風雪朦朧景象，皮革表面壓印出細膩的藍曬紋理與冷暖交織的光影。"
+  },
+  {
+    "style_picks": {
+      "art_style": "Papercut Art",
+      "composition": "Vertical Calligraphy Poster",
+      "lighting": "Fluorescent Lighting",
+      "texture": "Snake Scale Texture",
+      "color_palette": "Pastel Colors"
+    },
+    "news_inspiration": [],
+    "idea": "採用剪紙藝術與直式書法海報構圖，描繪一隻四足三花貓在深夜自助洗衣店的冷白日光燈下，正好奇地嗅聞並追逐從烘衣機滾筒掉出的粉彩色系絲綢圍巾。畫面背景與洗衣機外殼融入細膩的蛇鱗肌理鏤空雕花，旁邊還有一位戴著耳機打盹的夜班學生。",
+    "inspiration": "original",
+    "comment_id": 7688221810,
+    "number": 3750,
+    "title": "夜半洗衣店的粉彩獵場",
+    "avoid_list": [
+      "貓用前爪撥弄或推動桌上物品",
+      "伏低身子四足蹲踞在木製台面上",
+      "柔和漫射自然光與無刺眼陰影",
+      "灰粉玫瑰色調與深黑高反差",
+      "暴風雪朦朧光線與厚重飛雪遮蔽",
+      "置中對稱構圖與純淨留白背景",
+      "50mm鏡頭搭配自然底片顆粒感",
+      "數位故障雜訊與幾何線框疊加",
+      "手作紙質肌理與立體纖維紋路",
+      "雪梨地標建築與海灘場景",
+      "貓咪無視周遭人群專注盯著眼前目標",
+      "時間戳記刻在木牌或玻璃標示牌上"
+    ],
+    "story": "凌晨兩點的自助洗衣店裡，日光燈管發出微微的電流嗡鳴，只有烘衣機仍在不知疲倦地旋轉。三花貓順著溫熱的蒸氣躍上折疊椅，將沾滿靜電的粉彩圍巾當成獵物般輕咬拉扯，絲毫沒吵醒一旁靠在牆角打盹的年輕學生。",
+    "prompt": "Layered papercut art and vertical East Asian movie poster composition featuring a four-legged calico cat in a late-night laundromat, curiously sniffing, playfully chasing, and lightly tugging at a pastel silk scarf spilling out of an open dryer drum. Framed with multi-layered paper silhouettes, ornamental border elements, shadow depth, and a side calligraphy panel displaying vertical Traditional Chinese characters '深夜洗衣店' alongside a red seal accent, with the timestamp '2026-12-14 05:02 UTC' printed clearly on a small digital clock display. Delicate cutout patterns of overlapping iridescent snake scale texture with sinuous organic sheen and glossy patterned surfaces adorn the laundromat walls and washing machine casings, while a young night-shift student wearing headphones dozes peacefully against the corner wall beside a folding chair. Illuminated by overhead fluorescent lighting in neutral white 5000K with institutional flat illumination, the scene blends dreamy soft pastel tones of gentle pink, lavender, mint, and baby blue across intricate paper-cut layers. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
   }
 ]
