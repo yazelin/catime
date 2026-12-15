@@ -2731,5 +2731,44 @@
     "idea": "非洲未來主義風格數位插畫，左眼戴眼罩、脖圍褪色紅頭巾、左耳帶V型缺口且胸前與四爪雪白的壯碩棕黑虎斑貓「船長」，蹲伏在星際漁港的懸浮燈塔全息星圖台前，正用白色前爪撥動發光的星海航道投影；四周被靛藍、緋紅與純白交織的機械異星花簇環繞，畫面帶有細膩沙質紋理並籠罩在暴風雪朦朧光影中。",
     "inspiration": "original",
     "character": "captain"
+  },
+  {
+    "avoid_list": [
+      "粉紅蝴蝶結鈴鐺項圈",
+      "寶石藍眼蓬鬆白貓",
+      "磨砂玻璃光影",
+      "水下焦散光斑",
+      "中式月洞圓窗",
+      "蛇鱗紋理肌理",
+      "低頭用嘴銜物",
+      "5000K冷白日光燈",
+      "水彩暈染紙張肌理",
+      "金箔點綴特效",
+      "夜間場景UTC時間戳"
+    ],
+    "prompt": "Limited palette editorial illustration in the style of Carson Ellis and The New Yorker, featuring black ink line work and three or four flat high-saturation vivid colors with bold vibrant hues and eye-catching contrast on warm textured paper. In a cozy Paris Left Bank antique bookshop during a winter snowstorm, a sleek, slender four-legged solid-black (#0A0A0A) Bombay-style shorthair cat with satin-sheen fur, long prominent white whiskers, a tiny natural white fur locket tuft (#FFFFFF) on the ventral chest, a single dark-grey (#696969) ring at the slightly curled tail tip, and a single small gold hoop earring (#FFD700) on the left ear from viewer perspective (no earring on the right ear, no collar or clothing) curls elegantly beside a glowing fireplace. The cat rests on a glossy carbon fiber weave and velvet cushion, one front paw gently pressing and playing with a vintage discontinued Paris Metro paper ticket stamped with '2026-12-15 06:25 UTC' in clear English text. Inside the cat's large luminous golden-amber (#D4A017) eyes, warm firelight reflects alongside a recursive Droste effect self-referential loop of infinite repeating bookshelves and picture-within-a-picture reflections. Through the shop window in the background, a heavy falling snow veil and fogged winter street scene appear in a cold blue-white painterly weather mood, contrasting with the warm amber hearth glow and vivid editorial palette. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "season": "winter",
+    "idea": "限色編輯插畫風格，高飽和鮮豔色調中，純黑短毛貓墨墨戴著左耳小金環與胸前白領結毛，窩在巴黎左岸古董書店壁爐前的碳纖維編織天鵝絨靠墊上，前爪正撥弄一張絕版的巴黎地鐵舊紙本車票，窗外是暴風雪朦朧的街景，而牠金琥珀色的眼瞳裡映出爐火與無限遞迴的書海倒影。",
+    "news_inspiration": [
+      "美國加州洛杉磯近郊正式啟用全球最大的「華利斯安納伯格野生動物天橋」（Wallis Annenberg Wildlife Crossing），橫跨十線道的101號高速公路，為美洲獅等野生動物提供安全遷徙通道。",
+      "法國巴黎地鐵正式全面告別紙本車票，此舉旨在減少每年約五億張廢棄紙票對城市環境與街頭造成的垃圾負擔。",
+      "澳洲布里斯本的一處自然保護區透過昆士蘭大學的棲地保育計畫成功復育無尾熊，讓當地無尾熊族群再次蓬勃繁衍。",
+      "南非德班附近的紅樹林溼地重新發現自19世紀以來未曾出現在該南方海域的招潮蟹物種，成為當地溼地復育成功的重要生態指標。"
+    ],
+    "character_name": "墨墨",
+    "number": 3757,
+    "story": "暴風雪籠罩巴黎的冬夜，墨墨優雅地蜷在溫暖壁爐前的天鵝絨靠墊上，對窗外的寒風毫不在意。牠用前爪輕輕按住書店老闆剛收藏的最後一批紙本車票，金琥珀色的雙眼在火光中閃爍，彷彿正透過這張小小的車票，無聲審視著這座城市一個時代的落幕。",
+    "is_seasonal": true,
+    "character": "momo",
+    "style_picks": {
+      "art_style": "Limited Palette Editorial Illustration",
+      "composition": "Recursive / Droste Effect",
+      "lighting": "Snowstorm Haze",
+      "texture": "Carbon Fiber",
+      "color_palette": "High Saturation Vivid"
+    },
+    "inspiration": "法國巴黎地鐵正式全面告別紙本車票，此舉旨在減少每年約五億張廢棄紙票對城市環境與街頭造成的垃圾負擔。",
+    "title": "爐火與最後的車票",
+    "comment_id": 7725934285
   }
 ]
