@@ -2699,5 +2699,37 @@
       "金箔點綴特效",
       "夜間場景UTC時間戳"
     ]
+  },
+  {
+    "character_name": "船長",
+    "news_inspiration": [],
+    "story": "退休後的船長依然習慣在暴風雪夜登上這座連接星海與港口的老燈塔，在全息星圖間為迷途的漁船指引方向。雖然左眼蒙著眼罩、毛髮粗獷不修邊幅，但牠右眼那道銳利的翠綠目光卻比燈塔光束更加堅定，直到雷達跳出成群全息魚群的訊號，這位威風的老大才忍不住偷偷舔了舔嘴角。",
+    "style_picks": {
+      "art_style": "Afrofuturism",
+      "composition": "Encircled-by-Blossoms Composition",
+      "lighting": "Snowstorm Haze",
+      "texture": "Sand Texture",
+      "color_palette": "Navy Crimson and White"
+    },
+    "avoid_list": [
+      "粉紅蝴蝶結鈴鐺項圈",
+      "寶石藍眼蓬鬆白貓",
+      "磨砂玻璃光影",
+      "水下焦散光斑",
+      "中式月洞圓窗",
+      "蛇鱗紋理肌理",
+      "低頭用嘴銜物",
+      "5000K冷白日光燈",
+      "水彩暈染紙張肌理",
+      "金箔點綴特效",
+      "夜間場景UTC時間戳"
+    ],
+    "comment_id": 7721149791,
+    "number": 3756,
+    "prompt": "Afrofuturism digital illustration with rich painterly brushwork, African cultural geometric symbolism, and vibrant cosmic imagery. A literal, four-legged large stocky brown tabby cat with bold black stripes, a broad muscular build, a thick sturdy tail, and scruffy, untidy, coarse uneven fur crouches before a floating holographic star-chart console inside a levitating interstellar harbor lighthouse. The cat has a distinctive M-mark on its forehead, a prominent V-shaped notch on its left ear, a faded red bandana tied loosely around its neck, a crisp white chest bib, and white mitten paws on all four feet. From the viewer's perspective, its left eye socket is permanently concealed by a natural dark-pigmented brown-black fur patch with no fabric patch or straps, while its single right eye glows a piercing emerald green. Raising one white mitten front paw, the cat taps glowing holographic cosmic sea lanes and radar signals of holographic fish schools projected above the console, licking its lips slightly. Clearly displayed in glowing crisp English text on the holographic console interface is the timestamp '2026-12-15 02:25 UTC'. Encircled-by-blossoms composition: the cat and console are framed on all sides by a lush floral wreath border of dense, biomechanical alien flower clusters pressing into the edges of the frame in a bold tricolor contrast of deep navy indigo, vivid crimson accents, and crisp white highlights. Snowstorm atmospheric lighting with muted diffused cold blue-white daylight, a heavy falling snow veil, swirling flurries, and a fogged cosmic harbor in the distance. Overlaid across the entire illustration is a fine sand texture with subtle wind-sculpted desert dune ripples, warm golden granules, and natural grain detail, blending cosmic Afrofuturist design with striking graphic harmony. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "title": "星港燈塔的領航員",
+    "idea": "非洲未來主義風格數位插畫，左眼戴眼罩、脖圍褪色紅頭巾、左耳帶V型缺口且胸前與四爪雪白的壯碩棕黑虎斑貓「船長」，蹲伏在星際漁港的懸浮燈塔全息星圖台前，正用白色前爪撥動發光的星海航道投影；四周被靛藍、緋紅與純白交織的機械異星花簇環繞，畫面帶有細膩沙質紋理並籠罩在暴風雪朦朧光影中。",
+    "inspiration": "original",
+    "character": "captain"
   }
 ]
