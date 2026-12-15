@@ -2871,5 +2871,42 @@
     "story": "花房內的光影被垂直與水平的格柵切割成俐落的幾何區塊，一束明亮的圓形聚光燈正巧落在朱紅柱體與白牆交界處。天真好奇的鈴鈴揚起蓬鬆的尾巴，正全神貫注地弓起後腿、探著頭試圖跳上格狀木紋階梯去追逐那隻小蝴蝶，脖子上的粉紅鈴鐺在極簡空間中隨之微顫。花店老闆在遠處靜靜修剪枝葉，任由這團雪白棉花糖在幾何光影中展開她的微型冒險。",
     "number": 3760,
     "comment_id": 7742605757
+  },
+  {
+    "title": "月光下的午夜飆速",
+    "story": "夜深人靜時，養老院的大理石交誼廳成了老奶奶與虎斑貓的祕密飆車賽道。每當奶奶在遊戲裡甩尾過彎，四隻腳踩在絨毛地毯上的虎斑貓便跟著歪頭緊盯螢幕裡的車尾燈，尾巴隨著引擎聲節奏輕輕擺動。在銀藍月色籠罩的幾何穹頂下，一人一貓透過這場跨世代的午夜冒險，找到了最溫暖的陪伴。",
+    "number": 3761,
+    "avoid_list": [
+      "蛇鱗肌理鏤空雕花",
+      "虹彩蛇鱗光澤",
+      "前爪撥弄物品",
+      "冷白日光燈照明",
+      "德羅斯特遞迴構圖",
+      "暴風雪朦朧夜色",
+      "繁體中文時間戳記",
+      "寶藍與金箔配色",
+      "鏤空錯位拼貼",
+      "深夜懷舊店鋪場景",
+      "貓咪低頭銜物",
+      "斑駁日影與植物"
+    ],
+    "style_picks": {
+      "art_style": "Art Deco",
+      "composition": "Fisheye Lens",
+      "lighting": "Moonlight",
+      "texture": "Marble",
+      "color_palette": "Cool Tones (Blue / Teal)"
+    },
+    "prompt": "An Art Deco style illustration with 1920s elegance, gold and black geometric patterns, and luxurious symmetry, captured through an ultra-wide fisheye lens with strong barrel distortion, exaggerated foreground, and a 360-degree feel. Inside a vintage Parisian nursing home lounge with polished marble walls, natural vein patterns, and a geometric vaulted ceiling, a four-legged tabby cat crouches on a plush rug, leaning closely toward a glowing television screen and intensely pawing at a speeding racing car in a video game. Beside the cat sits a silver-haired grandmother wearing reading glasses, focused intently on holding and operating a game controller. On the corner of the television screen or a sleek vintage Art Deco wall clock, the crisp English text '2026-12-15 20:25 UTC' is clearly displayed. Cool moonlight streams through tall geometric windows, casting a gentle silvery glow and cool blue-teal color grading with icy undertones across the smooth marble surfaces and quiet nighttime atmosphere. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "idea": "一幅裝飾藝術（Art Deco）風格的作品，透過超廣角魚眼鏡頭的誇張弧線捕捉巴黎養老院的復古大理石交誼廳，一隻四足虎斑貓正俯身湊近閃爍的電視螢幕，全神貫注地追逐畫面裡飛馳的遊戲跑車，身旁坐著一位戴著老花眼鏡、正專注操控遊戲手把的銀髮老奶奶。整座對稱幾何建築線條的大理石空間浸潤在窗外灑落的清冷月光中，呈現出深邃迷人的藍青冷色調。",
+    "inspiration": "法國巴黎近郊塞里斯（Serris）一間養老院引進電玩遊戲《俠盜獵車手6》（GTA 6）作為長者娛樂活動，一名82歲奶奶首次嘗試便愛上這款遊戲，不僅藉此緩解喪偶之痛，也幫助長輩們訓練手指靈活度並促進社交互動。",
+    "comment_id": 7748812332,
+    "news_inspiration": [
+      "美國加州拉森火山國家公園的科學家發現了一種名為「火變形蟲」（Incendiamoeba cascadensis）的新物種，能在高達攝氏63度的熱泉中進行細胞分裂與繁殖，打破了複雜細胞生物耐熱極限的科學紀錄。",
+      "法國巴黎近郊塞里斯（Serris）一間養老院引進電玩遊戲《俠盜獵車手6》（GTA 6）作為長者娛樂活動，一名82歲奶奶首次嘗試便愛上這款遊戲，不僅藉此緩解喪偶之痛，也幫助長輩們訓練手指靈活度並促進社交互動。",
+      "考古學家在瓜地馬拉佩滕省（Petén）的馬雅遺址中，順著過去盜墓者留下的地道，意外發現了兩座塵封超過1,500年且未被破壞的古代馬雅王室陵墓，並出土了玉墜、貝殼項鍊及中美洲低地最古老的完整石烤盤等珍貴文物。",
+      "澳洲布里斯本一座公園透過打造安全且有雄性無尾熊陪伴的棲息環境，成功讓當地一度銳減的無尾熊族群數量回升並重新繁衍生息。",
+      "一名攝影師在美國加州聖塔克魯茲捕捉到松鼠突襲驚嚇幼年大雕鴞的逗趣瞬間，該作品從全球112個國家超過一萬件參賽照片中脫穎而出，奪得2026年搞笑野生動物攝影獎總冠軍。"
+    ]
   }
 ]
