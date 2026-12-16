@@ -3018,5 +3018,45 @@
     "character": "captain",
     "inspiration": "original",
     "number": 3764
+  },
+  {
+    "news_inspiration": [
+      "台灣國立台灣大學研究團隊於台南發現距今約40萬至80萬年前的河口鱷化石，這項重大科學發現可能改寫紀錄，成為目前全球已知最古老的河口鱷化石。",
+      "瑞典於默奧大學的科學家在霍亂弧菌等細菌中發現一種名為GlpT的營養轉運蛋白，該通道同時也是毒素與抗生素進入細胞的關鍵弱點，為未來治療細菌感染帶來新契機。",
+      "澳洲辛普森沙漠發生溫馨一幕，一隻野生澳洲野犬媽媽主動攔下路過駕駛並反覆吠叫求助，成功引導駕駛從坍塌的沙洞中救出她被活埋的幼犬。",
+      "考古學家在瓜地馬拉佩滕省順著古老的盜墓者隧道進行探索時，意外發現兩座保存完好且長達1,500多年未被開啟的馬雅王室古墓。"
+    ],
+    "is_seasonal": true,
+    "story": "冬日寒風吹進老街市場，貪吃的麻糬熟門熟路地鑽進小吃攤老闆娘特意留給牠的迷你暖桌裡，圓胖的身軀把被窩塞得滿滿當當。暖桌被爐裡烘得暖洋洋，牠只探出那顆右半邊橘斑的圓腦袋，琥珀色大眼睛緊緊鎖定旁邊烤得微焦膨脹的年糕，連粉紅鼻頭都忍不住跟著抽動，盤算著等老闆娘一轉身就要大快朵頤。",
+    "character_name": "麻糬",
+    "avoid_list": [
+      "前爪撥動或按壓物件",
+      "四足虎斑貓",
+      "暴風雪與冷藍光影",
+      "德羅斯特遞迴效應",
+      "鏽蝕斑駁金屬紋理",
+      "拼貼與邊框構圖",
+      "燈塔與海港場景",
+      "聚光燈與高對比光影",
+      "左耳缺口與翠綠單眼",
+      "褪色紅頭巾與白胸毛",
+      "精準UTC時間戳標記",
+      "老舊復古室內空間"
+    ],
+    "idea": "這幅日式漫畫風格插畫以青花藍白為主調並點綴水彩潑濺墨點，在電影感打光下呈現樹枝棲坐般的層次構圖：一隻右半臉與右耳帶橘斑、粉紅鼻頭有橘點的圓胖橘白貓麻糬，正把整個圓滾滾的身體與橘色右前腳全縮進老街小吃攤後的迷你暖桌被窩裡，只露出一顆大圓眼呆萌頭顱，全神貫注地緊盯並輕嗅著桌邊青花瓷盤上的烤年糕，後方還有攤販老闆娘正忙碌烹煮熱湯的身影。",
+    "number": 3765,
+    "title": "暖桌裡的小吃巡邏員",
+    "prompt": "Japanese manga style illustration with clean ink lines, screentone shading, watercolor splatter and ink-spray texture, dripping pigment, scattered dots and splashes, organic fluid stains, cobalt indigo brushwork on a clean white ground, porcelain blue and white palette with bright orange accents, crisp two-tone oriental elegance. Slightly low viewing angle with airy elevated storybook framing, structured like a branch-perched tiered composition where a wooden beam and market counter sweep across the frame as a natural ledge, framed by winter foliage and hanging Traditional Chinese market banners. A chubby rounded shorthair orange-and-white cat Mochi is tucked completely inside a cozy mini kotatsu quilt behind a winter old-street food stall, wearing a tiny winter knit neck warmer, its spherical torso and solid bright orange right front paw mitten hidden under the blanket while its pure white left front paw peeks slightly at the quilt edge. Only Mochi's round head pokes out: white base coat, solid bright orange right half-face mask from nose bridge across right cheek to right ear (left face entirely pure white, no tabby stripes), large round amber eyes, and a pink nose with a tiny orange center dot. Mochi stares intently and sniffs at puffed, slightly charred grilled mochi cakes on a blue-and-white porcelain plate beside the mini kotatsu, with subtle dynamic action lines around its twitching nose. In the soft background, a female food stall owner is busy cooking steaming hot soup over a stove. Cinematic lighting with volumetric light rays cutting through winter steam, dramatic shadows, high dynamic range, film-quality mood. Clearly displaying the text '2026-12-16 11:25 UTC' in clean cobalt ink lettering in the corner. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "character": "mochi",
+    "comment_id": 7769046541,
+    "inspiration": "original",
+    "season": "winter",
+    "style_picks": {
+      "art_style": "Manga",
+      "composition": "Perched-on-a-Branch Composition",
+      "lighting": "Cinematic Lighting",
+      "texture": "Watercolor Splatter & Ink Spray",
+      "color_palette": "Porcelain Blue and White"
+    }
   }
 ]

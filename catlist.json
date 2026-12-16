@@ -35704,5 +35704,18 @@
     "character": "captain",
     "inspiration": "original",
     "number": 3764
+  },
+  {
+    "is_seasonal": true,
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-16_1125_UTC.webp",
+    "character_name": "麻糬",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "status": "success",
+    "number": 3765,
+    "title": "暖桌裡的小吃巡邏員",
+    "character": "mochi",
+    "inspiration": "original",
+    "season": "winter",
+    "timestamp": "2026-12-16 11:25 UTC"
   }
 ]
