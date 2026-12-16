@@ -3091,5 +3091,36 @@
     "title": "花簇與鱗紋間的凝視",
     "character": "momo",
     "story": "閉館後的美術館展廳安靜得連腳步聲都聽不見，策展人剛將一本蛇皮紋精裝攝影集與新修剪的白山茶花擺上高台。墨墨無聲地躍上展台制高點，金琥珀色的雙眼專注地凝視著書籍封面，隨即優雅地選好位置準備趴下小憩，彷彿自己也是這場極簡特展中最具靈氣的館藏。"
+  },
+  {
+    "news_inspiration": [],
+    "number": 3767,
+    "title": "紫夜金絲星象圖",
+    "style_picks": {
+      "art_style": "Embroidery",
+      "composition": "Scattered All-Over Composition",
+      "lighting": "Giant Moon Glow",
+      "texture": "Paper Quilling",
+      "color_palette": "Deep Violet and Gold"
+    },
+    "idea": "採用細膩刺繡藝術風格並融合立體衍紙捲曲紋理，在深紫描金的夜色與一輪巨月輝映下，展現散點平鋪構圖的沙漠天文台露天觀星坪。一隻四足純白波斯貓正俯身低頭，專注地用鼻尖輕嗅並推動黃銅星象儀上的金線刻度，周圍散落著幾隻仰望夜空的耳廓狐與觀測員遺留的捲軸星圖。",
+    "prompt": "A detailed handcrafted embroidered illustration fused with 3D paper quilling art on a visible textured linen fabric base, depicting an open-air desert observatory star-viewing terrace at night under a giant, glowing lunar disc. Scattered all-over composition with a decorative, edge-to-edge wallpaper-like repeat-pattern feel, balanced rhythmic spacing, and multiple distributed small motifs with no single dominant focal point. In the lower-left area, a four-legged pure white Persian cat with fluffy fur, lowered head, and pink nose, intently sniffing and nudging the gold wire markings on a brass celestial astrolabe instrument. Scattered around the terrace are several small fennec foxes with large ears, sitting or curled up, gazing up at the starry night sky, alongside rolled and unfurled paper parchment star charts, astronomical scrolls, celestial instruments, and small desert flora. In the upper sky, an enormous pale silver lunar disc filling the background with a luminous halo and radiating silver backlight, surrounded by intricate coiled paper quilling swirls, delicate curling paper loops, and fine metallic gold embroidery forming celestial orbits, constellations, and nebulae. Deep royal purple night sky expanse traced with shimmering metallic gold thread outlines, rich jewel-toned indigo, violet, and gold palette. Dense visible needlework with satin stitches, French knots for starry constellations, raised dimensional quilled paper strips, and layered textile textures. Along an embroidered decorative banner or unfurled scroll at the bottom edge, clearly and legibly stitched in fine gold lettering: '2026-12-16 18:55 UTC'. The nocturnal scene features cold pale silver rim lighting, long delicate shadows, and glowing metallic highlights across the textile and paper artwork. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "comment_id": 7782223944,
+    "inspiration": "original",
+    "story": "當沙漠天文台的觀測員暫時離開去沖泡薄荷茶時，這隻白貓悄悄溜進了露天觀星坪。牠沿著散落滿地的星圖小徑漫步，好奇地嗅探著黃銅星象儀上閃耀的金絲軌道，而幾隻路過的耳廓狐也安靜地蹲在一旁。在巨大滿月的溫柔銀輝與深紫金線交織的夜幕下，這群夜行生靈彷彿正共同解讀著宇宙的古老密碼。",
+    "avoid_list": [
+      "前爪撥動或按壓物件",
+      "四足虎斑貓",
+      "暴風雪與冷藍光影",
+      "德羅斯特遞迴效應",
+      "鏽蝕斑駁金屬紋理",
+      "拼貼與邊框構圖",
+      "燈塔與海港場景",
+      "聚光燈與高對比光影",
+      "左耳缺口與翠綠單眼",
+      "褪色紅頭巾與白胸毛",
+      "精準UTC時間戳標記",
+      "老舊復古室內空間"
+    ]
   }
 ]
