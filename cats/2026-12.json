@@ -2944,5 +2944,41 @@
     "story": "廢棄造船廠舉辦了一場別開生面的跨國工業區路跑，來自世界各地的跑者沿著巨型鐵鏽龍門吊架下的賽道奔馳。這隻在廠區巡邏的黑白花貓毫不怯場，四腳並用地在跑者腳邊靈活穿梭，甚至一躍跳上閃爍著紫色霓虹的路標指引方向，成為整場賽事最受矚目的領跑員。",
     "comment_id": 7754592417,
     "inspiration": "在緬甸古城蒲甘（Bagan），約兩千名來自13個國家的跑者近日齊聚聯合國教科文組織世界遺產阿難陀寺，參加第8屆蒲甘路跑賽並穿梭於古佛塔群之間體驗文化運動之旅。"
+  },
+  {
+    "news_inspiration": [
+      "在澳洲一處沙漠中，一隻澳洲野犬（Dingo）媽媽成功攔下一名路過駕駛並尋求協助，順利救出自己被活埋的幼犬。",
+      "在美國愛達荷州，一名休班的除雪車司機在暴風雪中主動為載有新生兒的救護車開道長達50英里，確保嬰兒平安送醫。",
+      "科學家在西澳大利亞發現古老晶體，為地球早在40多億年前就已開始形成大陸與地殼循環提供了最新科學證據。",
+      "在西班牙巴塞隆納，運動飲料品牌開特力（Gatorade）宣布重返巴塞隆納足球俱樂部，成為該球隊的官方運動科學與補水合作夥伴。"
+    ],
+    "title": "微光裡的四十億年",
+    "style_picks": {
+      "art_style": "Magazine Cover Layout",
+      "composition": "Blurred Foreground Occlusion",
+      "lighting": "Blacklight / UV Glow",
+      "texture": "Rust / Weathered",
+      "color_palette": "Monochrome / Black and White"
+    },
+    "idea": "採用黑白單色雜誌封面排版風格，透過前景虛化的斑駁鐵鏽實驗室儀器遮擋視角，捕捉一隻四足虎斑貓在西澳大利亞地質研究中心內，低頭嗅聞並用鼻尖輕觸黑光燈下散發強烈螢光反應的遠古鋯石晶體樣本，後方研究員正專注記錄數據。",
+    "story": "在布滿歲月鏽蝕痕跡的岩礦分析室裡，研究員剛將四十億年前的古老晶體置於紫外線檢測儀下。實驗室常客虎斑貓靈巧地跳上工作台，好奇地將鼻尖湊向那顆在黑光中發出刺眼白光的微小礦石，彷彿正替人類確認地球最初大陸誕生的祕密。",
+    "number": 3763,
+    "prompt": "Black and white monochrome editorial magazine cover photography, print publication layout with bold vertical English typography overlay reading 'WESTERN AUSTRALIA GEOLOGY', an issue number, a barcode, and the timestamp '2026-12-16 04:25 UTC' printed cleanly in the corner. Shot on 50mm lens, f/1.8, shallow depth of field, candid editorial style with film grain and rich tonal range. An intimate peeking composition glimpsed through a blurred foreground occlusion of heavily rusted, weathered metal laboratory instruments with oxidized patina, peeling paint layers, and aged industrial decay partly covering the lens. On the lab workbench inside a Western Australian geological research center, a four-legged tabby cat lowers its head to sniff and lightly touch its nose against a tiny ancient zircon crystal sample glowing intensely with bright ultraviolet luminescence under a blacklight UV lamp. In the softly out-of-focus background, a researcher in a lab coat concentrates on recording data. High contrast dramatic shadows and bright highlights from the glowing fluorescent crystal against the dark monochrome lab interior. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "inspiration": "科學家在西澳大利亞發現古老晶體，為地球早在40多億年前就已開始形成大陸與地殼循環提供了最新科學證據。",
+    "comment_id": 7759231383,
+    "avoid_list": [
+      "蛇鱗肌理鏤空雕花",
+      "虹彩蛇鱗光澤",
+      "前爪撥弄物品",
+      "冷白日光燈照明",
+      "德羅斯特遞迴構圖",
+      "暴風雪朦朧夜色",
+      "繁體中文時間戳記",
+      "寶藍與金箔配色",
+      "鏤空錯位拼貼",
+      "深夜懷舊店鋪場景",
+      "貓咪低頭銜物",
+      "斑駁日影與植物"
+    ]
   }
 ]
