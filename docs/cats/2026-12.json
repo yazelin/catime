@@ -2908,5 +2908,41 @@
       "澳洲布里斯本一座公園透過打造安全且有雄性無尾熊陪伴的棲息環境，成功讓當地一度銳減的無尾熊族群數量回升並重新繁衍生息。",
       "一名攝影師在美國加州聖塔克魯茲捕捉到松鼠突襲驚嚇幼年大雕鴞的逗趣瞬間，該作品從全球112個國家超過一萬件參賽照片中脫穎而出，奪得2026年搞笑野生動物攝影獎總冠軍。"
     ]
+  },
+  {
+    "idea": "採用紫黑白三色撕紙拼貼效果與無透視正交投影構圖，在斑駁鐵鏽舊化的廢棄工業造船廠龍門吊架上，一隻四足黑貓正壓低身軀穿梭於多國馬拉松跑者之間，並躍過生鏽的紫光霓虹路標。畫面邊緣保留手工撕紙的粗糙纖維白邊，紫紅與深紫霓虹燈管照亮了金屬鏽蝕的立面。",
+    "style_picks": {
+      "art_style": "Torn Paper Collage",
+      "composition": "Orthographic Projection",
+      "lighting": "Neon Lighting",
+      "texture": "Rust / Weathered",
+      "color_palette": "Purple, Black and White"
+    },
+    "avoid_list": [
+      "蛇鱗肌理鏤空雕花",
+      "虹彩蛇鱗光澤",
+      "前爪撥弄物品",
+      "冷白日光燈照明",
+      "德羅斯特遞迴構圖",
+      "暴風雪朦朧夜色",
+      "繁體中文時間戳記",
+      "寶藍與金箔配色",
+      "鏤空錯位拼貼",
+      "深夜懷舊店鋪場景",
+      "貓咪低頭銜物",
+      "斑駁日影與植物"
+    ],
+    "news_inspiration": [
+      "在緬甸古城蒲甘（Bagan），約兩千名來自13個國家的跑者近日齊聚聯合國教科文組織世界遺產阿難陀寺，參加第8屆蒲甘路跑賽並穿梭於古佛塔群之間體驗文化運動之旅。",
+      "在澳洲一處沙漠中，一隻澳洲野犬（Dingo）媽媽為了拯救被活埋的幼犬，機警地在路邊攔下一名駕駛車輛的男子並引導其成功救出小狗。",
+      "在瓜地馬拉的馬雅遺址中，考古學家順著盜墓者留下的舊地道深入探索，意外發現了兩座從未被開啟過的古代馬雅墓室以及具有特奧蒂瓦坎風格的珍貴文物。",
+      "在巴西聖保羅州的馬里利亞市（Marília），一隻名叫皮圖科（Pituco）的小狗因溫馨的街頭事蹟成為當地動物保護運動的象徵，甚至啟發了專屬漫畫書與城市公園的誕生。"
+    ],
+    "prompt": "A mixed media torn paper collage art piece in a flat, straight-on orthographic projection with no perspective distortion, featuring visible rough fibrous torn paper edges, layered paper textures, and faint notebook paper lines. The scene is rendered in a bold tricolor aesthetic dominated by rich violet, deep black, and paper white, with warm rusted orange-brown accents on corroded metal. At an abandoned industrial shipyard, a colossal weathered gantry crane structure spans horizontally in flat layered cutouts of oxidized, peeling rust. Below, a crowd of diverse international marathon runners with race bibs sprint along an industrial course. In the foreground, a nimble black cat is caught mid-motion, crouched low and leaping dynamically over a rusted metal directional sign illuminated by glowing violet and purple neon tubes. The glowing sign displays Traditional Chinese text '造船廠工業區路跑' with an arrow. In the upper-left corner, stamped in neat black vintage typography on a torn white paper scrap, is the text: '2026-12-16 00:25 UTC' and 'SHIPYARD INDUSTRIAL MARATHON'. The composition is completely flat, technical illustration style with layered paper silhouettes, jagged hand-torn paper edges forming wet surface reflections, glowing neon outlines, and intricate industrial corrosion textures, framed by rough, irregular, fibrous white torn-paper borders against dark violet and deep black ink shadows. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "title": "鐵鏽賽道的紫光領跑員",
+    "number": 3762,
+    "story": "廢棄造船廠舉辦了一場別開生面的跨國工業區路跑，來自世界各地的跑者沿著巨型鐵鏽龍門吊架下的賽道奔馳。這隻在廠區巡邏的黑白花貓毫不怯場，四腳並用地在跑者腳邊靈活穿梭，甚至一躍跳上閃爍著紫色霓虹的路標指引方向，成為整場賽事最受矚目的領跑員。",
+    "comment_id": 7754592417,
+    "inspiration": "在緬甸古城蒲甘（Bagan），約兩千名來自13個國家的跑者近日齊聚聯合國教科文組織世界遺產阿難陀寺，參加第8屆蒲甘路跑賽並穿梭於古佛塔群之間體驗文化運動之旅。"
   }
 ]
