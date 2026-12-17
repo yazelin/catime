@@ -3351,5 +3351,36 @@
     "prompt": "A candid documentary photograph captured through a fisheye wide-angle lens with strong barrel distortion, looking down and very close at a sleek, slender four-legged solid-black shorthair cat named Momo curled on a plush, rumpled deep purple velvet cushion inside a cozy winter antique bookstore. The cat, a natural Bombay-style shorthair with satin-sheen black fur showing subtle warm undertones, has its front paw reaching out to gently touch and nudge the page of an open antique botanical illustration book spread on the cushion before it. On its left ear (viewer's left perspective), a single tiny 3mm gold hoop earring glints on the mid-ear edge; on its ventral upper chest, a tiny, natural white fur locket tuft is visible; on the tip of its tail curled nearby, a subtle single dark-grey ring is visible. Its large, luminous golden-amber eyes reflect the warm glow from a nearby brick fireplace on one side and the faint bioluminescent deep blue-green radiance emitted by living fluorescent mushrooms inside a glass terrarium jar on the other. Glinting gold leaf edges on the old botanical pages and fine dust motes catch the dual-tone contrast of warm fiery orange and deep violet ambient light. Extreme wide-angle perspective with exaggerated foreground curvature, wrapping the bookshelf-lined interior into a rounded frame, showing floorboards, stacked old books, and a blazing hearth. Low-angle intimate viewpoint. Captured on film, 8mm fisheye lens, f/2.8, ISO 1600, natural grainy candid texture, motion blur on the edge of the paw, authentic documentary photo aesthetic. Discreetly printed in small, pale amber digital timestamp font in the bottom-right corner: '2026-12-17 18:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
     "character_name": "墨墨",
     "story": "冬夜的舊書店裡，爐火劈啪作響，空氣裡飄著舊紙與暖木的氣息。墨墨選中了最靠近壁爐的紫色天鵝絨靠墊，修長的身軀優雅蜷起，偶爾伸出爪子輕輕翻動攤在膝前的老舊圖鑑，像在檢視哪一頁最適合入眠。爐火在牠金琥珀色的眼中跳躍，角落玻璃瓶裡微弱的螢光蕈正靜靜陪著這位挑剔的夜讀客。"
+  },
+  {
+    "avoid_list": [
+      "貓低頭嗅聞物品",
+      "伸出前爪輕撥物體",
+      "老街傳統市場攤販",
+      "右半臉橘斑橘白貓麻糬",
+      "左耳金環純黑貓墨墨",
+      "閃光燈直打紀實街拍",
+      "青橙與橘紫互補色調",
+      "透明玻璃瓶與生態瓶",
+      "冬日溫馨場景",
+      "大面積留白負空間構圖",
+      "翻閱古董書籍與圖鑑",
+      "畫面角落時間戳記文字"
+    ],
+    "news_inspiration": [],
+    "inspiration": "original",
+    "story": "深夜的水族館控製室只剩下儀表板的微光，透過百葉窗篩落的條紋光影切過空氣。灰白虎斑貓「阿青」跳上控制台，四足輕踩著金屬邊緣，在分格畫面中一步步緊跟著窗外漂浮的藍色水母游動軌跡，彷彿正在與這片微縮的星海對話。",
+    "comment_id": 7818626700,
+    "prompt": "An illustrated storybook page layout with multiple irregular manga panels, pastel bokeh illustration and painterly digital rendering style, cool blue-teal color grading with icy undertones and deep oceanic hues. At the top, a decorative title banner reads in Traditional Chinese: '深夜的控制室：阿青與水母的對話' and '2026-12-17 19:43 UTC' prominently displayed in small, neat typography on an illuminated digital data display/instrument panel in the scene. The panels depict a slice-of-life storybook narrative in a vintage aquarium control room with film-noir mood, dramatic venetian blind striped lighting, and hard parallel light-and-shadow bands cutting across the interior. A grey-and-white tabby cat named '阿青' (A-Qing) walks carefully along the metal ledge and console of the control panel, intently following glowing bioluminescent blue jellyfish swimming just outside a large circular observation window. The jellyfish emit soft, ethereal luminescence that interacts with the water. In the foreground/side, the back of a diver in a wetsuit/gear is seated at a workstation, holding a clipboard and recording data under the dim green-blue glow of vintage dials, gauge clusters, and control panels. Swirling nebula stardust texture, cosmic clouds of violet and deep blue pigment, scattered white star specks, heavy colorful light dots, and shimmering galactic particles suffuse the water and air. Soft pastel bokeh dots, dreamy candy-accented lighting dots, and reflections on glass and metallic surfaces. Integrated dialogue/narrative box in Traditional Chinese: '阿青悄悄踩在控制台邊緣，目光緊跟著窗外漂流的微光...'. Shoujo manga panel flow, hand-drawn painterly texture, serene and quiet deep-sea nighttime atmosphere, storybook illustration aesthetic. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "idea": "採用粉彩光點繪畫風格與藍青冷色調，透過故事插畫分格呈現一隻灰白虎斑貓在充滿百葉窗條紋光的復古水族館控製室中，專注地沿著發光的圓形觀測窗追逐游動的發光水母，身旁還有一名正在記錄數據的潛水員背影，整體畫面融合星雲星塵肌理，營造夢幻而靜謐的深海光影。",
+    "title": "藍光裡的深海追逐",
+    "number": 3775,
+    "style_picks": {
+      "art_style": "Pastel Bokeh Illustration",
+      "composition": "Illustrated Story Panel Layout",
+      "lighting": "Venetian Blind Light",
+      "texture": "Nebula Stardust Texture",
+      "color_palette": "Cool Tones (Blue / Teal)"
+    }
   }
 ]
