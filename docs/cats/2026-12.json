@@ -3250,5 +3250,38 @@
     },
     "comment_id": 7798365602,
     "title": "錄影帶店的叮噹午後"
+  },
+  {
+    "character": "captain",
+    "news_inspiration": [],
+    "avoid_list": [
+      "貓低頭嗅聞物品",
+      "35mm或50mm底片顆粒街拍",
+      "極簡幾何負空間構圖",
+      "冷藍青色調調色",
+      "黑白單色高對比攝影",
+      "背景模糊人類配角",
+      "斑駁鐵鏽金屬質感",
+      "純白貓或虎斑貓主角",
+      "強對比輪廓背光效果",
+      "角落顯示時間戳記",
+      "貓蹲伏或四足特寫",
+      "紫金或青橙霓虹配色"
+    ],
+    "prompt": "A Chinese ink wash painting and sumi-e style illustration blending minimalist black ink brushwork and flowing gradients on toothy rice paper with a flat lay overhead Knolling photography composition. On an old weathered wooden table inside a coastal lighthouse, Captain—a large, stocky, four-legged brown classic tabby cat (#5C4033) with bold black stripes (#1A1A1A), a broad muscular build, a thick sturdy tail, and scruffy, untidy, coarse uneven fur—lies naturally crouched on all fours. He has a distinctive M-mark on his forehead, a prominent V-shaped notch in his left ear, a white chest bib (#FFFFFF), four white mitten paws, and a faded red bandana (#CD5C5C) tied loosely around his neck. From the viewer's perspective, his left eye is permanently concealed by a natural dark-pigmented fur patch (#2B1B0E) covering the eye socket (strictly a natural fur marking, no fabric or leather patch, no straps), while his single visible right eye is piercing emerald green (#50C878) with a circular catchlight, intensely gazing at the seafood. With one thick white front mitten paw, Captain playfully bats and inspects a single dried fish along the edge of a nautical chart. Arranged neatly around him at 90-degree angles in an organized grid layout on the clean tabletop are maritime instruments, a brass compass, coiled rope knots, signal flags, spare fishing gear, and rows of air-dried fish. The artwork features chalky soft-pastel grain texture, powdery pigment dragged over toothy paper with broken granular strokes revealing the paper grain, soft smudged blending, and a matte velvety crayon finish. Lit by even frontal ring light illumination, the scene showcases a bold orange and violet complementary palette, contrasting vivid warm orange ink and pastel washes against deep purple shadows for striking graphic energy. Visually integrated and clearly written in crisp ink lettering on the corner of the nautical map on the table is the exact text '2026-12-17 10:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "comment_id": 7802968640,
+    "number": 3772,
+    "style_picks": {
+      "art_style": "Chinese Ink Wash",
+      "composition": "Knolling Photography",
+      "lighting": "Ring Light",
+      "texture": "Chalky Soft-Pastel Grain",
+      "color_palette": "Orange and Violet Complementary"
+    },
+    "inspiration": "original",
+    "story": "退休巡邏的「船長」今天在燈塔內親自盤點碼頭物資。牠在整齊鋪排的羅盤、繩索與備用漁具間慢條斯理地巡視，用粗壯的白爪輕撥著剛晾好的小魚乾，雖然戴著眼罩神情依舊威嚴肅穆，但眼角餘光卻早已被那排最香的乾魚牢牢吸住。",
+    "idea": "結合寫意水墨畫與鳥瞰排列攝影（Knolling）構圖，在海邊燈塔內部環形光照的老木桌上，壯碩的虎斑貓「船長」以自然的四足姿態伏臥於整齊排列的航海儀器、繩結、訊號旗與風乾魚穫之間，用一隻白色前爪撥弄檢視地圖邊緣的一尾乾魚，畫面融入墨韻暈染、橘紫互補色調與粉彩顆粒肌理。",
+    "character_name": "船長",
+    "title": "燈塔方寸點兵錄"
   }
 ]
