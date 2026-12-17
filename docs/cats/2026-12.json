@@ -3382,5 +3382,36 @@
       "texture": "Nebula Stardust Texture",
       "color_palette": "Cool Tones (Blue / Teal)"
     }
+  },
+  {
+    "avoid_list": [
+      "貓低頭嗅聞物品",
+      "伸出前爪輕撥物體",
+      "老街傳統市場攤販",
+      "右半臉橘斑橘白貓麻糬",
+      "左耳金環純黑貓墨墨",
+      "閃光燈直打紀實街拍",
+      "青橙與橘紫互補色調",
+      "透明玻璃瓶與生態瓶",
+      "冬日溫馨場景",
+      "大面積留白負空間構圖",
+      "翻閱古董書籍與圖鑑",
+      "畫面角落時間戳記文字"
+    ],
+    "news_inspiration": [],
+    "idea": "霧面紙玻璃風格呈現一隻四足三花貓穩穩蹲踞在天文台圓頂內側的巨型黃銅望遠鏡支架橫桿上，宛如棲坐樹枝般俯瞰下方忙碌調整星圖的觀測員，牠正專注地凝視並用嘴銜住一條從儀器逸出的發光絲流，將其引向半空中的星象投影。整體採用莫蘭迪色調與斑駁光影，透過半透明的層疊質感營造出靜謐而奇幻的觀測空間。",
+    "title": "星軌上的守望者",
+    "comment_id": 7824545225,
+    "prompt": "A delicate translucent frosted glass-paper layered illustration in a storybook art style, capturing an airy elevated observatory scene. High on an interior horizontal brass bracket beam of a massive astronomical telescope, a four-legged calico cat (tricolor patches of ginger, black, and white) is firmly crouched and perched like a bird on a tree branch. The cat leans forward intently, holding a luminous, glowing filament flow of ethereal light strands gently in its mouth, guiding the radiant glowing threads toward a floating, mid-air celestial star projection and constellation map. Below in the vast observatory dome interior, viewed from a slightly low, sweeping angle, an astronomer is dimly visible working at a curved desk, adjusting star charts and instruments under soft mottled light. Crafted with layered, semi-transparent frosted glass and delicate textured paper silhouettes, creating a sense of depth, soft translucency, and quiet elegance. Subtle dappled light and scattered patches of soft luminance filter through the dome's geometric structural framework, casting mottled shadow patterns. Color palette of muted Morandi tones: dusty greys, desaturated soft pastels, muted sage, aged brass ochre, faded indigo, and soft cream, with the only vibrant glow coming from the delicate, luminous light threads. Discreetly and neatly printed in the lower right corner, the text reads: '2026-12-17 23:25 UTC' in clean, minimal traditional observatory log typography. Serene, poetic, minimalist fairytale-like atmosphere, intimate scale within a grand architectural space. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "inspiration": "original",
+    "story": "這座高海拔天文台的夜班觀測員早就發現，每當望遠鏡對準深空星雲時，總會有一隻三花貓爬上高處的橫桿陪班。今晚儀器校準意外產生了肉眼可見的微光絲流，貓咪立刻低伏身子、靈巧地銜住那道光線，彷彿在替人類牽引失落的星軌。觀測員停下筆，在斑駁的儀器微光裡靜靜記錄下這場跨物種的深夜校準。",
+    "style_picks": {
+      "art_style": "Frosted Paper-Glass",
+      "composition": "Perched-on-a-Branch Composition",
+      "lighting": "Dappled Light",
+      "texture": "Glowing Filament Flow",
+      "color_palette": "Morandi Color Palette"
+    },
+    "number": 3776
   }
 ]
