@@ -35755,5 +35755,18 @@
     "timestamp": "2026-12-17 00:55 UTC",
     "inspiration": "original",
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-17_0055_UTC.webp"
+  },
+  {
+    "character": "lingling",
+    "character_name": "鈴鈴",
+    "title": "紅燈籠下的冬日琉璃夢",
+    "inspiration": "original",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-17_0425_UTC.webp",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "is_seasonal": true,
+    "number": 3770,
+    "timestamp": "2026-12-17 04:25 UTC",
+    "season": "winter",
+    "status": "success"
   }
 ]

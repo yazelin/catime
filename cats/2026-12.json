@@ -3184,5 +3184,40 @@
       "精準UTC時間戳標記",
       "老舊復古室內空間"
     ]
+  },
+  {
+    "prompt": "A mixed media artwork on textured woven silk blending vibrant pop art screenprint with fluid ink-bleed wash technique, illustrating a contained miniature winter wonderland inside a giant, bulbous transparent glass greenhouse vessel bottle. Inside the massive refractive glass jar, the literal four-legged cat Lingling—an extremely fluffy pure white #FFFFFF longhaired Ragdoll-like cat with voluminous cloud-like fur, a tiny round face almost hidden in fur, huge round sapphire-blue #0F52BA eyes, pale pink #FFB6C1 nose and inner ears, wearing a pink #FF69B4 ribbon bow collar with a small golden #FFD700 bell clearly visible and centered beneath the bow knot, and an enormous feathery white plume tail—is playfully stepping in snow and powdered sugar beside a snow-covered retro miniature popcorn machine. Lingling has one paw extended, dabbing at scattered, colorful popped corn and falling red holly berries on the snow-covered ground, leaving tiny fluffy paw prints behind her. Inside the jar's micro-greenhouse setting, warm glowing red paper lanterns hang from miniature glasshouse ribs, casting a rich crimson and warm orange glow. Outside the transparent glass border, blurry silhouettes of curious children are peering in, smiling and watching. Pop art aesthetics feature bold Ben-Day dots, thick graphic ink outlines, vibrant saturated primary colors, and Warhol-inspired patterns, seamlessly fused with fluid silk ink-bleed diffusion, soft blurred wash edges, delicate feathering stains, and woven silk fabric texture. In a discrete stamp or graphic ribbon at the bottom right corner, the date and time is clearly printed in neat typography: '2026-12-17 04:25 UTC'. Intricate refractive glass highlights, high saturation contrast of vivid reds, golds, and blues, festive oriental winter greenhouse ambience, eye-catching energetic palette, edge-to-edge full composition. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "character": "lingling",
+    "character_name": "鈴鈴",
+    "style_picks": {
+      "art_style": "Pop Art",
+      "composition": "Inside-the-Glass-Vessel Composition",
+      "lighting": "Red Lantern Glow",
+      "texture": "Ink-Bleed on Silk",
+      "color_palette": "High Saturation Vivid"
+    },
+    "title": "紅燈籠下的冬日琉璃夢",
+    "avoid_list": [
+      "貓低頭嗅聞物品",
+      "35mm或50mm底片顆粒街拍",
+      "極簡幾何負空間構圖",
+      "冷藍青色調調色",
+      "黑白單色高對比攝影",
+      "背景模糊人類配角",
+      "斑駁鐵鏽金屬質感",
+      "純白貓或虎斑貓主角",
+      "強對比輪廓背光效果",
+      "角落顯示時間戳記",
+      "貓蹲伏或四足特寫",
+      "紫金或青橙霓虹配色"
+    ],
+    "inspiration": "original",
+    "idea": "在融合普普藝術與絲質暈染墨紋風格的巨大透明玻璃溫室暖房玻璃瓶內，極度蓬鬆如雲朵的白貓鈴鈴正戴著聖誕紅蝴蝶結，踩在一台覆雪的復古爆米花機旁，伸出爪子撥弄滿溢落地的彩色爆米花與飛落的紅色冬青漿果，在玻璃器皿內的雪地與糖霜中留下無數蓬鬆小腳印。",
+    "news_inspiration": [],
+    "number": 3770,
+    "is_seasonal": true,
+    "story": "冬日溫室內安置著一盞盞紅燈籠，透出溫暖喜慶的光芒。貪玩的鈴鈴戴著亮麗的聖誕紅蝴蝶結項圈，好奇地鑽進巨大玻璃景觀容器中的微型冬日溫室，興奮地伸爪輕撥聖誕爆米花機彈出的彩球與雪花，伴隨著頸間叮噹作響的鈴聲，在雪泥與糖霜中滾出無數毛茸茸的腳印。溫室外探頭觀看的小朋友被她毛茸茸像棉花糖般的滑稽動作逗得哈哈大笑。",
+    "season": "winter",
+    "comment_id": 7795137543
   }
 ]
