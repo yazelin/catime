@@ -3283,5 +3283,38 @@
     "idea": "結合寫意水墨畫與鳥瞰排列攝影（Knolling）構圖，在海邊燈塔內部環形光照的老木桌上，壯碩的虎斑貓「船長」以自然的四足姿態伏臥於整齊排列的航海儀器、繩結、訊號旗與風乾魚穫之間，用一隻白色前爪撥弄檢視地圖邊緣的一尾乾魚，畫面融入墨韻暈染、橘紫互補色調與粉彩顆粒肌理。",
     "character_name": "船長",
     "title": "燈塔方寸點兵錄"
+  },
+  {
+    "comment_id": 7809115273,
+    "avoid_list": [
+      "貓低頭嗅聞物品",
+      "35mm或50mm底片顆粒街拍",
+      "極簡幾何負空間構圖",
+      "冷藍青色調調色",
+      "黑白單色高對比攝影",
+      "背景模糊人類配角",
+      "斑駁鐵鏽金屬質感",
+      "純白貓或虎斑貓主角",
+      "強對比輪廓背光效果",
+      "角落顯示時間戳記",
+      "貓蹲伏或四足特寫",
+      "紫金或青橙霓虹配色"
+    ],
+    "character": "mochi",
+    "style_picks": {
+      "art_style": "Impressionism",
+      "composition": "Frame Within a Frame",
+      "lighting": "Direct Flash",
+      "texture": "Inflatable PVC",
+      "color_palette": "Vermilion and White"
+    },
+    "number": 3773,
+    "news_inspiration": [],
+    "idea": "在老街傳統市場的雜貨攤前，圓胖的橘白貓麻糬正隔著朱紅色與白色充氣PVC塑膠遮雨棚及層疊貨架構成的框中框，好奇地伸出橘色右前爪撥弄一個充氣PVC紅球玩具，呈現印象派碎筆觸與閃光燈直打的朱紅留白視覺。",
+    "prompt": "An Impressionist oil painting on canvas with textured, visible broken brushstrokes, painterly dabs, and a luminous vermilion and white palette, capturing a candid snapshot moment in a Taiwanese traditional market on an old street. A chubby, rounded shorthair cat named Mochi sits tucked amidst layered wooden shelves and frames, viewed through a natural frame-within-a-frame composition formed by puffy, high-gloss red and white inflatable PVC plastic tarps and stall canopies. Curled in a nested opening, the spherical, short-legged cat leans forward with wide, curious round amber eyes #FFBF00 and a pink nose with a tiny orange dot, extending its solid orange right front paw like a mitten to poke a bright vermilion inflatable PVC red toy ball on the shelf. The cat's left face is entirely pure white #FFFFFF, while its right half-face (viewer's right) has a solid orange #FF8C00 patch extending from the nose bridge across the right cheek to the right ear. Its body features a white base with a heart-shaped orange saddle on its upper back, an orange-and-white ringed tail, a white belly, and a pure white left front paw. The coat is solid orange and white with no tabby stripes or mackerel patterns. High-gloss inflatable toys, hanging red balloon-like items, and stacked wooden crates clutter the market grocery stall, with blurred background vendors laughing under market awnings. Lighting mimics a harsh direct flash combined with plein air sunlight, casting hard shadows and blown-out white highlights on glossy PVC, juxtaposing bold cinnabar red with crisp negative-space whites and warm dappled tones. Painted in the lower corner or edge is the timestamp text '2026-12-17 14:22 UTC' in crisp, legible Traditional Chinese market-style or neat typography. Frame-in-frame depth, impressionistic paint texture, layered foreground borders, vibrant market atmosphere. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "character_name": "麻糬",
+    "story": "市場早市剛歇，雜貨攤老闆擺出充氣PVC塑膠玩具與紅氣球，圓滾滾的麻糬趁隙鑽進店鋪層層木框與充氣帆布間。牠被一隻在風中滾動的朱紅色充氣塑膠小球吸引，伸出像戴了手套的橘色前腳試圖按住它，琥珀色大眼瞪得滾圓，逗得隔壁攤商哈哈大笑。",
+    "inspiration": "original",
+    "title": "朱紅框中的膨脹甜夢"
   }
 ]
