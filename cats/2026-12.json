@@ -3538,5 +3538,35 @@
       "color_palette": "Ink Black and Pale Mist Blue"
     },
     "title": "霧藍夜班洗衣貓"
+  },
+  {
+    "inspiration": "original",
+    "story": "末班車停駛在被遺忘的隧道深處，潮濕的苔蘚吞噬了冰冷的鐵皮座椅，唯有破損的緊急霓虹燈牌閃爍著刺眼的紅光。黑貓伏在積水的車廂地板上，熟練地用爪子撥弄著殘留在地上的米白地圖，彷彿在確認某個通往地表的秘密出口。重疊的影像中，過往乘客的殘影彷彿仍在注視著牠的每一步。",
+    "news_inspiration": [],
+    "idea": "暗黑恐怖概念藝術風格的多層相片疊拼構圖：在廢棄的地下捷運車廂內，牆面與扶手被厚重潮濕的苔蘚覆蓋，一隻黑貓低頭嗅聞並用前爪撥開一張被血紅色霓虹燈光照亮的米白色舊地圖，背景重疊著乘客模糊殘影的相片層次。",
+    "comment_id": 7843335983,
+    "prompt": "A dark horror concept art piece utilizing a multi-layered composition of overlapping photographs stacked in layers with offset edges, partial transparency, and scrapbook-like physical depth. Set inside a decaying, abandoned underground subway car, where rusted metal walls, handrails, and seats are heavily enveloped in thick, damp, living green moss and dripping vegetation reclaiming the steel interior. On the puddle-strewn floor, a sleek black cat is crouched low, intently sniffing and using its front paw to nudge and pull open a worn, crumpled, ivory-toned vintage subway transit map. The map and cat are vividly illuminated by an eerie, blood-red glow from a damaged emergency neon sign nearby reading '緊急出口' (Emergency Exit) in Traditional Chinese and flickering red overhead emergency lights, casting sharp crimson reflections on wet surfaces. Ghostly, translucent photo layers and blurry, double-exposed silhouettes of shadowy past passengers overlap in the background, appearing like haunting residual memories staring into the scene. The aesthetic is heavily detailed dark horror concept art with gothic dread, textured paper borders, torn photographic film edges, tape marks, and offset collaged layers. The palette is a restricted triadic scheme of jet-black, vivid blood-red neon, and warm ivory/off-white, contrasted by deep moss greens. Clearly stamped in the corner as an archival timestamp on an offset photographic strip or overlay is the text '2026-12-18 14:25 UTC' along with '末班車' in Traditional Chinese typography. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "number": 3781,
+    "style_picks": {
+      "art_style": "Dark Horror Concept Art",
+      "composition": "Layered Photo Overlap Composition",
+      "lighting": "Neon Lighting",
+      "texture": "Moss Overgrowth",
+      "color_palette": "Ivory Red and Black Triad"
+    },
+    "title": "苔蘚車廂的迷途者",
+    "avoid_list": [
+      "天文台圓頂與黃銅儀器",
+      "伸爪撲追發光物體",
+      "星雲塵埃與發光微粒",
+      "絲綢絹本與描金質感",
+      "藍金與孔雀藍配色",
+      "百葉窗條紋光影",
+      "溫室與玻璃容器場景",
+      "粉紅蝴蝶結白貓鈴鈴",
+      "UTC時間戳記角標",
+      "半透明發光幽靈與光流",
+      "復古懷舊室內舞台"
+    ]
   }
 ]
