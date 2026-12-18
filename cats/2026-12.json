@@ -3444,5 +3444,38 @@
       "畫面角落時間戳記文字"
     ],
     "idea": "採用電影分鏡的藝術風格與引導線構圖，一隻銀白虎斑貓在老式天文台的圓頂観測室內，沿著銅製星軌儀的長長軌道疾速奔跑並追逐一束反射光斑。百葉窗條紋光透過紗網薄透肌理的防塵簾灑落在地面，全圖以寶藍、銀白與描金的色調呈現，畫面充滿戲劇張力與動態感。"
+  },
+  {
+    "avoid_list": [
+      "貓低頭嗅聞物品",
+      "伸出前爪輕撥物體",
+      "老街傳統市場攤販",
+      "右半臉橘斑橘白貓麻糬",
+      "左耳金環純黑貓墨墨",
+      "閃光燈直打紀實街拍",
+      "青橙與橘紫互補色調",
+      "透明玻璃瓶與生態瓶",
+      "冬日溫馨場景",
+      "大面積留白負空間構圖",
+      "翻閱古董書籍與圖鑑",
+      "畫面角落時間戳記文字"
+    ],
+    "idea": "在星雲輝光籠罩的水晶溫室花房中，純白蓬鬆的布偶貓鈴鈴正奮力躍起撲向一隻穿梭於晶瑩剔透水晶花卉與懸掛金絲風鈴間的發光金翅蝴蝶，畫面以古絹絹本質感的『空靈水晶花卉』藝術風格呈現滿版特寫，交織孔雀藍與描金細節。",
+    "news_inspiration": [],
+    "character": "lingling",
+    "prompt": "An antique oriental silk scroll painting in the style of ethereal crystalline floral art on aged silk with visible silk weave, warm sepia patina, delicate crease lines, and weathered manuscript texture. A dramatic full-bleed, frame-filling, dense edge-to-edge close-up composition. At the center, Lingling, an extremely fluffy pure white four-legged longhair cat with voluminous cloud-like fur, leaps energetically upward through the air, mid-pounce with outstretched paws revealing pink paw pads, her enormous feathery white plume tail swishing dynamically. She has a small round face nearly hidden in immense fluffy white fur, huge round sapphire-blue #0F52BA eyes wide with excitement and focus, a tiny pale pink #FFB6C1 nose, and pale pink inner ears. Centered on her neck is a vibrant pink #FF69B4 ribbon bow collar with a small gleaming golden #FFD700 bell clearly visible and centered right below the bow knot. Her fur is entirely pure snowy white without any colored points, patches, or markings. She leaps toward a glowing golden-winged butterfly fluttering among hanging gold windchimes and dense, luminous crystalline flowers. Translucent, frosted glass-like blossoms with glowing inner light, prismatic petals, and intricate botanical structures fill the scene, with sparkling shattered crystal petals and shimmering dust scattering like cosmic stardust. The background is a crystal conservatory greenhouse enveloped in a nebula cosmic glow of ethereal purple, deep peacock blue, and teal-blue expanses, illuminated by soft colorful starfield haze and glowing particles. Intricate metallic gold outlines and gold leaf detailing trace the translucent flora, vines, and hanging windchimes, conveying jewel-toned oriental opulence. Discreetly inscribed in fine, neat antique dark ink in the upper right corner reads: '2026-12-18 05:15 UTC' alongside a subtle decorative traditional border. The framing is immersive and tight, cropped close to the dense action with no empty margins, blending antique silk scroll textures with ethereal crystalline glow and golden brushwork. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "story": "對亮晶晶事物毫無抵抗力的鈴鈴，在花店深處的水晶溫室裡盯上了一隻穿梭於琉璃花叢間的金色蝴蝶。她一邊搖晃著脖子上的粉紅鈴鐺一邊奮力躍起追撲，卻因踩空差點撞上擺滿水晶花雕的木架，嚇得打了個噴嚏往後彈跳，驚動了滿室如星塵般飛散的璀璨水晶花瓣。",
+    "style_picks": {
+      "art_style": "Ethereal Crystalline Florals",
+      "composition": "Full-Bleed Frame Fill",
+      "lighting": "Nebula Cosmic Glow",
+      "texture": "Aged Silk Scroll",
+      "color_palette": "Peacock Blue and Gold"
+    },
+    "character_name": "鈴鈴",
+    "inspiration": "original",
+    "comment_id": 7831100149,
+    "number": 3778,
+    "title": "琉璃花影撲金蝶"
   }
 ]
