@@ -3608,5 +3608,42 @@
     "character_name": "麻糬",
     "is_seasonal": true,
     "idea": "時尚編輯攝影風格，採用移軸微縮效果俯拍老街轉角一間緋紅與烏黑主調的潮流咖啡烘焙坊，在黃金時刻的斜陽下，胖嘟嘟的橘白貓麻糬鑽進蓋著緋紅格紋被的迷你暖桌裡只露出右半臉帶橘斑的扁圓頭，正瞪大雙眼盯著桌旁烤得微焦的年糕，畫面疊加著極簡的線框透明質感結構線，營造出前衛又溫馨的冬日街頭大片。"
+  },
+  {
+    "news_inspiration": [
+      "印度知名沙雕藝術家蘇達爾桑·帕特奈克（Sudarsan Pattnaik）於瑞士盧塞恩（Lucerne）獲頒2026年瑞士國際藝術與文化獎終身成就獎，成為首位獲得此殊榮的印度沙雕藝術家。",
+      "美國加州亨廷頓海灘（Huntington Beach）近期成功野放一批海龜幼龜，標誌著當地海洋保育與生態復育的重要里程碑。",
+      "南非第四古老城鎮格拉夫-雷內特（Graaff-Reinet）的歷史飯店Drostdy Hotel加入「South Africa Less Travelled」聯盟，並榮獲2026年奢華生活方式獎的卡魯區最佳奢華歷史飯店殊榮。",
+      "不丹在印度孟買（Mumbai）舉行的2026年「為地球奮鬥獎」（Earthshot Prize）頒獎典禮上，憑藉卓越的環保成果奪得「保護與恢復自然」類別大獎。"
+    ],
+    "character_name": "船長",
+    "title": "海潮生生不息的守望",
+    "avoid_list": [
+      "天文台圓頂與黃銅儀器",
+      "伸爪撲追發光物體",
+      "星雲塵埃與發光微粒",
+      "絲綢絹本與描金質感",
+      "藍金與孔雀藍配色",
+      "百葉窗條紋光影",
+      "溫室與玻璃容器場景",
+      "粉紅蝴蝶結白貓鈴鈴",
+      "UTC時間戳記角標",
+      "半透明發光幽靈與光流",
+      "復古懷舊室內舞台"
+    ],
+    "inspiration": "美國加州亨廷頓海灘（Huntington Beach）近期成功野放一批海龜幼龜，標誌著當地海洋保育與生態復育的重要里程碑。",
+    "character": "captain",
+    "story": "在亨廷頓海灘清晨的碼頭防波堤下，一隻剛破殼的迷途小海龜正努力越過粗糙的岩石。身經百戰的「船長」伏低壯碩的身軀，用粗厚的前爪溫柔地在沙石邊引導方向，威嚴的右眼帶著專注與呵護，守望著這隻小生命順利游向大海。晨光穿透碼頭晨霧，勾勒出老貓斑駁的紅頭巾與歷經風霜的堅毅輪廓。",
+    "number": 3783,
+    "prompt": "Whiteboard marker drawing on glass with slightly faded ink, hand-drawn line art, and a casual sketch feel, blended with a carbon fiber weave pattern, glossy clear coat finish, and modern industrial aesthetic. A shallow depth-of-field close-up with intimate near-object framing depicts Captain, a large, stocky, four-legged brown (#5C4033) classic tabby cat with bold black (#1A1A1A) stripes, a distinctive forehead M-mark, a white (#FFFFFF) chest bib, white mitten paws on all four feet, a thick sturdy tail, and a scruffy, untidy, slightly coarse coat of uneven length. Captain's left eye (viewer perspective) is permanently concealed by a natural dark-pigmented fur patch (#2B1B0E) covering the eye socket—no fabric or leather eye patch and no straps—while his single right eye is a piercing emerald green (#50C878). He has a prominent V-shaped notch on his left ear and wears a loosely tied, faded red (#CD5C5C) bandana around his neck. Crouching low on the rough rocks atop a coastal pier breakwater at Huntington Beach at dawn, Captain gently places a thick white mitten paw near the sand and gravel to guard and guide a tiny, newly hatched sea turtle crawling toward the ocean waves. The subject is sharp against a creamy blurred background with soft bokeh showing faint ocean surf and a distant lighthouse through morning mist. Styled in a bold yet refined tri-tone palette of cobalt blue, ivory, and rust orange, featuring saturated deep blue fields, creamy off-white highlights, and earthy burnt-orange accents, with marker strokes and tactile detail emphasis. Dramatic cinematic lighting with volumetric light rays and deep shadows creates high dynamic range and a film-quality mood. The text '2026-12-18 21:25 UTC' is clearly handwritten in English whiteboard marker ink in the lower corner of the glass. Exclude any fabric or leather eye patches, straps, two visible eyes, intact left ear, missing bandana, sleek fur, orange or grey tabby coloring, blue eyes, or anthropomorphic traits. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "comment_id": 7853839208,
+    "style_picks": {
+      "art_style": "Whiteboard Marker Art",
+      "composition": "Shallow Depth-of-Field Close-up",
+      "lighting": "Cinematic Lighting",
+      "texture": "Carbon Fiber",
+      "color_palette": "Cobalt Blue, Ivory and Rust Orange"
+    },
+    "idea": "在海邊碼頭的防波堤頂端，一幅以白板記號筆畫（Whiteboard Marker Art）風格創作的淺景深特寫，呈現獨眼虎斑貓「船長」俯身守護著剛爬上岸並準備游向大海的初生小海龜，背景隱約可見波濤與遠方燈塔，運用鈷藍、象牙白與鏽橙色的記號筆線條、筆刷塗抹與碳纖維編織紋理，並帶有戲劇性的電影感打光。"
   }
 ]
