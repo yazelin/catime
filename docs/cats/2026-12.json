@@ -3711,5 +3711,41 @@
     ],
     "title": "黑光下的苔痕",
     "story": "古蹟重開前夕，修復師架起紫外線檢驗燈檢查壁畫殘跡，一隻誤闖的野貓卻跳上長梯，以背影回眸瞥向鏡頭後繼續用爪緣輕推泥沙。潮濕的苔蘚沿著象牙白浮雕蔓延，微弱的描金線條在黑光下像一道未乾的墨痕。牆角幾名工程人員停下測量，屏息看著這場無人排練的夜間交接。"
+  },
+  {
+    "style_picks": {
+      "art_style": "Thermal Imaging",
+      "composition": "Doppelganger Mirror Composition",
+      "lighting": "Snowstorm Haze",
+      "texture": "Prismatic Rainbow Flare",
+      "color_palette": "High Saturation Vivid"
+    },
+    "comment_id": 7862223428,
+    "news_inspiration": [
+      "不丹獲認證為瘧疾消除國，成為南亞公共衛生與生態保育領域的重要里程碑。",
+      "英國的預期壽命攀升至歷史新高，主要受惠於60歲以上族群死亡率下降。",
+      "美國太空總署釋出南希·葛蕾絲·羅曼太空望遠鏡拍攝的超高解析度宇宙全景影像，展現獵戶座星雲等壯麗天體結構。",
+      "委內瑞拉奧里諾科河流域慶祝瀕危鱷魚野放復育成果，被譽為生態奇蹟。"
+    ],
+    "number": 3786,
+    "avoid_list": [
+      "天文台圓頂場景",
+      "黃銅望遠鏡與軌道",
+      "百葉窗條紋光影",
+      "星雲星塵宇宙光芒",
+      "孔雀藍與描金配色",
+      "貓咪追逐發光微粒或光斑",
+      "低頭嗅聞或用爪撥弄小物",
+      "黃金時刻斜陽與金色輪廓光",
+      "背景模糊記錄數據的人物或幽靈",
+      "多格漫畫與電影分鏡排版",
+      "深海藍青冷色調",
+      "半透明層疊與霧面紙玻璃質感"
+    ],
+    "story": "生態保育員剛結束瀕危鱷魚的野放儀式，河面卻捲起罕見的冰霧與強風。黑貓弓起四肢蹲伏在溼滑的木棧板上，熱感應鏡頭裡牠與水面倒影形成錯位的雙生輪廓，連幼鱷冰涼的鱗片也被折射出刺眼的彩光。這場冷熱交織的凝視，替河域復育寫下最荒誕卻真實的註腳。",
+    "prompt": "Infrared thermal imaging photograph of a four-legged black cat crouched with arched limbs on a slick wooden dock at a muddy wildlife release station along the Orinoco River in Venezuela, staring intently across a puddle at a newly surfaced juvenile crocodile. Doppelganger mirror composition with uncanny symmetry and surreal twin framing, the cat's warm red-yellow heat signature forming a shifted twin silhouette against its cool blue reflection in the water while the cold-scaled crocodile refracts sharp prismatic rainbow flare texture, iridescent lens-glow streaks, and scattered spectral light spots. Heavy falling snow veil and snowstorm atmospheric lighting with muted diffused daylight, fogged distance, visibility obscured by flurries, and a bold, high-saturation red-yellow-blue heat map color gradient with energetic contrast. Shot on a 35mm lens at f/1.8 with subtle sensor grain and candid documentary framing, with crisp OSD text reading '2026-12-19 06:14 UTC' in the corner. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "idea": "在委內瑞拉奧里諾科河畔的泥濘野放站旁，一隻四腳黑貓正緊盯著剛爬上岸的幼鱷並隔著水窪對峙，整幅畫面以熱成像風格呈現，結合鏡像異我構圖、暴風雪朦朧感、稜鏡彩虹光斑與高飽和鮮豔色。",
+    "inspiration": "委內瑞拉奧里諾科河流域慶祝瀕危鱷魚野放復育成果，被譽為生態奇蹟。",
+    "title": "冷熱雙生的河畔"
   }
 ]
