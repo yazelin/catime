@@ -3960,5 +3960,37 @@
     ],
     "comment_id": 7876363226,
     "story": "木屋窗邊的測繪桌攤開著索道藍圖，橘白貓低頭嗅著麻繩結點，仔細比對每段承重弧度。牆面與桌布上的影子卻悄悄錯位，將牠的身形拉長成懸吊於樹冠間的緩慢旅伴。分格畫卷裡，現實的繩索與錯位的投影一同守望著森林通道的每一次安全交會。"
+  },
+  {
+    "number": 3793,
+    "style_picks": {
+      "art_style": "Fashion Editorial",
+      "composition": "Orthographic Projection",
+      "lighting": "Underwater Caustics",
+      "texture": "Sheer Gauze Mesh",
+      "color_palette": "Duotone"
+    },
+    "news_inspiration": [],
+    "comment_id": 7878615192,
+    "title": "裁縫檯上的波光",
+    "story": "裁縫師剛離開去取剪刀，這隻三花貓便熟練地巡視著未完成的禮服樣板，彷彿在替布料做最後的觸感驗收。透過懸掛的薄紗簾幕，泳池反射的水波光影在打版紙上跳動，把嚴謹的製衣檯變成波光粼粼的伸展台。角落裡一位學徒正舉起反光板微調光線，讓貓咪與幾何裁片在雙色調畫面中達成奇異的平衡。",
+    "inspiration": "original",
+    "idea": "以時尚編輯攝影呈現，在巴黎高級訂製服工坊的長桌上，一隻四足三花貓正用前肢壓住絲緞布料並嗅聞粉筆線，鏡頭採正交投影俯拍，水下焦散光穿過紗網薄透肌理灑落，整體以鈷藍與暖赭雙色調顯影。",
+    "avoid_list": [
+      "UTC時間戳記",
+      "貓爪撥弄物件",
+      "安第斯修復古蹟",
+      "墨黑淡霧藍配色",
+      "四足黑貓主角",
+      "潮濕苔蘚覆蓋",
+      "引導小海龜行動",
+      "鏡面水窪倒影",
+      "邊緣輪廓光",
+      "底片顆粒質感",
+      "靜謐憂鬱氛圍",
+      "繁體中文招牌",
+      "擬人化配件貓咪"
+    ],
+    "prompt": "A candid fashion editorial photograph taken from a direct orthographic projection overhead top-down view (flat-lay, straight-on flat rendering with zero perspective distortion) of a long wooden tailoring table inside a Paris haute couture atelier. In the center, a four-legged calico cat (tricolor calico) presses its front paws firmly onto a piece of folded silk satin fabric while leaning down to sniff white tailor chalk lines on drafting pattern paper. Unfinished garment patterns, fabric shears, pins, measuring tapes, and thread spools are neatly scattered across the table. Rippling underwater caustic lighting and refracted sun shafts dance across the entire surface, filtering through sheer gauze mesh curtains and fine translucent netting, casting shimmering wave-like light patterns over the cat, fabric, and drafting paper. The image is rendered in a strict duotone color treatment restricted only to deep cobalt blue and warm ochre, creating bold graphic contrast with a modern design feel. In the upper corner, a tailor's apprentice holds a metallic reflector disc partially in frame to bounce light. Inscribed clearly and neatly onto the margin of an atelier document or pattern paper near the top edge is the timestamp '2026-12-20 01:53 UTC' in precise mechanical typography. Shot on a medium format camera from a true vertical orthographic bird's-eye perspective, 50mm flat-field lens, f/2.8, natural ambient daylight filtering through water-caustic reflections, authentic film grain, high-end editorial styling, documentary-style texture, no lens distortion, magazine-quality lighting. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
   }
 ]
