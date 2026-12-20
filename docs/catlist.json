@@ -36070,5 +36070,16 @@
     "model": "gpt-image-2 (codex-image-service / $imagegen)",
     "character_name": "墨墨",
     "inspiration": "在北半球迎來2026年冬至之際，夏威夷檀香山（美國）預計享有最長日照，而阿拉斯加朱諾（美國）白晝最短，吸引天文迷關注季節更替。"
+  },
+  {
+    "number": 3801,
+    "timestamp": "2026-12-20 23:30 UTC",
+    "title": "雷光蒸籠裡的麻糬",
+    "inspiration": "original",
+    "status": "success",
+    "character_name": "麻糬",
+    "character": "mochi",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-20_2330_UTC.webp"
   }
 ]

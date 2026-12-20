@@ -4235,5 +4235,42 @@
     "character_name": "墨墨",
     "inspiration": "在北半球迎來2026年冬至之際，夏威夷檀香山（美國）預計享有最長日照，而阿拉斯加朱諾（美國）白晝最短，吸引天文迷關注季節更替。",
     "story": "冬至夜深，舊書店的窗外寒氣逼人，墨墨輕盈地躍上高聳的木製梯架頂端。牠伸出修長的前爪，輕輕撥動一具古老天文天球儀上的冬至刻度指針，靜靜看著機關發出細微轉動聲。大而圓的金琥珀色眼睛在黑白光影中微亮，牠居高臨下地守候著這年最漫長的冬夜，彷彿在為舊書店調整星軌與時間。"
+  },
+  {
+    "number": 3801,
+    "idea": "以新中式珠寶工筆插畫與直式書法海報構圖呈現，圓滾滾的橘白貓麻糬在暴雨夜市的藍青冷色調中，四肢踏著紙箱邊緣伸出橘色手套右前腳撥弄剛出爐的熱包子，上方閃電電光映亮牠放大的琥珀色瞳孔與細膩閃光亮粉效果。",
+    "title": "雷光蒸籠裡的麻糬",
+    "style_picks": {
+      "art_style": "Neo-Chinese Jeweled Gongbi Illustration",
+      "composition": "Vertical Calligraphy Poster",
+      "lighting": "Lightning Strike Glow",
+      "texture": "Sparkle Glitter Accents",
+      "color_palette": "Cool Tones (Blue / Teal)"
+    },
+    "inspiration": "original",
+    "character_name": "麻糬",
+    "avoid_list": [
+      "水下焦散光影",
+      "玻璃容器內貓咪",
+      "低頭嗅聞物件",
+      "橘白貓穿梭巡邏",
+      "描金描邊質感",
+      "斜射光束與霧氣",
+      "四足貓伏低身形",
+      "角落UTC時間戳記",
+      "雙色調強烈對比",
+      "古董手工紙張紋理",
+      "折射玻璃邊緣光暈",
+      "室內工作坊場景"
+    ],
+    "character": "mochi",
+    "story": "雷雨突襲老街夜市，攤販們忙著收起帆布，唯獨麻糬硬是塞進剛好能卡住圓肚皮的竹蒸籠紙箱裡不肯走。一道閃電劈亮藍青色的雨幕，剛出籠的肉包香氣讓牠雙眼瞬間放大兩倍，伸出右前腳小心翼翼地推向箱角。老闆回頭看見這顆在亮粉雨滴中發光的麻糬，忍不住笑著多留了一顆給牠當宵夜。",
+    "news_inspiration": [
+      "在越南胡志明市，這座城市於2026年世界旅遊獎中首度獲選為「世界最佳城市目的地」，展現東南亞都市觀光的新亮點。",
+      "在美國加州亨廷頓海灘，保育團體近期野放海龜幼苗，為南加州海岸的海洋生態復育增添暖心進展。",
+      "在南非格拉夫-里內特，歷史悠久的德羅斯迪飯店入選2026年奢華生活風格大獎卡魯地區最佳歷史遺產飯店，帶動文化旅遊熱度。",
+      "在英國，最新統計顯示當地平均餘命攀上歷史新高，主要由60歲以上族群死亡率下降所推動。"
+    ],
+    "prompt": "A vertical Neo-Chinese jeweled gongbi illustration and East Asian poster composition depicting Mochi, a literal chubby, four-legged shorthair cat with a spherical torso and short stubby legs, squeezed inside a damp cardboard box holding bamboo steamers at a pouring rain night market. Mochi has a pure white #FFFFFF base coat with solid orange #FF8C00 patches without any tabby stripes: the viewer's right side of the face has a solid orange mask extending from the nose bridge across the right cheek to the right ear, while the left side of the face is entirely pure white; a distinct heart-shaped orange saddle is visible on its upper back; its right front paw is a solid orange mitten up to the wrist, while its left front paw is entirely pure white; white belly, large round dilated amber #FFBF00 eyes, pink #FFB6C1 nose with a tiny orange center dot, and an orange-and-white ringed tail. Mochi rests its paws on the edge of the wet cardboard box, reaching forward with its orange right front paw to gently nudge a freshly-steamed, glowing hot white bun sitting on a bamboo steamer basket tray.\n\nSetting & Atmosphere: A torrential storm at an old-street night market, blue-teal and indigo cold rainy tones, vendors packing up canvas tarps in the background. A vivid blue-white crackling lightning bolt cuts through the dark stormy sky above, illuminating the scene and reflecting dramatically as star-shaped highlights in Mochi's wide amber eyes. Shimmering, glittery rain particles, sparkling glow dust, and glowing steam rise around the hot bun like delicate floating embers and gem-like droplets. Ornate gold foil fine lines, intricate jeweled gem-like embellishments, and meticulous gongbi ink brushwork with mineral pigments detail every raindrop, box edge, and whisker.\n\nPoster Elements & Typography: Vertical East Asian poster framing with decorative ornamental borders, delicate gold-leaf filigree, and red seal stamps. On the left side, an elegant vertical calligraphy panel in Traditional Chinese brush calligraphy reads: '雷雨夜市 蒸籠暖香' and clearly displays the exact text '2026-12-20 23:30 UTC' in crisp, legible golden Traditional Chinese and English typography. Cinematic composition, high-contrast dramatic lightning illumination, rich decorative textures, gold accents, and deep jewel-toned blue, cyan, and gold palette. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
   }
 ]
