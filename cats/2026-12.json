@@ -3992,5 +3992,41 @@
       "擬人化配件貓咪"
     ],
     "prompt": "A candid fashion editorial photograph taken from a direct orthographic projection overhead top-down view (flat-lay, straight-on flat rendering with zero perspective distortion) of a long wooden tailoring table inside a Paris haute couture atelier. In the center, a four-legged calico cat (tricolor calico) presses its front paws firmly onto a piece of folded silk satin fabric while leaning down to sniff white tailor chalk lines on drafting pattern paper. Unfinished garment patterns, fabric shears, pins, measuring tapes, and thread spools are neatly scattered across the table. Rippling underwater caustic lighting and refracted sun shafts dance across the entire surface, filtering through sheer gauze mesh curtains and fine translucent netting, casting shimmering wave-like light patterns over the cat, fabric, and drafting paper. The image is rendered in a strict duotone color treatment restricted only to deep cobalt blue and warm ochre, creating bold graphic contrast with a modern design feel. In the upper corner, a tailor's apprentice holds a metallic reflector disc partially in frame to bounce light. Inscribed clearly and neatly onto the margin of an atelier document or pattern paper near the top edge is the timestamp '2026-12-20 01:53 UTC' in precise mechanical typography. Shot on a medium format camera from a true vertical orthographic bird's-eye perspective, 50mm flat-field lens, f/2.8, natural ambient daylight filtering through water-caustic reflections, authentic film grain, high-end editorial styling, documentary-style texture, no lens distortion, magazine-quality lighting. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
+  },
+  {
+    "title": "風雪燈塔的舵手",
+    "season": "winter",
+    "story": "暴雪拍打著燈塔最高處的鐵欄杆，船長伏低身子擋住迎面吹來的冰晶，穩穩守住腳下正靠岸的巨型漁船。牠銳利的翠綠右眼緊盯甲板上剛卸下的銀鱗漁獲，堅毅的鬍鬚在寒風中微微顫動。即使風雪再狂烈，這座碼頭的老大仍用粗壯的尾巴替靠在身側的小貓圈出一道避風港。",
+    "prompt": "Polaroid instant photo with white border frame, candid 35mm lens shot at f/2.8, heavy winter blizzard at a lighthouse overlook. Beast-foreground companion composition: a massive shadowy sea-beast silhouette looming in the near foreground beside a large stocky four-legged brown tabby cat with bold black stripes, scruffy coarse fur, M-mark forehead, left eye naturally hidden by a dark brown fur patch (no fabric or straps), single piercing emerald green right eye, prominent V-shaped notch on left ear, white chest bib, white mitten paws, loose faded red bandana, mini winter nautical jacket, crouching low by iron railings, thick sturdy tail shielding a small kitten. Looking down at an icebreaker fishing vessel and dock. Rippling underwater caustic light patterns and refracted shafts over snow and violet-tinted shadows, crisp white highlights, deep black shadows, fine sand-like grain texture, slightly faded warm instant-film tones. Small white timestamp '2026-12-20 05:25 UTC' printed on the bottom Polaroid border. No two open eyes, no eye patch or strap, no sleek fur, no orange or grey tabby, no humanoid or anthropomorphic cat. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "style_picks": {
+      "art_style": "Polaroid",
+      "composition": "Beast-Foreground Companion Composition",
+      "lighting": "Underwater Caustics",
+      "texture": "Sand Texture",
+      "color_palette": "Purple, Black and White"
+    },
+    "character": "captain",
+    "avoid_list": [
+      "UTC時間戳記",
+      "貓爪撥弄物件",
+      "安第斯修復古蹟",
+      "墨黑淡霧藍配色",
+      "四足黑貓主角",
+      "潮濕苔蘚覆蓋",
+      "引導小海龜行動",
+      "鏡面水窪倒影",
+      "邊緣輪廓光",
+      "底片顆粒質感",
+      "靜謐憂鬱氛圍",
+      "繁體中文招牌",
+      "擬人化配件貓咪"
+    ],
+    "number": 3794,
+    "comment_id": 7881175622,
+    "inspiration": "original",
+    "is_seasonal": true,
+    "news_inspiration": [],
+    "idea": "拍立得攝影風格，以巨獸前景並置構圖捕捉四足虎斑貓船長穿著迷你航海外套、戴深色眼罩與褪色紅頭巾，在冬季風雪的燈塔高處俯瞰下方巨大的破冰漁船與碼頭，畫面覆蓋細膩沙質紋理並以紫黑白三色搭配海浪折射出的水下焦散光線。",
+    "character_name": "船長"
   }
 ]
