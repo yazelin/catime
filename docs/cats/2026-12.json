@@ -4196,5 +4196,44 @@
     "story": "首演前十分鐘，首席女高音的孔雀藍描金拖尾長裙鋪滿後台石階，黑貓低身沿著金線邊緣一路踱步，替舞台監督確認哪一截布料壓住了電線。聚光燈從高處斜切而下，把牠伏低的背影與揚起的絨毛鍍上一層溫潤金邊。觀眾席傳來第一聲鈴響時，牠剛好停在裙襬盡頭回望，像替整場演出蓋上默契的印章。",
     "idea": "以單眼人像散景拍攝，四足黑貓在歌劇院後台長廊的孔雀藍描金絲絨拖尾禮服裙襬上緩步巡檢燈光線纜，頂部聚光燈打在牠背影與柔焦霧面空氣中，背景化為璀璨金點光斑。",
     "news_inspiration": []
+  },
+  {
+    "title": "長夜星軌的撥動者",
+    "number": 3800,
+    "avoid_list": [
+      "水下焦散光影",
+      "玻璃容器內貓咪",
+      "低頭嗅聞物件",
+      "橘白貓穿梭巡邏",
+      "描金描邊質感",
+      "斜射光束與霧氣",
+      "四足貓伏低身形",
+      "角落UTC時間戳記",
+      "雙色調強烈對比",
+      "古董手工紙張紋理",
+      "折射玻璃邊緣光暈",
+      "室內工作坊場景"
+    ],
+    "news_inspiration": [
+      "在北半球迎來2026年冬至之際，夏威夷檀香山（美國）預計享有最長日照，而阿拉斯加朱諾（美國）白晝最短，吸引天文迷關注季節更替。",
+      "科學家在蒙大拿州密蘇里河（美國）發現超過130歲的藍吸盤魚仍在悠游，刷新當地脊椎動物長壽紀錄。",
+      "巴西一處白沙景觀上空拍到銀河宛如巨型宇宙之眼的奇幻錯覺畫面，成為近期熱門的自然與天文影像。",
+      "研究人員成功破解一具400年沉船鎖具的密碼，為歷史文物與航海工藝研究增添趣聞。",
+      "洛杉磯國際機場（美國）在假期期間迎來逾400萬人次旅客出行，展現年末旅遊與返鄉熱潮。"
+    ],
+    "character": "momo",
+    "style_picks": {
+      "art_style": "Pastel Bokeh Illustration",
+      "composition": "Centered Subject Composition",
+      "lighting": "Rembrandt Lighting",
+      "texture": "Velvet",
+      "color_palette": "Monochrome / Black and White"
+    },
+    "comment_id": 7895802744,
+    "prompt": "Black-and-white monochrome pastel bokeh illustration with high-contrast chiaroscuro and velvet texture, centered symmetrical composition with a single focal point dead center and clean surrounding space in a midnight antique bookstore. Momo, a sleek slender four-legged solid-black #0A0A0A Bombay shorthair cat with satin-sheen fur, subtle warm brown undertones in direct light, tiny natural white #FFFFFF chest locket tuft only, single 3mm gold #FFD700 hoop earring on the left ear only, single dark-grey #696969 ring at the upward-curled tail tip, long white whiskers, and luminous golden-amber #D4A017 eyes, sits calmly atop a tall wooden library ladder and gently taps a brass winter-solstice pointer on an antique celestial globe. Rembrandt lighting from a 45-degree angle casts a triangle of light across the shadowed cheek, accented by scattered soft bokeh light dots, glowing distant window lights, and subtle Traditional Chinese/English plaque text reading '2026-12-20 22:25 UTC' at the bottom edge. No collar, no extra white markings, no anthropomorphic traits. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "idea": "在黑白粉彩光點繪畫風格中，純黑貓「墨墨」端坐在深夜舊書店中央的高大古董梯架頂端，用一隻前爪輕撥著懸掛在天文球儀頂部、雕刻著冬至刻度的黃銅指針，居中主體構圖與柔和的天鵝絨質感在暗調倫勃朗光下點綴出無數朦朧光點。",
+    "character_name": "墨墨",
+    "inspiration": "在北半球迎來2026年冬至之際，夏威夷檀香山（美國）預計享有最長日照，而阿拉斯加朱諾（美國）白晝最短，吸引天文迷關注季節更替。",
+    "story": "冬至夜深，舊書店的窗外寒氣逼人，墨墨輕盈地躍上高聳的木製梯架頂端。牠伸出修長的前爪，輕輕撥動一具古老天文天球儀上的冬至刻度指針，靜靜看著機關發出細微轉動聲。大而圓的金琥珀色眼睛在黑白光影中微亮，牠居高臨下地守候著這年最漫長的冬夜，彷彿在為舊書店調整星軌與時間。"
   }
 ]
