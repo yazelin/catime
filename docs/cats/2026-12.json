@@ -4344,5 +4344,41 @@
     "title": "樹冠繩橋上的黑影",
     "prompt": "A candid bird's-eye view, top-down fine art black-and-white photograph looking straight down from high above the Costa Rican rainforest canopy onto a narrow rope suspension bridge stretched between tree branches. A single all-black cat is captured on all fours, carefully balancing and walking steadily forward along the narrow wooden slats and fiber rope bridge. Farther out on a sprawling tree branch within the surrounding canopy, a three-toed sloth is visible hanging upside down, moving slowly through the leaves. Dramatic, hard parallel striped light-and-shadow bands, resembling venetian blind striped lighting, cut sharply across the walking cat, the rope bridge, and the dense forest canopy below. The surrounding tropical foliage resembles pressed botanical layers and flattened dried leaves with the delicate translucent texture of a natural organic herbarium collage. Shot with a 35mm lens from directly overhead, f/4, natural early morning sunlight filtering through canopy gaps, authentic silver gelatin film grain, high-contrast film-noir mood, rich tonal gradation with deep velvety blacks and luminous highlights, subtle toning of soft periwinkle blue-violet shadows with warm creamy ivory-white highlights. Gallery print quality silver gelatin darkroom print, top-down perspective emphasizing a miniature world effect. Discrete, authentic camera timestamp text in the bottom right corner reads: '2026-12-21 05:31 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
     "inspiration": "哥斯大黎加的保育團體在森林樹冠間架設了約410座繩索橋，攝影機已記錄到超過22,000次樹懶等野生動物安全穿越。"
+  },
+  {
+    "comment_id": 7907644323,
+    "idea": "以非洲未來主義為藝術風格，在埃及阿布西爾薩胡拉金字塔深處的考古探測通道中，一隻四足黑貓正伸爪撥動雷射測距儀與陶片捲尺，畫面採用多層相片疊拼構圖、黑光螢光照明、衍紙藝術般的捲曲紙條質感與黑白單色調呈現。",
+    "prompt": "An Afrofuturist mixed-media artwork and layered photo collage depicting the depths of an archaeological survey tunnel inside the Pyramid of Sahure at Abusir, Egypt. In the foreground, a slender black cat stands on an archaeological survey equipment box, extending its paw to bat at and toy with a futuristic laser rangefinder and ceramic-shard measuring tape, chasing glowing illuminated measurement lines projected on ancient stone walls. In the background, a focused surveyor wearing archaeological gear, futuristic African-patterned visor, and headlamp looks on holding survey equipment. The scene is structured as an intricate composition of multiple overlapping photographs stacked in layers with offset torn edges, scrapbook-like depth, and partial transparency. Crafted in a black and white monochrome aesthetic with high-contrast, dramatic shadows, deep rich tonal range, and ultraviolet blacklight luminescence where glyphs, cosmic patterns, and measurements glow in radiant white and silver against deep obsidian shadows. Intricate paper quilling art forms delicate coiled paper strips, curling loops, and 3D dimensional ornaments weaving Afrofuturistic Egyptian-African geometric patterns, cosmic motifs, and coiled textures across the rock faces and collage layers. Clear English text displayed in a stamped survey corner reads: '2026-12-21 09:25 UTC'. Fine details of rolled paper textures, photographic grain, offset photo borders, tape marks, Egyptian hieroglyphs blended with Afrofuturist cybernetic symbols, measuring laser beams, and dust motes. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "水下焦散光影",
+      "玻璃容器內貓咪",
+      "低頭嗅聞物件",
+      "橘白貓穿梭巡邏",
+      "描金描邊質感",
+      "斜射光束與霧氣",
+      "四足貓伏低身形",
+      "角落UTC時間戳記",
+      "雙色調強烈對比",
+      "古董手工紙張紋理",
+      "折射玻璃邊緣光暈",
+      "室內工作坊場景"
+    ],
+    "news_inspiration": [
+      "美國多個城市（如夏威夷檀香山與阿拉斯加朱諾）於2026年12月21日迎來北半球冬至，日照時間呈現顯著對比並展開季節天文觀測。",
+      "埃及開羅以南阿布西爾的考古團隊在2026年12月公布最新調查，確認法老薩胡拉金字塔內一處長期被視為墓室的空間實為前室，真正墓室位於更深處。",
+      "日本千葉縣市川市動植物園的小猴Punch在2026年因抱著紅毛猩猩玩偶陪伴成長而成為網路焦點，後續也在園方照料下逐步結交新夥伴。",
+      "義大利法諾的考古發掘在今年確認了古羅馬建築師維特魯威所設計、失落已久的巴西利卡建築遺跡，為建築史提供重要實證。"
+    ],
+    "style_picks": {
+      "art_style": "Afrofuturism",
+      "composition": "Layered Photo Overlap Composition",
+      "lighting": "Blacklight / UV Glow",
+      "texture": "Paper Quilling",
+      "color_palette": "Monochrome / Black and White"
+    },
+    "title": "深室螢光測繪者",
+    "number": 3804,
+    "inspiration": "埃及開羅以南阿布西爾的考古團隊在2026年12月公布最新調查，確認法老薩胡拉金字塔內一處長期被視為墓室的空間實為前室，真正墓室位於更深處。",
+    "story": "考古隊剛在深處確認真正的墓室方位，一隻四足黑貓便躍上探測箱，好奇地撥弄著懸浮在岩壁上的螢光刻度線。黑光燈管映出紙雕捲曲般的幾何紋理，讓冷峻的黑白攝影疊拼出層層交錯的時空深度。牠不理會身後屏息凝視的測繪員，只專注追逐光點劃過古老石縫的軌跡。"
   }
 ]
