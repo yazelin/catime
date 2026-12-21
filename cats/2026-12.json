@@ -4415,5 +4415,41 @@
       "color_palette": "Retro Faded Tones"
     },
     "inspiration": "新加坡社群在牛車水綜合大樓（Chinatown Complex）露台舉辦一日社區花園派對，展現當地生活與文化活力。"
+  },
+  {
+    "avoid_list": [
+      "玻璃容器內貓咪",
+      "倫勃朗光側臉",
+      "描金墨線工筆",
+      "四足貓撥弄物件",
+      "角落UTC時間戳",
+      "暗調聚光燈光束",
+      "復古職人店鋪場景",
+      "繁體中文禁簡體指令",
+      "微光折射焦散",
+      "極致毛絨質感描寫"
+    ],
+    "prompt": "A traditional oriental fantasy ornamental illustration on aged silk with delicate ink-bleed, fluid staining, and soft wash gradients, depicting a large, stocky, literal four-legged cat captain crouching on the stone balustrade at the miniature top terrace of a fishing port lighthouse, looking down with a sharp, critical gaze at a miniature underwater hockey team training in a tiny sunken glass-walled micro-pool below. The cat is a large, broad, muscular classic tabby with coarse, scruffy, untidy brown (#5C4033) fur and bold black (#1A1A1A) stripes, resting on all four paws, with a thick, heavy tail resting like a rudder. Its LEFT eye area (viewer's left) is completely and naturally covered by a solid dark brown-black fur marking patch (#2B1B0E) directly as natural facial fur coloration, permanently concealing the eye socket without any fabric or leather eyepatch, with NO straps, NO cords, and NO accessories on its face. Its RIGHT eye is a piercing single emerald green (#50C878) eye with a circular catchlight, squinting downward. Its left ear has a prominent V-shaped notch missing from the tip. A faded, weathered red (#CD5C5C) bandana is loosely tied around its neck, visible below its white (#FFFFFF) chest bib. All four feet have white mitten paws. Distinctive M-mark on forehead. The cat is on all fours, looking over the miniature balustrade into a toy-like tilt-shift miniature scene where tiny toy-sized underwater hockey players wearing mini snorkels and fins use sticks to chase a tiny puck inside a micro-pool arena. Winding, dense ornamental floral lattice of vivid red spider lilies (higanbana) and elegant white cranes with long plumage weaving dynamically around the lighthouse tower and terrace. Ink diffusing and feathering into woven silk texture, with soft blurred wash edges and tonal gradients seeping through the weave, in a muted sage green (#8A9A86) and warm creamy ivory (#FFFDD0) palette with rich crimson accents. Even frontal ring light illumination with gentle glow. In the bottom corner, enclosed within an ornate traditional calligraphic ink-stamp cartouche on the silk surface, the date and time is clearly and legibly displayed: '2026-12-21 15:06 UTC'. Tilt-shift miniature effect with a selective focus band on the cat and mini-pool, with blurred foreground and background. Calm natural low-contrast harmony and serene botanical elegance. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "number": 3806,
+    "character_name": "船長",
+    "news_inspiration": [
+      "在新加坡，新加坡獅城水手隊（Lion City Sailors）在2026年賽季表現亮眼，不僅締造連勝佳績並登上聯賽榜首，也為當地足球迷帶來熱血話題。",
+      "在英國，帕德爾網球、水下曲棍球與足高爾夫等另類運動於2026年持續受到關注，展現大眾追求社交與趣味健身的新風潮。",
+      "在義大利米蘭—科爾蒂納冬奧（Milano Cortina 2026）期間，巴西選手盧卡斯·皮涅羅·布拉滕（Lucas Pinheiro Braathen）奪得男子大曲道金牌，替巴西與南美洲寫下冬奧首金紀錄。",
+      "在美國紐約，紐約尼克隊於2026年奪下NBA總冠軍，結束長達53年的冠軍荒，讓球迷陷入狂歡。"
+    ],
+    "comment_id": 7916682403,
+    "story": "退休老船長把燈塔露台當作巡邏高台，看著下方水池裡一群迷你水手隊員追逐冰球，翠綠右眼閃過一絲老兵的挑剔。即便圍繞著繁複的彼岸花與仙鶴紋樣，牠粗壯的尾巴仍像船舵般穩穩壓住海風，直到碼頭傳來新鮮魚貨的氣息才微微動了動耳朵。這場結合移軸微縮與水手熱血的午後奇景，成了港口貓群最津津樂道的傳說。",
+    "title": "燈塔微縮水手巡禮",
+    "style_picks": {
+      "art_style": "Spider-Lily and Crane Ornamental Illustration",
+      "composition": "Tilt-Shift Miniature",
+      "lighting": "Ring Light",
+      "texture": "Ink-Bleed on Silk",
+      "color_palette": "Sage Green and Ivory"
+    },
+    "inspiration": "在新加坡，新加坡獅城水手隊（Lion City Sailors）在2026年賽季表現亮眼，不僅締造連勝佳績並登上聯賽榜首，也為當地足球迷帶來熱血話題。",
+    "character": "captain",
+    "idea": "以彼岸花仙鶴繁飾插畫呈現，壯碩的虎斑貓船長戴著眼罩、V缺口左耳與褪色紅頭巾，四肢踏在漁港燈塔頂端的微縮模型球賽場地旁，在環形燈光與鼠尾草綠象牙白絲質暈染墨紋中俯瞰水下曲棍球微縮隊伍訓練。"
   }
 ]
