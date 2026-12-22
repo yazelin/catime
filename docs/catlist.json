@@ -36173,5 +36173,18 @@
     "title": "秋日秩序裡的橡實小偷",
     "inspiration": "original",
     "status": "success"
+  },
+  {
+    "status": "success",
+    "timestamp": "2026-12-22 11:25 UTC",
+    "character": "mochi",
+    "inspiration": "在捷克布拉格（Prague, Czech Republic），當地將幼稚園學童的耶誕畫作轉化為12座節慶燈飾，為街頭增添童趣與溫暖。",
+    "season": "winter",
+    "number": 3812,
+    "is_seasonal": true,
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-22_1125_UTC.webp",
+    "title": "暖桌年糕與童畫燈影",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "character_name": "麻糬"
   }
 ]

@@ -4605,5 +4605,45 @@
     "title": "秋日秩序裡的橡實小偷",
     "inspiration": "original",
     "story": "園藝師在溫室木桌上將秋季採集的種莢、乾燥蕨葉、修枝剪與陶土標籤整齊排開。家貓「秋分」悄悄踏入這場幾何秩序中，一口叼起剛分類好的橡實枝條準備帶走，為這幅嚴謹的靜物排列增添了生動的秋日插曲。"
+  },
+  {
+    "comment_id": 7948950769,
+    "character": "mochi",
+    "season": "winter",
+    "inspiration": "在捷克布拉格（Prague, Czech Republic），當地將幼稚園學童的耶誕畫作轉化為12座節慶燈飾，為街頭增添童趣與溫暖。",
+    "news_inspiration": [
+      "在捷克布拉格（Prague, Czech Republic），當地將幼稚園學童的耶誕畫作轉化為12座節慶燈飾，為街頭增添童趣與溫暖。",
+      "在澳洲布里斯本（Brisbane, Australia）的 Pooh Corner 保護區，無尾熊在消失逾20年後經復育回歸，如今已繁衍至超過25隻並包含幼崽。",
+      "在加拿大溫哥華（Vancouver, Canada）附近海域，6隻經數月照護康復的孤兒海豹幼崽重返大海。",
+      "在不丹（Bhutan），世界衛生組織正式認證該國消除瘧疾，成為公共衛生的里程碑。"
+    ],
+    "idea": "以墨黑淡霧藍為主調的復古海報風格，搭配配色條邊框與透明線框質感，在環形燈映照下拍攝圓滾滾的橘白貓麻糬在傳統市場攤位旁的暖桌裡只露出呆萌大眼，盯著桌邊剛烤好的年糕。畫面外沿著老街巷弄掛滿宛如捷克布拉格童畫轉化的節慶燈飾，讓麻糬在暖桌裡伸長脖子偷瞄熱氣騰騰的年糕與燈影。",
+    "number": 3812,
+    "story": "寒冬的傳統市場裡，老闆把暖桌搬到年糕攤旁，麻糬立刻鑽進被窩只露出一顆花生般的圓臉。環形燈圈出牠粉紅帶橘點的小鼻頭與右前手套般的橘毛，眼神卻死死鎖定桌角的年糕。街頭遠處亮起童趣燈飾，但對這顆會走路的麻糬而言，眼前的年糕才是真正的冬日奇蹟。",
+    "is_seasonal": true,
+    "style_picks": {
+      "art_style": "Vintage Poster",
+      "composition": "Color Palette Swatch Frame",
+      "lighting": "Ring Light",
+      "texture": "Wireframe Overlay",
+      "color_palette": "Ink Black and Pale Mist Blue"
+    },
+    "title": "暖桌年糕與童畫燈影",
+    "character_name": "麻糬",
+    "avoid_list": [
+      "四足黑貓主角",
+      "前爪輕撥物件",
+      "鼻尖輕觸發光物",
+      "拼貼海報邊框",
+      "多視角圖鑑排版",
+      "繁體中文UTC時間戳",
+      "35mm底片顆粒感",
+      "黑光螢光點綴",
+      "閃粉星芒光點",
+      "古蹟展館夜行",
+      "旁觀者微笑注視",
+      "高對比單色調"
+    ],
+    "prompt": "Vintage poster art illustration in Korean illustrator portfolio presentation format, framed by vertical stacked color palette swatch bars on both sides and a design moodboard aesthetic with bold Traditional Chinese and English typography displaying '2026-12-22 11:25 UTC' and '年糕冬夜'. Ink black and pale mist blue palette with cool muted contrast, quiet melancholic elegance, and translucent wireframe overlay mesh lines across the composition. Centered on a chubby spherical shorthair cat Mochi tucked inside a winter kotatsu quilt beside a traditional market rice cake stall, stretching its neck to stare intently at freshly grilled steaming mochi cakes on the table corner. Mochi has a white coat, solid bright orange #FF8C00 right half-face mask from nose bridge to right ear with an entirely white left face, solid orange right front paw mitten, white left front paw, pink nose with a tiny orange center dot, large round amber eyes with circular ring-light catchlights, white belly, orange-and-white ringed tail, and a visible heart-shaped solid orange back saddle without tabby stripes. Even frontal ring-light illumination; background shows an old street alley strung with Prague fairytale-inspired winter festival lights. No humans as main subjects, no tabby stripes, no blue or green eyes, no longhair. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
   }
 ]
