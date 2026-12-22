@@ -4682,5 +4682,36 @@
     "number": 3813,
     "title": "浮光水線巡守",
     "comment_id": 7956753610
+  },
+  {
+    "style_picks": {
+      "art_style": "Polaroid",
+      "composition": "Blurred Foreground Occlusion",
+      "lighting": "Golden Hour",
+      "texture": "Ink-Bleed on Silk",
+      "color_palette": "Crimson and Black"
+    },
+    "avoid_list": [
+      "四足黑貓主角",
+      "前爪輕撥物件",
+      "鼻尖輕觸發光物",
+      "拼貼海報邊框",
+      "多視角圖鑑排版",
+      "繁體中文UTC時間戳",
+      "35mm底片顆粒感",
+      "黑光螢光點綴",
+      "閃粉星芒光點",
+      "古蹟展館夜行",
+      "旁觀者微笑注視",
+      "高對比單色調"
+    ],
+    "comment_id": 7964378209,
+    "story": "夕陽把染坊的木窗染成深沉的緋紅，一隻四腳著地的虎斑貓熟練地繞過滴水的布匹，沿著濕滑的長凳巡視晾曬的絲綢。染師在後方低頭攪拌靛黑染液，貓則趁著光影交錯的片刻，用毛茸茸的側臉在垂落的布角留下淡淡的油光。這張拍立得定格了工坊收工前最喧鬧也最安靜的幾秒。",
+    "idea": "以拍立得風格捕捉一隻虎斑貓在傳統染坊的木架間穿梭、用下巴蹭過剛染好的緋紅絲綢，畫面透過前景虛化的染缸邊緣與絲質暈染墨紋構成，在黃金時刻的斜陽與緋紅烏黑的色調中顯得濃烈而真實。",
+    "number": 3814,
+    "news_inspiration": [],
+    "prompt": "A candid Polaroid instant photograph with a classic authentic white border frame, captured on vintage instant film with slightly faded colors, natural analog grain, and soft warm tones. On the bottom white margin of the Polaroid border, the text '2026-12-22 19:16 UTC' is clearly handwritten in dark ink. A low-angle intimate peeking shot through the heavily out-of-focus blurred edge of a dark wooden dye vat in the immediate foreground, framing a view deep inside a traditional textile dyeing workshop during golden hour. In the center, a domestic tabby cat on all fours on a damp wooden bench weaves through weathered timber drying racks, affectionately rubbing its chin and cheek against the hanging corner of a freshly dyed, dripping crimson silk cloth. Golden sunset light streams through rustic lattice windows, catching the cat's fur in a warm rim light. Hanging in layers around the cat are heavy wet silks in rich blood-red, deep crimson, and black, displaying natural fluid dye staining, gradient bleeding, and uneven ink-like saturation seeping into the woven fabric texture. In the soft, out-of-focus background, a dye craftsman in working attire bends over, stirring a dark dye vat with a long wooden pole. Weathered wooden framework, long soft shadows, deep dramatic high-contrast lighting of crimson tones against dark shadowed timbers and jet-black dye, gentle lens flare, authentic candid snapshot quality with shallow depth of field. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "title": "染坊暮色與貓",
+    "inspiration": "original"
   }
 ]
