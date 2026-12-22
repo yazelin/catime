@@ -4514,5 +4514,34 @@
     "title": "漆皮光影裡的巡場",
     "news_inspiration": [],
     "prompt": "A candid documentary fashion photograph taken at Taipei's Songshan Cultural and Creative Park (臺北松山文創園區) during an innovative runway presentation, captured with a 35mm lens at f/2.0, natural ambient indoor event lighting, authentic documentary style with subtle film grain and natural depth of field. On the polished runway floor, a real runway model stands wearing an earth-toned terracotta and caramel warm brown patent leather coat with a lacquered, mirror-gloss wet-look surface that catches sharp specular highlights. Right at the model's feet and ankles, a four-legged domestic brown tabby cat with distinct striping walks and pauses, leaning in curiously to sniff the stiff, reflective glossy hem and fabric of the coat. Surrounding and floating behind the model on the runway are glowing, semi-transparent holographic projections and digital scans displaying multi-view product showcase panels (front view, back view, side view, and detail close-up) with soft cyan-blue light emission, luminous scan lines, and volumetric floating interfaces. The holographic panels are neatly labeled in English and Traditional Chinese text: 'FRONT VIEW / 前視圖', 'BACK VIEW / 後視圖', 'SIDE VIEW / 側視圖', 'DETAIL / 細部特寫', alongside 'TAIPEI SONGSHAN CULTURAL AND CREATIVE PARK / 臺北松山文創園區 服裝發表會'. Visibly displayed in clear, glowing digital interface typography on a translucent runway projection panel near the lower-left or upper corner is the date and time: '2026-12-21 22:25 UTC'. The lighting is airy, high-key, and bright with soft, even illumination from overhead runway rigs, casting gentle minimal shadows on the industrial concrete floor. The background reveals the historic warehouse architecture with exposed trusses, soft spectator silhouettes, and technical production lighting. Captured in a genuine candid moment, the cat is low to the ground intently sniffing the glossy fabric while the translucent holographic projections glow vibrantly in blue, cyan, and warm terracotta tones. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
+  },
+  {
+    "avoid_list": [
+      "玻璃容器內貓咪",
+      "倫勃朗光側臉",
+      "描金墨線工筆",
+      "四足貓撥弄物件",
+      "角落UTC時間戳",
+      "暗調聚光燈光束",
+      "復古職人店鋪場景",
+      "繁體中文禁簡體指令",
+      "微光折射焦散",
+      "極致毛絨質感描寫"
+    ],
+    "prompt": "Candid Japanese film photograph taken on 35mm lens, f/1.8, shallow depth of field, fine film grain, airy soft tones, and nostalgic understated mood. Inside a quiet late-night Tokyo subway car entering a dark tunnel, a four-legged tabby cat leaps across puffy, air-filled inflatable PVC bumper seat dividers with high-gloss balloon-like surfaces and tension, gently touching its nose to a passenger's glowing fluorescent paper ticket. Blacklight UV illumination casts ultraviolet glow across the dark cabin, making fluorescent pigments on the ticket pop with vibrant neon accents while the rest of the scene stays muted in desaturated Morandi pastels and dusty grey undertones. Scrapbook-style die-cut sticker collage border with white outline borders, washi tape, chibi side characters, and floating props frames the edges around the central candid shot. A small LED/film timestamp in the corner clearly reads '2026-12-22 02:25 UTC', with any station signs in English or Traditional Chinese. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "story": "末班車駛入深邃隧道，紫光燈管讓乘客手中的車票泛起微弱的螢光。一隻虎斑貓在充氣PVC座位隔板上輕巧助跑，嗅聞著剛刷過閘門的紙卡。底片顆粒記下這場短暫的夜行，邊框上的紙膠帶與貼紙替冷清的車廂留了註腳。",
+    "comment_id": 7934405957,
+    "news_inspiration": [],
+    "number": 3809,
+    "idea": "以日系底片攝影呈現一隻四足虎斑貓在東京地下鐵末班車的充氣PVC防撞靠墊上跳躍穿越、用鼻尖輕觸乘客的螢光票卡，整體壓在柔和的莫蘭迪色調與黑光螢光燈管下，外圍貼滿手工貼紙拼貼邊框。",
+    "style_picks": {
+      "art_style": "Japanese Film Photography",
+      "composition": "Sticker Collage Frame",
+      "lighting": "Blacklight / UV Glow",
+      "texture": "Inflatable PVC",
+      "color_palette": "Morandi Color Palette"
+    },
+    "inspiration": "original",
+    "title": "紫光末班車的足跡"
   }
 ]
