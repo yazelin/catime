@@ -4821,5 +4821,38 @@
     "comment_id": 7977894323,
     "is_seasonal": true,
     "idea": "以吉卜力風格呈現長卷全景構圖的冬日舊書店，莫蘭迪色調與窗邊柔光交織著微細星雲星塵肌理，左耳戴金色小環、胸前白毛如領結且尾端有深灰環紋的純黑貓墨墨正用前爪輕翻攤開的海洋保育圖鑑，身旁的天鵝絨靠墊緊鄰壁爐，金琥珀色雙眼映著跳動火光。"
+  },
+  {
+    "prompt": "Drone aerial bird's-eye view photograph composed as a layered photo overlap collage with offset edges, partial transparency, and scrapbook-like depth, overlooking a rain-slicked fishing harbor breakwater unloading area with geometric patterns, moored fishing boats, wet bollards, stacked nets, crates, and glassy mirror water reflections with subtle ripples. A large stocky four-legged brown classic tabby cat named Captain with bold black stripes, forehead M-mark, thick sturdy tail, scruffy coarse uneven fur, white chest bib, loosely tied faded red bandana, prominent V-shaped notch on left ear, natural dark fur patch covering left eye socket with no fabric patch or straps, and a single piercing emerald green right eye tenses on all four legs with white mitten paws pouncing to pin a flopping fish bounced out of a crate. Soft diffused overcast natural light, even illumination, no harsh shadows, candid documentary photography with subtle grain and duotone slate-blue and warm sepia graphic impact. Clean English timestamp overlay in the corner reading '2026-12-23 05:56 UTC'. Avoid two visible eyes, fabric or leather eye patches, straps, sleek groomed fur, orange or grey tabby coats, anthropomorphism, or humanoids. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "number": 3818,
+    "avoid_list": [
+      "四足貓嗅聞物件",
+      "底片顆粒與柔焦",
+      "復古海報邊框",
+      "墨黑淡霧藍調",
+      "半透明發光植栽",
+      "UTC時間戳記",
+      "傳統工藝與貓巡邏",
+      "低對比褪色色調",
+      "暖色調環形燈光",
+      "繁體中文限定警語",
+      "虎斑貓低身蹲伏",
+      "微縮景觀與貓俯瞰"
+    ],
+    "news_inspiration": [],
+    "character_name": "船長",
+    "inspiration": "original",
+    "style_picks": {
+      "art_style": "Drone Aerial Shot",
+      "composition": "Layered Photo Overlap Composition",
+      "lighting": "Soft Diffused Natural Light",
+      "texture": "Mirror Water Reflection",
+      "color_palette": "Duotone"
+    },
+    "idea": "採用「空拍 (Drone Aerial Shot)」視角結合「多層相片疊拼構圖 (Layered Photo Overlap Composition)」，從高空俯瞰雨後如鏡面般反射天空的漁港防波堤卸貨區，壯碩的虎斑貓「船長」正四足緊繃、在濕漉漉的繫纜樁與堆疊漁網旁，猛力伸出白手套前爪按住一隻從卸貨膠籃彈跳到地面的蹦跳大魚。",
+    "character": "captain",
+    "title": "水鏡港灣擒魚記",
+    "story": "清晨雨後的碼頭水面波光如鏡，原本威風凜凜巡視領地的「船長」，一見到跳出竹簍的鮮魚瞬間破功，顧不得老大形象便在濕滑的混凝土堤道上奮力撲按獵物。高空無人機多層相片疊拼捕捉下防波堤、靠泊漁船與牠粗壯身影的交織軌跡，在雙色調漫射光中定格了老船長最真實的執念。",
+    "comment_id": 7981533429
   }
 ]
