@@ -36275,5 +36275,18 @@
     "timestamp": "2026-12-23 17:25 UTC",
     "number": 3821,
     "model": "gpt-image-2 (codex-image-service / $imagegen)"
+  },
+  {
+    "timestamp": "2026-12-23 19:57 UTC",
+    "title": "雪霧暖桌年糕哨",
+    "status": "success",
+    "season": "winter",
+    "number": 3822,
+    "is_seasonal": true,
+    "character": "mochi",
+    "character_name": "麻糬",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-23_1957_UTC.webp",
+    "inspiration": "original",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)"
   }
 ]
