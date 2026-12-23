@@ -4780,5 +4780,46 @@
     "comment_id": 7972495181,
     "number": 3816,
     "story": "深海電纜船的甲板艙室裡，日光燈映出每隻貓圓滾滾的頭肩特寫與亮粉反光。牠們輪流伸出肉球按壓儀表板、丈量銅線圈，彷彿正在替跨洋訊號做最後校準。即使沒有人類在旁，這組貼圖般的忙碌神情也替冰冷機具添了幾分俏皮。"
+  },
+  {
+    "inspiration": "加拿大溫哥華附近海域在歷經數月照護後，讓六隻孤兒港海豹幼崽（包含去年七月救援時僅約十三磅的 Rick Mercer）重返海洋。",
+    "style_picks": {
+      "art_style": "Studio Ghibli Style",
+      "composition": "Handscroll Panoramic Layout",
+      "lighting": "Window Light",
+      "texture": "Nebula Stardust Texture",
+      "color_palette": "Morandi Color Palette"
+    },
+    "prompt": "Studio Ghibli anime style illustration with soft watercolor backgrounds, warm pastoral scenery, and gentle character design in an extreme wide handscroll composition, continuous panoramic narrative, layered foreground middleground background, multiple focal points spread horizontally, oblique bird's-eye angle, and right-to-left reading flow inside a winter secondhand bookstore. Morandi muted color palette with desaturated soft pastels, dusty grey undertones, and quiet elegance, woven with nebula stardust texture, swirling cosmic clouds of violet and deep blue pigment, scattered white star specks, and galactic shimmer suffusing the surface. Soft window light and gentle directional daylight from a side window with smooth falloff into shadow, intimate still-life mood, and classic Vermeer-like illumination reflecting off a crackling hearth. A sleek, slender solid-black #0A0A0A Bombay-style shorthair cat named Momo with satin-sheen fur, subtle warm brown undertones in direct light, athletic proportions, slight upward tail curl, single dark-grey #696969 ring at the tail tip, long prominent white whiskers, tiny natural white locket tuft #FFFFFF on the chest (no collar, bandana, or necklace), single small gold hoop earring #FFD700 on the LEFT ear only (viewer perspective), and large luminous golden-amber #D4A017 eyes curls on a velvet cushion beside the fireplace, gently turning the pages of an open Traditional Chinese marine conservation illustrated book with a front paw. Outside, light snow falls past the glass; a quiet bookstore owner watches from afar in the background. A small brass desk plaque and corner caption clearly display '2026-12-23 03:25 UTC' in crisp English. Avoid two earrings, right ear earring, blue or green eyes, longhair, fluffy coat, white paws or belly, tabby or calico patterns, and anthropomorphic or human-bodied cat forms. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "character": "momo",
+    "number": 3817,
+    "news_inspiration": [
+      "澳洲布里斯本的 Pooh Corner 保育區在無尾熊消失逾二十年後迎回復育族群，目前已有超過二十五隻無尾熊（含幼崽）在此棲息。",
+      "加拿大溫哥華附近海域在歷經數月照護後，讓六隻孤兒港海豹幼崽（包含去年七月救援時僅約十三磅的 Rick Mercer）重返海洋。",
+      "美國德州海岸在二〇二六年記錄到六百九十七個肯氏龜巢穴，創下當地歷史新高且較前一年增加百分之五十五。",
+      "不丹在歷經多年防治後正式獲世界衛生組織認證消除瘧疾，成為公共衛生領域的里程碑。",
+      "英國最新統計顯示平均壽命升至歷史新高，主要由六十歲以上族群死亡率下降所帶動。"
+    ],
+    "avoid_list": [
+      "四足貓嗅聞物件",
+      "底片顆粒與柔焦",
+      "復古海報邊框",
+      "墨黑淡霧藍調",
+      "半透明發光植栽",
+      "UTC時間戳記",
+      "傳統工藝與貓巡邏",
+      "低對比褪色色調",
+      "暖色調環形燈光",
+      "繁體中文限定警語",
+      "虎斑貓低身蹲伏",
+      "微縮景觀與貓俯瞰"
+    ],
+    "season": "winter",
+    "character_name": "墨墨",
+    "title": "冬火與海豹書頁",
+    "story": "窗外飄著細雪，壁爐裡的木柴噼啪作響，墨墨窩在天鵝絨靠墊上，伸出修長黑爪小心翼翼地撥動書頁，彷彿在為遠方重返大海的港海豹幼崽記下航線。書店老闆遠遠看著牠專注的側影，連呼吸都放輕了。當火光掠過牠的金色耳環與白色鬍鬚時，整座舊書店都成了溫柔的冬日港灣。",
+    "comment_id": 7977894323,
+    "is_seasonal": true,
+    "idea": "以吉卜力風格呈現長卷全景構圖的冬日舊書店，莫蘭迪色調與窗邊柔光交織著微細星雲星塵肌理，左耳戴金色小環、胸前白毛如領結且尾端有深灰環紋的純黑貓墨墨正用前爪輕翻攤開的海洋保育圖鑑，身旁的天鵝絨靠墊緊鄰壁爐，金琥珀色雙眼映著跳動火光。"
   }
 ]
