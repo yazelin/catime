@@ -5124,5 +5124,36 @@
       "愛爾蘭都柏林（Dublin, Ireland）的藝術家基本收入計畫轉為永久制度，為文化創作領域提供更穩定的支持。",
       "巴西亞馬遜地區（Amazon, Brazil）森林砍伐率降至10年新低，同時全球紅樹林復育也傳出正面進展。"
     ]
+  },
+  {
+    "avoid_list": [
+      "巨型滿月背光",
+      "莫蘭迪色調",
+      "四足貓俯視凝視",
+      "底片顆粒與刮痕",
+      "角落UTC時間戳",
+      "薰衣草紫與山林綠",
+      "邊緣輪廓光",
+      "暴風雪與冷色光",
+      "廢棄建築巨化合成",
+      "繁體中文與英文標示"
+    ],
+    "inspiration": "original",
+    "comment_id": 8031348909,
+    "story": "退休老船長在深夜的燈塔高處校準著漁船留下的舊羅盤，翠綠右眼穿透灰粉玫瑰色星塵與遠方漁火。牠粗壯的尾巴如船舵般穩住身形，替下方躲在混凝土階梯下的流浪小貓擋住海風。直到一陣鹹腥魚香飄來，這位港口老大才短暫放下威嚴，低頭嗅著欄杆邊的乾魚漬。",
+    "character_name": "船長",
+    "character": "captain",
+    "title": "星河羅盤下的守望",
+    "idea": "以銀河星空攝影風格捕捉壯碩虎斑貓「船長」四腳踏在燈塔頂端粗糙混凝土護欄上，迎風巡視海面並用前掌撥動懸掛的舊羅盤，魚眼鏡頭將穹頂星河與烏黑灰粉玫瑰色調的海岸弧線一同收入畫面，側方高窗灑出柔和窗邊光映照牠的眼罩與白鬍鬚。",
+    "number": 3827,
+    "style_picks": {
+      "art_style": "Astrophotography",
+      "composition": "Fisheye Lens",
+      "lighting": "Window Light",
+      "texture": "Concrete",
+      "color_palette": "Black and Dusty Rose"
+    },
+    "prompt": "Astrophotography candid shot on a fisheye wide-angle lens with strong barrel distortion, exaggerated foreground, 360-degree feel, and subtle film grain, capturing a large stocky brown classic tabby cat (Captain) with bold black stripes, distinctive forehead M-mark, scruffy coarse uneven fur, and thick sturdy tail standing on all four paws atop the rough aggregate concrete parapet of a brutalist lighthouse. From the viewer's perspective, Captain's left eye is permanently concealed by a natural dark-brown fur marking covering the eye socket with no fabric, leather, or straps; his right eye is a single piercing emerald green; his left ear has a prominent V-shaped notch; a faded red bandana is tied loosely around his neck; he has a white chest bib, white whiskers, and white mitten paws on all four feet. He faces the sea wind, nudging a suspended antique brass compass with one front paw while his thick tail steadies him above a small stray kitten huddled near concrete steps below. A vivid Milky Way arches across a dense starfield in deep cosmic blues, purples, and dusty rose-pink dust over a curved jet-black coastline with distant fishing boats. Gentle directional soft window light from a high side tower window illuminates his whiskers, fur, and compass with smooth falloff into shadow, classic Vermeer-like still-life contrast, industrial minimalism, and muted dusty rose-pink accents. Subtle stamped overlay in the corner reads '2026-12-24 11:25 UTC'. No two visible eyes, no fabric or leather eye patch, no straps, no sleek or groomed fur, no orange or grey tabby, no anthropomorphic traits. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "news_inspiration": []
   }
 ]
