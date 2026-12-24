@@ -36306,5 +36306,18 @@
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-24_0017_UTC.webp",
     "title": "緋幕巨獸與餘音",
     "number": 3824
+  },
+  {
+    "character_name": "墨墨",
+    "inspiration": "荷蘭鹿特丹的泡泡瑪特門市在節慶前夕吸引大批人潮，帶動「Chinamaxxing」文化潮流與海外對華人設計玩具及傳統文化的興趣。",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "character": "momo",
+    "status": "success",
+    "title": "爐火邊的潮玩鑑定師",
+    "season": "winter",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-24_0325_UTC.webp",
+    "is_seasonal": true,
+    "timestamp": "2026-12-24 03:25 UTC",
+    "number": 3825
   }
 ]

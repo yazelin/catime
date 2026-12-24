@@ -5051,5 +5051,43 @@
       "color_palette": "Crimson and Black"
     },
     "news_inspiration": []
+  },
+  {
+    "news_inspiration": [
+      "馬來西亞各地在平安夜迎來2026年最大的超級月亮，民眾無需望遠鏡就能在晴朗夜空欣賞這場天文奇景。",
+      "荷蘭鹿特丹的泡泡瑪特門市在節慶前夕吸引大批人潮，帶動「Chinamaxxing」文化潮流與海外對華人設計玩具及傳統文化的興趣。",
+      "沙烏地阿拉伯超級盃賽事中，C羅進球助艾納斯奪冠，為年底國際足壇增添話題。",
+      "美國加州洛杉磯郊區橫跨101高速公路、號稱全球最大的野生動物廊道啟用後，郊狼、浣熊與蜥蜴等野生動物已開始安全通行。"
+    ],
+    "character_name": "墨墨",
+    "inspiration": "荷蘭鹿特丹的泡泡瑪特門市在節慶前夕吸引大批人潮，帶動「Chinamaxxing」文化潮流與海外對華人設計玩具及傳統文化的興趣。",
+    "story": "冬夜的舊書店壁爐旁，墨墨將剛從鹿特丹潮玩包裹拆出的華人設計公仔推到靠墊邊緣，傲嬌地用鼻尖輕頂又收回爪子。火光映在牠亮如琥珀的雙眼裡，彷彿在替這些新古物評定年份與身價。最後牠挑了一本精裝書封面趴下，白鬍鬚在星塵般跳躍的暖黃光影中微微顫動。",
+    "comment_id": 8019103473,
+    "style_picks": {
+      "art_style": "Painterly Biker Girl Illustration",
+      "composition": "Isometric 3D Illustration",
+      "lighting": "Underwater Caustics",
+      "texture": "Nebula Stardust Texture",
+      "color_palette": "Yellow and Black Duotone"
+    },
+    "idea": "採用機車女郎厚塗插畫風格結合等距3D構圖與黃黑雙色調，四足黑貓墨墨戴著左耳金環、胸前白毛與尾端深灰環紋，正用前爪撥弄壁爐前天鵝絨靠墊上擺放的華人設計盲盒公仔，水下焦散般的火光與星雲星塵肌理在金琥珀色眼眸中閃爍。",
+    "character": "momo",
+    "title": "爐火邊的潮玩鑑定師",
+    "prompt": "A 3D isometric illustration with bold, high-contrast painterly brushwork and a striking dual-tone vivid mustard yellow and deep black color palette, combining the attitude of a painterly biker girl illustration with clean geometric isometric forms. In a cozy, vintage bookstore setting on a winter night, a four-legged sleek black cat named Momo is crouched on all fours on a rich velvet cushion before a glowing brick fireplace. The cat is a slender, solid-black Bombay-style shorthair with satin-sheen fur, having a single small gold hoop earring on its left ear (viewer's left), a tiny natural white locket tuft on its ventral chest, a single dark-grey ring at the very tip of its tail, and large luminous golden-amber eyes glinting with reflected firelight and nebula-like stardust textures, with long prominent white whiskers and a calm, curious expression. With one natural front paw, the cat is playfully nudging a small Chinese designer blind-box collectible toy figurine resting on the edge of the velvet cushion. Nearby on the floor is an unboxed shipping parcel from Rotterdam with crumpled packing paper, next to stacks of old hardcover books. The fireplace casts dramatic, rippling, underwater caustic-like warm firelight and swirling stardust-like sparkles across the scene, creating wavy caustic light patterns and galactic shimmer over the deep black and bright mustard-yellow surfaces. Bold impasto digital brushwork, strong graphic silhouettes, and semi-realistic poster styling. A snowy winter window is visible in the upper background of the isometric cutaway room. Displayed clearly in crisp graphic typography at the upper corner of the artwork is the text: '2026-12-24 03:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "season": "winter",
+    "number": 3825,
+    "is_seasonal": true,
+    "avoid_list": [
+      "巨型滿月背光",
+      "莫蘭迪色調",
+      "四足貓俯視凝視",
+      "底片顆粒與刮痕",
+      "角落UTC時間戳",
+      "薰衣草紫與山林綠",
+      "邊緣輪廓光",
+      "暴風雪與冷色光",
+      "廢棄建築巨化合成",
+      "繁體中文與英文標示"
+    ]
   }
 ]
