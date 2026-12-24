@@ -36361,5 +36361,16 @@
     "season": "winter",
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-24_1925_UTC.webp",
     "is_seasonal": true
+  },
+  {
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-24_2116_UTC.webp",
+    "character": "mochi",
+    "character_name": "麻糬",
+    "title": "絲紗酥餅與花生團",
+    "inspiration": "在愛爾蘭，藝術家基本收入政策於2026年轉為常態化，展現歐洲對文化創作的長期支持。",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "status": "success",
+    "number": 3830,
+    "timestamp": "2026-12-24 21:16 UTC"
   }
 ]

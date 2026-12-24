@@ -5227,5 +5227,41 @@
       "繁體中文與英文標示"
     ],
     "is_seasonal": true
+  },
+  {
+    "character": "mochi",
+    "avoid_list": [
+      "巨型滿月背光",
+      "莫蘭迪色調",
+      "四足貓俯視凝視",
+      "底片顆粒與刮痕",
+      "角落UTC時間戳",
+      "薰衣草紫與山林綠",
+      "邊緣輪廓光",
+      "暴風雪與冷色光",
+      "廢棄建築巨化合成",
+      "繁體中文與英文標示"
+    ],
+    "character_name": "麻糬",
+    "title": "絲紗酥餅與花生團",
+    "inspiration": "在愛爾蘭，藝術家基本收入政策於2026年轉為常態化，展現歐洲對文化創作的長期支持。",
+    "style_picks": {
+      "art_style": "Ink-Wash Gauze Neo-Chinese Studio Portrait",
+      "composition": "Color Palette Swatch Frame",
+      "lighting": "High-Key Bright Lighting",
+      "texture": "Gilded Ink Outline",
+      "color_palette": "Retro Faded Tones"
+    },
+    "prompt": "Neo-Chinese studio illustration and portfolio moodboard of Mochi, a chubby rounded four-legged shorthair cat with white #FFFFFF base coat, white belly, short stubby legs, spherical torso, large round amber #FFBF00 eyes, pink #FFB6C1 nose with a tiny orange center dot, solid bright orange #FF8C00 right half-face mask from nose bridge across right cheek to right ear with entirely white left face, heart-shaped solid orange #FF8C00 dorsal back saddle, solid orange #FF8C00 right front paw mitten to the wrist, pure white #FFFFFF left front paw, and orange-and-white ringed tail, zero tabby stripes. Wedged snugly inside a woven rattan snack box beside a wooden framed bakery display stand on an old street, Mochi nudges a freshly baked sesame pastry with its orange right paw. Flowing ink-wash backdrop, layered translucent silk gauze drapes, fine black ink outlines edged with lustrous gold gilt contours, high-key bright diffused lighting with minimal shadows, retro faded pastel vintage tones, low contrast, vertical stacked color swatch bars framing left and right edges, Korean illustrator signature layout, clean Traditional Chinese/English corner label '2026-12-24 21:16 UTC'. No left-face orange, no tabby stripes, no longhair, no anthropomorphic figures. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "news_inspiration": [
+      "在英國倫敦，年底假期電影與冬季運動影展熱潮持續升溫，為節慶檔期增添輕鬆話題。",
+      "在愛爾蘭，藝術家基本收入政策於2026年轉為常態化，展現歐洲對文化創作的長期支持。",
+      "在巴西亞馬遜地區，森林砍伐率降至十年新低，成為2026年全球生態復育的亮點之一。",
+      "在澳洲墨爾本，12月下旬的國際盛事與節慶旅遊排程延續至年底板球節日賽事，吸引跨國旅客造訪。"
+    ],
+    "comment_id": 8046707016,
+    "number": 3830,
+    "idea": "以水墨絲紗新中式棚拍呈現圓滾滾的四足橘白貓麻糬，牠在老街麵包店的木造裝裱展台旁用橘色右前掌輕推剛出爐的芝麻酥餅，畫面四周以復古褪色色調的配色條邊框收束，高調明亮光穿透薄紗並勾勒出細膩的描金墨線。",
+    "story": "麻糬鑽進剛好卡住胖肚子的藤編點心盒裡，琥珀色大圓眼盯著木盤上的酥餅放大兩倍，白底右臉橘斑與環狀尾巴在薄紗光影中顯得格外呆萌。老闆娘在棚拍布幕後忍不住笑出聲，因為這顆會走路的花生麻糬又趁著拍藝術照偷推了一塊點心。等牠舔完粉紅鼻頭上的碎屑，便縮成一團瞇眼打呼，替年底的創作展留下最暖心的開場。"
   }
 ]
