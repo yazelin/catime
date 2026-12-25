@@ -5369,5 +5369,39 @@
     "character_name": "墨墨",
     "prompt": "An ethereal nocturnal fantasy illustration in a bold two-tone graphic palette of deep black and vivid mustard yellow, rendered with fine black brush lines edged in lustrous metallic gold ink and ornamental hand-drawn gilded outlines on a dark ground. In the center, viewed from a dynamic low angle, a sleek, slender four-legged solid-black Bombay shorthair cat named Momo with satin-sheen fur crouches on floating ancient celestial maps. The cat has athletic proportions, a slight upward curl at its tail tip with a single subtle dark-grey ring at the very end, and large luminous golden-amber eyes. It wears a single tiny gold hoop earring only on its left ear (viewer's left), has a tiny natural white fur locket tuft on its ventral chest (sole white marking, no collar), and long prominent white whiskers. The cat gently nudges a floating luminous golden compass pointer and drifting golden light specks with its front paw on an open antique nautical star-chart.\n\nThe scene swirls in a dizzying spiral vortex composition around the cat, coiling upwards with an architectural spiral staircase of an ancient bookstore, curving wooden bookstacks overflowing with manuscripts, and ornate iron floral lattices interwoven with cascading, blooming nocturnal vines and glowing golden flower tendrils. Scattered ancient papers, open celestial charts, and floating maps drift in the rotational perspective. Dappled golden light and mottled shadows filter through paper and petals. On the aged parchment of a floating star map in the lower-right foreground, the text '2026-12-25 05:25 UTC' is clearly and elegantly inscribed in vintage calligraphy.\n\nThrough an arched conservatory window in the distant background, distant lights of Victoria Harbour glimmer like tiny golden floral stamens beneath a night sky. Detailed gilded line art, dripping painterly textures, intricate golden linework tracing book edges, stair railings, and petal veins, rich contrast between solid deep midnight black and shimmering metallic mustard yellow. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
     "title": "墨色星渦引航者"
+  },
+  {
+    "inspiration": "在委內瑞拉卡拉卡斯，許多民眾延續穿著直排輪前往參加聖誕前夕教會活動的節慶傳統，讓部分街道化身為無車輪滑大道。",
+    "avoid_list": [
+      "巨型滿月背光",
+      "莫蘭迪色調",
+      "四足貓俯視凝視",
+      "底片顆粒與刮痕",
+      "角落UTC時間戳",
+      "薰衣草紫與山林綠",
+      "邊緣輪廓光",
+      "暴風雪與冷色光",
+      "廢棄建築巨化合成",
+      "繁體中文與英文標示"
+    ],
+    "style_picks": {
+      "art_style": "Luminous Nocturnal Landscape Illustration",
+      "composition": "Spiral Vortex Frame",
+      "lighting": "Direct Flash",
+      "texture": "Leather",
+      "color_palette": "Lavender and Pink"
+    },
+    "prompt": "Luminous nocturnal healing landscape illustration of a late-night Caracas car-free roller-skating avenue corner after Christmas Eve crowds fade. A four-legged tabby cat uses its front paw to bat at the laces of a fallen inline skate resting beside worn, creased genuine leather protective gear with rich grain and warm aged patina. Glowing lavender, lilac, and blush pink skate light trails, distant church bell echoes, and passersby footsteps swirl into a dizzying spiral vortex composition with strong rotational perspective, centered vanishing point, and coiling urban architecture from a cinematic low angle. Harsh direct on-camera flash creates crisp specular highlights on the leather and blown-out edges against hard shadows, balanced with soft ambient bloom, deep blue starry night gradients, and a peaceful storybook mood. A small illuminated street-corner stamp displays the exact text '2026-12-25 08:58 UTC' in crisp English. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "story": "平安夜的輪滑人潮散去後，整條街道只剩亮晶晶的粉紫光痕在柏油路上打轉。小貓鑽進老舊皮革護具堆裡，好奇地用肉球勾住一枚晃動的輪子，像是替整座城市按下慶典的尾聲。閃光燈一亮，連遠處教堂的鐘聲都跟著捲進發光的漩渦裡。",
+    "idea": "以夜光療癒風景插畫呈現卡拉卡斯無車輪滑大道的深夜街角，一隻四腳虎斑貓正用前掌撥動滑倒在地上的直排輪鞋帶，四周輪滑光軌與路人腳步被拉成螺旋漩渦構圖，薰衣草紫粉與皮革光澤在閃光燈直打下顯得既溫暖又銳利。",
+    "title": "輪滑大道的夜光尾聲",
+    "comment_id": 8061693664,
+    "number": 3834,
+    "news_inspiration": [
+      "在菲律賓馬尼拉，創立於1936年的老字號餐廳 The Aristocrat 慶祝90週年紀念，延續家族餐飲傳統並規劃拓展新據點。",
+      "在英國伍斯特郡，傳統變裝遊行隊伍帶領「敬果園」節慶巡遊，為蘋果果園祈求來年豐收。",
+      "在委內瑞拉卡拉卡斯，許多民眾延續穿著直排輪前往參加聖誕前夕教會活動的節慶傳統，讓部分街道化身為無車輪滑大道。",
+      "在澳洲墨爾本，一年一度的節禮日板球對決賽將於12月26日至30日登場，吸引球迷關注南半球夏季體育盛事。"
+    ]
   }
 ]
