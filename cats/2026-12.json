@@ -5438,5 +5438,41 @@
     "comment_id": 8066109209,
     "is_seasonal": true,
     "inspiration": "original"
+  },
+  {
+    "style_picks": {
+      "art_style": "Caricature",
+      "composition": "Moon Gate Backdrop Composition",
+      "lighting": "Moonlight",
+      "texture": "Stitched Patch-and-Badge Patchwork",
+      "color_palette": "Ivory and Gold"
+    },
+    "idea": "以誇張漫畫風格描繪一隻四腳貓在葡萄牙海岸線的石砌燈塔守衛站裡，拱著背用鼻子推著裝滿菸蒂的回收鐵罐，背後以月洞圓窗框出銀白月光映照的海浪，全幅呈現象牙描金與徽章補丁拼縫質感。",
+    "title": "月窗下的潮汐守衛",
+    "number": 3836,
+    "news_inspiration": [
+      "在澳洲布里斯本（Brisbane, Australia）的 Pooh Corner Reserve，保育團隊重新引入無尾熊後睽違二十多年再度迎來穩定族群，如今已有超過二十五隻無尾熊與幼崽棲息於此。",
+      "在英國布拉德福德（Bradford, England），一座清真寺為五十歲以上男性開辦每週皮拉提斯課程，參與人數從七人成長至約二十五人並吸引全球社群效仿。",
+      "在葡萄牙（Portugal）海岸線，一名男子花了七年時間清理海洋垃圾，累計撿拾一點六噸塑膠與上百萬根菸蒂，展現驚人的環境行動力。",
+      "在美國加州阿古拉山（Agoura Hills, California, USA），橫跨十線道 101 號高速公路的 Wallis Annenberg 野生動物廊道正式啟用，讓美洲豹、山貓與鹿群能安全穿越。"
+    ],
+    "comment_id": 8071096314,
+    "story": "夜色降臨，海岸清理志工剛把沉重的麻袋卸在燈塔迴廊，巡邏貓便低伏著四肢，像推球般把散落的菸蒂罐滾進分類槽。月光穿過圓形石窗，在牠縫著海鷗與浪花徽章的布料斑紋上鍍出一圈金邊。遠處海鷗驚起盤旋，彷彿在為這場笨拙卻執著的夜間清潔隊喝采。",
+    "inspiration": "在葡萄牙（Portugal）海岸線，一名男子花了七年時間清理海洋垃圾，累計撿拾一點六噸塑膠與上百萬根菸蒂，展現驚人的環境行動力。",
+    "avoid_list": [
+      "前爪撥弄小物",
+      "百葉窗條紋光",
+      "黃黑雙色調",
+      "螺旋漩渦構圖",
+      "UTC時間戳標記",
+      "左耳金環黑貓",
+      "琥珀眼眸白鬚",
+      "三點式打光",
+      "底片顆粒質感",
+      "舊書店奇幻場景",
+      "復古褪色色調",
+      "浮空古地圖星河"
+    ],
+    "prompt": "Editorial caricature illustration with exaggerated proportions and comical distortion of a four-legged cat inside a Portuguese stone lighthouse guard station, arching its back and pushing a tin recycling can filled with cigarette butts with its nose toward a sorting slot. Burlap cleanup sacks sit nearby on the stone corridor as distant seagulls wheel in the night sky. Symmetrical centered framing with the cat framed by a circular moon gate window set into classical garden-inspired stonework, revealing silver-white moonlight reflecting off ocean waves. Crafted with stitched patch-and-badge patchwork texture, embroidered seagull and wave emblems, visible topstitching, frayed fabric edges, and layered mismatched textile scraps. Cool blue moonlight illumination with a gentle silvery glow and soft gold rim lighting, set on an ivory and gold palette with creamy off-white base and understated metallic gilding. A small vintage brass plaque or corner stamp clearly displays '2026-12-25 16:25 UTC' in crisp English lettering. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
   }
 ]

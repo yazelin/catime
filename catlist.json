@@ -36423,5 +36423,14 @@
     "number": 3835,
     "is_seasonal": true,
     "inspiration": "original"
+  },
+  {
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-25_1625_UTC.webp",
+    "timestamp": "2026-12-25 16:25 UTC",
+    "title": "月窗下的潮汐守衛",
+    "status": "success",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "inspiration": "在葡萄牙（Portugal）海岸線，一名男子花了七年時間清理海洋垃圾，累計撿拾一點六噸塑膠與上百萬根菸蒂，展現驚人的環境行動力。",
+    "number": 3836
   }
 ]
