@@ -5403,5 +5403,40 @@
       "在委內瑞拉卡拉卡斯，許多民眾延續穿著直排輪前往參加聖誕前夕教會活動的節慶傳統，讓部分街道化身為無車輪滑大道。",
       "在澳洲墨爾本，一年一度的節禮日板球對決賽將於12月26日至30日登場，吸引球迷關注南半球夏季體育盛事。"
     ]
+  },
+  {
+    "character_name": "船長",
+    "news_inspiration": [],
+    "style_picks": {
+      "art_style": "Distressed Gold-Leaf Floral Mixed-Media",
+      "composition": "Mirror Selfie Composition",
+      "lighting": "Red Lantern Glow",
+      "texture": "Translucent Resin",
+      "color_palette": "Bamboo Jade Green"
+    },
+    "character": "captain",
+    "story": "暴風雪呼嘯的冬夜裡，碼頭老大「船長」身披迷你航海外套與褪色紅頭巾，四足穩健踏在結冰的港口防波堤木箱上。牠貼近一面掛著搖曳紅燈籠的老舊航海圓鏡，像是在檢視巡邏儀容般直視鏡中自己覆滿霜雪、歷經風霜的翠綠獨眼，身後漫天風雪與港灣的波濤在金箔與樹脂肌理間交織出威嚴的守護之姿。",
+    "idea": "以「斑駁金箔花卉混媒」藝術風格呈現風雪中的漁港碼頭，身穿深藍迷你航海外套的壯碩虎斑貓「船長」蹲在積雪木箱上，湊近碼頭崗亭外一面斑駁的船用圓鏡，以「鏡子自拍構圖」逼真映照出牠戴著深色眼罩、迎著暴風雪巡邏的堅毅神態，融合竹影翠綠色調、片片飛雪與紅燈籠暖光。",
+    "title": "風雪獨眼巡航鏡",
+    "prompt": "A distressed gold-leaf floral mixed-media art piece with layered collage, weathered patina, cracked foil, and glossy translucent resin texture, depicting a snowy winter fishing harbor at night during a blizzard. In an intimate mirror-selfie composition, a large stocky, four-legged brown classic tabby cat named Captain crouches low on a snow-laden wooden crate, leaning close to a round, weathered nautical brass mirror mounted outside a rustic harbor guardhouse. Viewed from over the cat's shoulder looking into the tarnished circular mirror, the reflection clearly shows Captain's rugged, frost-flecked face, gazing determinedly into the glass. Captain is a heavy, muscular, scruffy brown tabby with bold black stripes, coarse untidy fur, and a distinctive M-mark on its forehead. Its left eye (viewer's left) is completely covered by a natural, dark-pigmented dark brown fur patch over the socket with NO straps or fabric patch; its right eye is a single piercing emerald green. Its left ear has a prominent V-shaped notch. Around its neck is a loosely tied faded red bandana peeking beneath a mini dark blue naval coat tailored for its bulky feline body. Its white chest bib and white mitten paws are visible as it plants all fours on the icy crate. The round maritime mirror, encrusted with salt, frost, and mottled metallic gold gilding, clearly shows the stamped lettering '2026-12-25 12:25 UTC' etched into the brass rim at the top edge. Warm crimson light spills from swinging red paper lanterns hanging by the snow-covered guardhouse, casting a rich red-orange glow on the cat's face and reflecting off the icy glass. The background and borders feature intricate mixed-media layers of bamboo jade-green, fresh emerald and malachite tones, delicate metallic painted blossoms, distressed gold leaf, flurries of falling snowflakes, and turbulent harbor waves seen through the storm. The surface is opulent and multi-textured with crackled gold foil, embedded organic details, and polished amber-like clarity of translucent resin overlay, blending a gritty blizzard patrol with ornate oriental decorative art. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "前爪撥弄小物",
+      "百葉窗條紋光",
+      "黃黑雙色調",
+      "螺旋漩渦構圖",
+      "UTC時間戳標記",
+      "左耳金環黑貓",
+      "琥珀眼眸白鬚",
+      "三點式打光",
+      "底片顆粒質感",
+      "舊書店奇幻場景",
+      "復古褪色色調",
+      "浮空古地圖星河"
+    ],
+    "season": "winter",
+    "number": 3835,
+    "comment_id": 8066109209,
+    "is_seasonal": true,
+    "inspiration": "original"
   }
 ]
