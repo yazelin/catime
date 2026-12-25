@@ -5263,5 +5263,40 @@
     "number": 3830,
     "idea": "以水墨絲紗新中式棚拍呈現圓滾滾的四足橘白貓麻糬，牠在老街麵包店的木造裝裱展台旁用橘色右前掌輕推剛出爐的芝麻酥餅，畫面四周以復古褪色色調的配色條邊框收束，高調明亮光穿透薄紗並勾勒出細膩的描金墨線。",
     "story": "麻糬鑽進剛好卡住胖肚子的藤編點心盒裡，琥珀色大圓眼盯著木盤上的酥餅放大兩倍，白底右臉橘斑與環狀尾巴在薄紗光影中顯得格外呆萌。老闆娘在棚拍布幕後忍不住笑出聲，因為這顆會走路的花生麻糬又趁著拍藝術照偷推了一塊點心。等牠舔完粉紅鼻頭上的碎屑，便縮成一團瞇眼打呼，替年底的創作展留下最暖心的開場。"
+  },
+  {
+    "idea": "以日系底片攝影呈現，平視正面構圖捕捉一隻四足虎斑貓在海岸養殖棚的磨砂玻璃窗前，正用前爪撥動一串剛撈起的海綿繩索，雷雨閃電的電光穿透玻璃形成強烈的雙色調對比。",
+    "style_picks": {
+      "art_style": "Japanese Film Photography",
+      "composition": "Eye-Level Frontal Composition",
+      "lighting": "Lightning Strike Glow",
+      "texture": "Frosted Glass",
+      "color_palette": "Duotone"
+    },
+    "comment_id": 8050810778,
+    "title": "雷光下的海綿繩",
+    "inspiration": "坦尚尼亞三蘭港／尚吉巴外海（Dar es Salaam / Zanzibar, Tanzania）的養殖戶在印度洋淺灘潟湖以繩索培育海綿，展現沿海永續生計的新樣貌。",
+    "avoid_list": [
+      "巨型滿月背光",
+      "莫蘭迪色調",
+      "四足貓俯視凝視",
+      "底片顆粒與刮痕",
+      "角落UTC時間戳",
+      "薰衣草紫與山林綠",
+      "邊緣輪廓光",
+      "暴風雪與冷色光",
+      "廢棄建築巨化合成",
+      "繁體中文與英文標示"
+    ],
+    "prompt": "Candid Japanese film photograph taken on a 35mm lens at f/2.0, straight-on symmetrical eye-level frontal composition inside a weathered Zanzibar coastal aquaculture shack. A four-legged tabby cat crouches on a rustic wooden table facing the camera, ears slightly twitched, swatting and pawing at a hanging rope strung with freshly harvested wet sea sponges. Behind the cat, a translucent frosted glass window with fine matte texture and diffused light transmission blurs coastal shapes and storm clouds. A sudden lightning strike sends harsh blue-white flashes and arcing electric bolts through the frosted glass, creating a stark high-contrast duotone split of icy blue and crisp white with fine film grain, soft diffused shadows, and a nostalgic understated mood. A small, clean English timestamp overlay in the upper corner reads '2026-12-25 00:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "news_inspiration": [
+      "菲律賓馬尼拉（Manila, Philippines）的老字號餐廳 The Aristocrat 慶祝創立90週年，持續以傳統料理陪伴世代家庭與返鄉遊子共度佳節。",
+      "巴西（Brazil）攝影師拍下銀河宛如「宇宙之眼」懸浮於白沙景觀之上的壯麗畫面，引發天文與攝影愛好者熱議。",
+      "美國蒙大拿州（Montana, United States）密蘇里河中的藍吸口魚被研究發現壽命可逾130年，成為北美最長壽的脊椎動物之一。",
+      "坦尚尼亞三蘭港／尚吉巴外海（Dar es Salaam / Zanzibar, Tanzania）的養殖戶在印度洋淺灘潟湖以繩索培育海綿，展現沿海永續生計的新樣貌。",
+      "英國 Midlands 地區迎來白鸛回歸，與全球多項野生動物保育進展共同展現自然生態復甦的希望。"
+    ],
+    "number": 3831,
+    "story": "暴風雨前的尚吉巴淺灘棚屋裡，漁民把剛收成的海綿繩掛在窗邊晾乾。虎斑貓蹲在木桌上嗅聞並拍打著潮濕的海綿，一道突如其來的閃電把磨砂玻璃染成冷冽的藍白雙色。牠耳朵微抖卻沒有退縮，像在替這片延續生計的潟湖守住最後一秒光亮。"
   }
 ]
