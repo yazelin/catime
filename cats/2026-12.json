@@ -5298,5 +5298,39 @@
     ],
     "number": 3831,
     "story": "暴風雨前的尚吉巴淺灘棚屋裡，漁民把剛收成的海綿繩掛在窗邊晾乾。虎斑貓蹲在木桌上嗅聞並拍打著潮濕的海綿，一道突如其來的閃電把磨砂玻璃染成冷冽的藍白雙色。牠耳朵微抖卻沒有退縮，像在替這片延續生計的潟湖守住最後一秒光亮。"
+  },
+  {
+    "news_inspiration": [
+      "在加拿大多倫多，不慶祝聖誕節的居民每年12月25日透過百樂餐聚會、看電影與吃中餐等多元傳統打造專屬的假日儀式。",
+      "在紐西蘭，奇異鳥族群展現回溫跡象，成為2026年全球生態保育與自然復育的亮點之一。",
+      "在玻利維亞，研究人員發現新的貓科物種，為今年野生動物科學探索增添驚喜。",
+      "在敘利亞的偏遠農村，文化部推出的行動文化巴士將圖書館與閱讀資源直接送到孩子身邊。"
+    ],
+    "style_picks": {
+      "art_style": "Neo-Impressionism / Pointillism",
+      "composition": "Centered Subject Composition",
+      "lighting": "Venetian Blind Light",
+      "texture": "Marble",
+      "color_palette": "Blue and Yellow Complementary"
+    },
+    "idea": "以新印象派點描法呈現一隻四足虎斑貓居中蹲伏在多倫多中餐館的大理石圓桌上，正用前爪輕推轉盤上的蒸籠，百葉窗條紋光以鈷藍與金黃色點交錯灑落。",
+    "title": "轉盤上的金黃點陣",
+    "inspiration": "在加拿大多倫多，不慶祝聖誕節的居民每年12月25日透過百樂餐聚會、看電影與吃中餐等多元傳統打造專屬的假日儀式。",
+    "comment_id": 8052103925,
+    "story": "十二月二十五日的午後，百葉窗切出明暗交錯的金色光柵，映照在餐館冰涼的大理石桌面與青花瓷盤之間。居民們正圍坐準備百樂餐與電影夜，一隻橘白貓卻率先替大家啟動了玻璃轉盤，讓熱氣騰騰的點心在色點震盪中緩緩巡遊。這場沒有聖誕樹的冬日聚會，因為牠的一次撥弄而顯得格外熱鬧。",
+    "avoid_list": [
+      "巨型滿月背光",
+      "莫蘭迪色調",
+      "四足貓俯視凝視",
+      "底片顆粒與刮痕",
+      "角落UTC時間戳",
+      "薰衣草紫與山林綠",
+      "邊緣輪廓光",
+      "暴風雪與冷色光",
+      "廢棄建築巨化合成",
+      "繁體中文與英文標示"
+    ],
+    "prompt": "A Neo-Impressionist oil painting on canvas in the Pointillism style, composed entirely of tiny, systematic dabs and dots of pure unmixed color creating optical color mixing and a shimmering luminous surface. Centered subject composition with balanced, dead-center symmetrical framing. A four-legged orange tabby cat is crouched dead center on a large, polished round marble table inside a Toronto Chinese restaurant, using its front paw to gently nudge a steaming bamboo steamer basket on a glass lazy Susan turntable. Steaming dim sum, blue-and-white porcelain tableware, teacups, and chopsticks are arranged on the table around the turntable, with clean surrounding space enhancing the iconic centered presentation. Dramatic venetian blind striped lighting slices across the entire scene in hard, parallel light-and-shadow bands: glowing golden-yellow and amber dots illuminating the light stripes, intersecting with rich cobalt blue, deep indigo, and violet dots across the shadow bands, capturing a moody film-noir interior atmosphere on a winter afternoon. Polished cool marble textures with natural vein patterns and a rotating glass turntable rendered through dense stippled dots. In the lower right of the composition, a small restaurant order ticket or digital receipt resting on the marble table clearly displays the printed text '2026-12-25 01:22 UTC'. Vivid complementary palette of contrasting deep cobalt blue and warm golden yellow, with accents of vermilion and jade. Visible pointillist texture made of millions of tiny, discrete dots of pure color applied with artistic discipline. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "number": 3832
   }
 ]
