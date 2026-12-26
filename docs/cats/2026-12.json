@@ -5582,5 +5582,43 @@
     "number": 3839,
     "idea": "以浮世繪木刻風格呈現全身居中直幅構圖，一隻四腳橘白貓蹲伏在首爾漢江邊的厚重皮革漁具箱上，緊盯著岸邊剛浮出水面、與牠隔水對望的歐亞水獺，閃光燈直打映出皮革紋理與藍黃互補色浪花。",
     "comment_id": 8081325108
+  },
+  {
+    "character_name": "鈴鈴",
+    "news_inspiration": [
+      "在中國的野生棲地保護區中，一隻罕見的全白大熊貓成功存活至成年，讓保育團隊感到驚喜。",
+      "在美國的湖泊治理行動中，研究人員測試以紫外線照射的漂浮無人機清除有害藻華，為生態修復提供新解方。",
+      "在英國伍斯特郡，傳統扮裝隊伍帶領節慶巡遊為蘋果酒果園祈福，延續當地獨特的冬季民俗文化。",
+      "在阿拉伯聯合大公國杜拜舉行的聖誕節拳擊賽中，傑克·保羅遭遇重擊落敗，賽後動向引發體壇關注。",
+      "在美國蒙大拿州密蘇里河中，科學家發現壽命超過130歲的藍吸盤魚仍在游動，刷新當地脊椎動物長壽紀錄。"
+    ],
+    "avoid_list": [
+      "描金墨線與金箔",
+      "橘白貓互動",
+      "前掌輕推撥弄",
+      "UTC時間戳記",
+      "螺旋漩渦構圖",
+      "直打閃光燈",
+      "水獺生態重返",
+      "海岸碼頭聚落",
+      "仿古拼貼材質",
+      "高調明亮光影",
+      "繁簡體字禁令"
+    ],
+    "style_picks": {
+      "art_style": "Alcohol Ink Art",
+      "composition": "Stacked Totem Composition",
+      "lighting": "Lightning Strike Glow",
+      "texture": "3D Render",
+      "color_palette": "Sage Green and Ivory"
+    },
+    "idea": "在雷雨交加的生態溫室蝴蝶園中，超蓬鬆的白色布偶貓「鈴鈴」趴在發出幽微紫外線與閃電般電光交織的漂浮無人機上，好奇地探頭凝視無人機在水池與灌木叢間清除藻華，全景結合流暢層疊的酒精墨水藝術風格、上下疊坐構圖及鼠尾草綠與象牙白的主色調。",
+    "title": "雲端上的雷光巡航",
+    "comment_id": 8082349775,
+    "story": "暴雨夜的植物園溫室裡，研究人員正測試以紫外線清除藻華的漂浮無人機，貪玩的鈴鈴不知何時溜進來，直接跳上緩慢飄行的無人機頂端。隨著窗外閃電劃破夜空，淡紫電光映照著她那如雲朵般膨大的毛髮與叮噹作響的粉紅鈴鐺，她睜大寶石藍的星星眼，專注地俯看無人機在水生植物間發出的奇幻光芒，對這台會飛的『亮晶晶大玩具』又驚奇又依戀。",
+    "inspiration": "在美國的湖泊治理行動中，研究人員測試以紫外線照射的漂浮無人機清除有害藻華，為生態修復提供新解方",
+    "prompt": "An ethereal vertical stacked composition in an alcohol ink and polished 3D digital art style, set inside a thunderstorm-drenched glass botanical conservatory butterfly garden at night. At the top of an upright vertical totem-like stack, an extremely fluffy pure white longhair cat named Lingling, with voluminous cloud-like white fur, a small round face nearly hidden in fluff, huge sparkling round sapphire-blue #0F52BA eyes, pale pink #FFB6C1 nose and inner ears, wearing a pink #FF69B4 ribbon bow collar with a centered golden #FFD700 bell, and an enormous feathery white plume tail. She is lying on her belly on top of a floating, glowing scientific hover drone, peering curiously down over the edge with paws resting forward. The floating drone below her emits subtle ultraviolet light and crackling electrical lightning-like arcs that illuminate the water pond, lily pads, and lush shrubs below as it clears algae blooms. Swirling butterflies flutter amidst the rising mist and verdant foliage. Rain lashes the curved glass roof outside, punctuated by dramatic lightning strikes and blue-white storm flashes illuminating the scene. The composition is a centered upright stack combining fluid translucent layers, organic alcohol ink blooms, soft gold and iridescent pigments, and smooth 3D material render. Muted palette of sage green #8A9A86, ivory #FFFFF0, cream, and soft gray-green, with vibrant electric blue and pale violet light bursts. Small, crisp, clearly legible timestamp text in the bottom right corner: '2026-12-26 02:18 UTC'. Fluid translucent layered alcohol ink textures with flowing organic gradients, centered stacked totem composition, charged storm atmosphere, serene botanical elegance. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "character": "lingling",
+    "number": 3840
   }
 ]
