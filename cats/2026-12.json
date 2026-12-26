@@ -5660,5 +5660,42 @@
     "number": 3841,
     "character_name": "麻糬",
     "idea": "以水彩動漫插畫結合等距3D插圖構圖與底片顆粒質感，描繪圓滾滾的橘白貓麻糬在大阪老街巷弄的年糕鋪暖桌裡只露出呆萌大圓眼與粉紅鼻頭，緊盯桌上烤得膨脹的年糕，全場在溫暖燭光與大地色系映照下顯得格外靜謐。旅人剛在鋪內點完餐，麻糬則窩在棉被縫隙裡忍不住吞口水。"
+  },
+  {
+    "style_picks": {
+      "art_style": "Cyberpunk",
+      "composition": "Handscroll Panoramic Layout",
+      "lighting": "Moonlight",
+      "texture": "Shibori Textile",
+      "color_palette": "Ivory Red and Black Triad"
+    },
+    "avoid_list": [
+      "描金墨線與金箔",
+      "橘白貓互動",
+      "前掌輕推撥弄",
+      "UTC時間戳記",
+      "螺旋漩渦構圖",
+      "直打閃光燈",
+      "水獺生態重返",
+      "海岸碼頭聚落",
+      "仿古拼貼材質",
+      "高調明亮光影",
+      "繁簡體字禁令"
+    ],
+    "news_inspiration": [
+      "在南韓首爾，歐亞水獺在睽違30年後重返漢江流域，為城市生態帶來驚喜。",
+      "在葡萄牙沿海，一名男子花費7年時間撿拾海洋垃圾，累計清理出1.6噸塑膠與約100萬根菸蒂。",
+      "在美國聖路易，冰球前鋒迪倫·霍洛威與母親談及登月陰謀論的趣聞引發體壇對科學與迷思的熱議。",
+      "在英國愛爾蘭島地區，愛爾蘭將藝術家基本收入制度轉為永久政策，持續支持文化創作與生活穩定。"
+    ],
+    "prompt": "Cyberpunk art illustration in an extreme wide handscroll composition with Shibori resist-dyed textile textures and right-to-left panoramic narrative flow, oblique bird's-eye angle, layered foreground, middleground, and background. Ivory, crimson red, and jet-black triadic balance with cool moonlight silvery glow, subtle indigo accents, neon-lit dystopian antique shop, holographic projections, and rain-soaked exterior streets. At the top glass display cabinet, Momo—a literal four-legged sleek solid-black shorthair cat (#0A0A0A) with satin-sheen fur, long white whiskers, golden-amber eyes (#D4A017), a single tiny white chest locket tuft, a single small gold hoop on the left ear only, no collar, and a single dark-grey ring near the slightly curled tail tip—crouches calmly looking down at a restorer calibrating a vintage lunar projector on a lower desk. Crisp stamp or neon ledger label in top corner reads '2026-12-26 09:25 UTC' with minor Traditional Chinese antique shop signage. No humans replacing the cat, no extra earrings, no blue/green eyes, no long fur, no anthropomorphic traits. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "comment_id": 8089767651,
+    "title": "月光下的軌道辯論",
+    "character": "momo",
+    "character_name": "墨墨",
+    "number": 3842,
+    "inspiration": "在美國聖路易，冰球前鋒迪倫·霍洛威與母親談及登月陰謀論的趣聞引發體壇對科學與迷思的熱議。",
+    "idea": "以賽博龐克藝術風格結合長卷全景構圖與絞染布紋質感，在米白、紅、黑三色與月光映照下，左耳戴小金環、胸前白毛如領結、尾端帶深灰環紋的純黑四足貓墨墨，正伏在霓虹古董店的最高層玻璃展櫃上，凝視著下方正在修復老式月球投影儀的修復師。",
+    "story": "夜色深沉時，墨墨悄然躍上霓虹閃爍的賽博古董店高處，金琥珀色的雙眼在月光下映出微亮光芒。下方桌案上，一名修復師正替走私來的老式月球儀校準軌道，彷彿在替舊日神話與登月傳說重新對焦。墨墨尾巴末端的深灰環紋輕晃，像在為這場跨越時代的辯論默默記下註腳。"
   }
 ]
