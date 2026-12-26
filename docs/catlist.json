@@ -36470,5 +36470,18 @@
     "number": 3840,
     "status": "success",
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-26_0218_UTC.webp"
+  },
+  {
+    "is_seasonal": true,
+    "character_name": "麻糬",
+    "character": "mochi",
+    "title": "暖桌下的年糕守衛",
+    "season": "winter",
+    "status": "success",
+    "inspiration": "旅遊情報機構 Amadeus 在 2026 年 12 月的假期旅遊分析中指出，日本大阪成為全球成長最快的城市之一，展現亞洲二線與區域旅遊城市的強勁魅力。",
+    "number": 3841,
+    "timestamp": "2026-12-26 05:25 UTC",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-26_0525_UTC.webp",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)"
   }
 ]

@@ -5620,5 +5620,45 @@
     "prompt": "An ethereal vertical stacked composition in an alcohol ink and polished 3D digital art style, set inside a thunderstorm-drenched glass botanical conservatory butterfly garden at night. At the top of an upright vertical totem-like stack, an extremely fluffy pure white longhair cat named Lingling, with voluminous cloud-like white fur, a small round face nearly hidden in fluff, huge sparkling round sapphire-blue #0F52BA eyes, pale pink #FFB6C1 nose and inner ears, wearing a pink #FF69B4 ribbon bow collar with a centered golden #FFD700 bell, and an enormous feathery white plume tail. She is lying on her belly on top of a floating, glowing scientific hover drone, peering curiously down over the edge with paws resting forward. The floating drone below her emits subtle ultraviolet light and crackling electrical lightning-like arcs that illuminate the water pond, lily pads, and lush shrubs below as it clears algae blooms. Swirling butterflies flutter amidst the rising mist and verdant foliage. Rain lashes the curved glass roof outside, punctuated by dramatic lightning strikes and blue-white storm flashes illuminating the scene. The composition is a centered upright stack combining fluid translucent layers, organic alcohol ink blooms, soft gold and iridescent pigments, and smooth 3D material render. Muted palette of sage green #8A9A86, ivory #FFFFF0, cream, and soft gray-green, with vibrant electric blue and pale violet light bursts. Small, crisp, clearly legible timestamp text in the bottom right corner: '2026-12-26 02:18 UTC'. Fluid translucent layered alcohol ink textures with flowing organic gradients, centered stacked totem composition, charged storm atmosphere, serene botanical elegance. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
     "character": "lingling",
     "number": 3840
+  },
+  {
+    "is_seasonal": true,
+    "avoid_list": [
+      "描金墨線與金箔",
+      "橘白貓互動",
+      "前掌輕推撥弄",
+      "UTC時間戳記",
+      "螺旋漩渦構圖",
+      "直打閃光燈",
+      "水獺生態重返",
+      "海岸碼頭聚落",
+      "仿古拼貼材質",
+      "高調明亮光影",
+      "繁簡體字禁令"
+    ],
+    "comment_id": 8085545675,
+    "character": "mochi",
+    "title": "暖桌下的年糕守衛",
+    "style_picks": {
+      "art_style": "Watercolor Anime Illustration",
+      "composition": "Isometric 3D Illustration",
+      "lighting": "Candlelight",
+      "texture": "Film Grain",
+      "color_palette": "Earth Tones"
+    },
+    "story": "寒冬夜裡，大阪老街的年糕小鋪飄出焦香，麻糬鑽進木造暖桌只露出一顆花生般的圓頭。牠看著剛出爐的年糕眼睛放大兩倍，琥珀色瞳孔裡全是渴望，卻又被暖氣烘得連耳朵都泛著淡粉。等到老闆轉身備料，這顆會走路的麻糬才瞇起眼打呼，決定先用氣勢守住整張桌子的年糕。",
+    "season": "winter",
+    "prompt": "A healing slice-of-life 3D isometric watercolor anime illustration with analog film grain and soft paper texture, depicting an Osaka old-street traditional wooden rice cake shop (年糕鋪) on a snowy winter evening. The perspective is a cutaway 3D isometric view of the cozy shop interior opening to the snowy alley outside, featuring warm wooden architecture, sliding shoji screens, tatami flooring, and lanterns. In the center, a low wooden kotatsu table with a quilted winter blanket (terracotta and olive green pattern) is set up. Tucked inside the blanket gap is the chubby, rounded shorthair four-legged cat Mochi, peeking out with only its head and chest visible: its right half-face (viewer's perspective) has a solid orange #FF8C00 mask covering the right cheek and right ear, while the left half-face is entirely pure white #FFFFFF, with large round amber #FFBF00 eyes dilated with longing, a pink #FFB6C1 nose with a tiny orange center dot, and tiny whiskers, staring hungrily at puffed-up, freshly grilled mochi (Japanese rice cakes) sizzling on a small ceramic tabletop charcoal brazier. Mochi's right front orange mitten paw slightly grips the blanket edge, while the left paw is pure white. At the tatami seating, a traveler in winter attire sits having just ordered, and an elderly shopkeeper in traditional apron prepares food at the counter. Soft transparent watercolor washes, gentle bleeding edges, visible textured paper grain, intimate candlelight, flickering warm orange glow, soft dancing shadows, subtle analog film noise, and an earthy palette of terracotta, olive green, warm browns, and gentle pastels. On a wooden wall post or corner signboard, traditional Japanese wooden shop signs in Traditional Chinese read '大阪名物' and '炭火烤年糕', alongside a clear, retro printed date-time display reading '2026-12-26 05:25 UTC'. Intimate, peaceful winter atmosphere. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "inspiration": "旅遊情報機構 Amadeus 在 2026 年 12 月的假期旅遊分析中指出，日本大阪成為全球成長最快的城市之一，展現亞洲二線與區域旅遊城市的強勁魅力。",
+    "news_inspiration": [
+      "美國洛杉磯加州大學研究團隊在 2026 年的奇趣科學回顧中指出，當地高速公路使加州鵪鶉在族群遺傳上出現分化，凸顯都市交通對野生動物的意想不到的影響。",
+      "奧地利航空於 2026 年 12 月宣布開通往返澳洲的直飛航線，進一步強化維也納作為歐洲國際航空樞紐的連結度。",
+      "旅遊情報機構 Amadeus 在 2026 年 12 月的假期旅遊分析中指出，日本大阪成為全球成長最快的城市之一，展現亞洲二線與區域旅遊城市的強勁魅力。",
+      "波札那在 2026 年 12 月迎來結合在地社區參與與保育回饋的新奢華野生動物旅宿開幕，並同步推動區域餐飲學校計畫。",
+      "希臘克里特島的 Rosewood Blue Palace 於 2026 年 12 月開放預訂，讓旅客能搭乘傳統木船探索海岸村落並體驗地中海文化。"
+    ],
+    "number": 3841,
+    "character_name": "麻糬",
+    "idea": "以水彩動漫插畫結合等距3D插圖構圖與底片顆粒質感，描繪圓滾滾的橘白貓麻糬在大阪老街巷弄的年糕鋪暖桌裡只露出呆萌大圓眼與粉紅鼻頭，緊盯桌上烤得膨脹的年糕，全場在溫暖燭光與大地色系映照下顯得格外靜謐。旅人剛在鋪內點完餐，麻糬則窩在棉被縫隙裡忍不住吞口水。"
   }
 ]
