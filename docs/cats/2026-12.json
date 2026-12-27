@@ -6014,5 +6014,36 @@
     "season": "winter",
     "is_seasonal": true,
     "title": "冰海伸掌的守望"
+  },
+  {
+    "prompt": "Oil painting with thick impasto brushstrokes and visible canvas texture in a crisp isometric composition inside a late-night letterpress workshop, no miniature effect. A four-legged black cat uses a front paw to nudge metal movable type on a vintage printing press, surrounded by stacks of bold two-tone mustard-yellow and deep-black newspapers with Traditional Chinese headlines and scattered bird feathers showing layered soft plumage, fine barbs, downy edges, and delicate overlapping quills. A printer leans over a desk proofreading a fresh sheet with a smiling expression. Hanging red paper lanterns cast a warm crimson glow and soft red-orange highlights across the ink-dark and ochre surfaces in a festive oriental night ambience. A wall clock and printed press ledger clearly display '2026-12-27 18:25 UTC' with high-impact graphic contrast. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "title": "鉛字與羽影之間",
+    "avoid_list": [
+      "四足貓低伏嗅聞",
+      "夜間海邊燈塔巡邏",
+      "歐亞水獺河畔對望",
+      "手工布料紋理混媒",
+      "絞染布紋與藍黃對比",
+      "銀白月光與金邊勾勒",
+      "角落UTC時間戳記",
+      "霓虹燈箱與體積光",
+      "橘白貓特寫凝視",
+      "傳統聚落夜巡燈火",
+      "復古建築窗框構圖",
+      "繁體中文防簡體警語"
+    ],
+    "inspiration": "original",
+    "comment_id": 8127408126,
+    "news_inspiration": [],
+    "number": 3853,
+    "story": "深夜的活版印刷廠裡，黑貓踏過滿地油墨與回收的羽飾，熟練地推開卡住的銅模。印刷師傅被這聲輕響逗笑，順手將剛印好的黃黑雙色號外鋪在桌角。紅燈籠把鉛字映得發亮，彷彿整座城市的心跳都在此刻被校準。",
+    "idea": "以油畫風格呈現的等距攝影構圖，一隻四足黑貓正用前爪撥弄老式印刷機的鉛字盤，周圍堆滿黃黑雙色調的報紙與散落的鳥羽，紅燈籠暖光在墨黑與赭黃色塊間流轉。印刷工人在一旁低頭校稿，整體筆觸帶有細膩的羽毛肌理。",
+    "style_picks": {
+      "art_style": "Oil Painting",
+      "composition": "Isometric Photography",
+      "lighting": "Red Lantern Glow",
+      "texture": "Feather Texture",
+      "color_palette": "Yellow and Black Duotone"
+    }
   }
 ]
