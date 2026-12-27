@@ -36557,5 +36557,13 @@
     "timestamp": "2026-12-27 07:09 UTC",
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-27_0709_UTC.webp",
     "status": "success"
+  },
+  {
+    "timestamp": "2026-12-27 10:25 UTC",
+    "status": "failed",
+    "url": null,
+    "error": "codex failed (codex-image-service request failed: <urlopen error [Errno -5] No address associated with hostname>); nanobanana fallback also failed: Failed to generate any images - All models failed. Last error: [Errno -5] No address associated with hostname",
+    "number": null,
+    "model": "all failed"
   }
 ]
