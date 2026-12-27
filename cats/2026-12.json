@@ -6045,5 +6045,41 @@
       "texture": "Feather Texture",
       "color_palette": "Yellow and Black Duotone"
     }
+  },
+  {
+    "prompt": "Chinese papercut art in an ultra wide angle 12-18mm composition with dramatic perspective distortion and expansive field of view, depicting a four-legged black cat on a grassy wildlife overpass nudging fallen leaves with its front paw. Layered red and gold paper silhouettes form rusted weathered metal bridge trusses, oxidized patina, peeling paint layers, and aged industrial decay with warm orange-brown corrosion, while highway traffic below becomes fine gold lines. Festive red and gold palette with auspicious Chinese red dominance, bright gold accents, and celebratory warmth. Harsh direct on-camera flash creates blown-out highlights, hard shadows, coin-like gleaming cutout edges, shadow depth, and a raw candid snapshot look. Crisp timestamp overlay reading '2026-12-27 19:42 UTC' in the corner. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "comment_id": 8128902934,
+    "story": "鋼鐵橋架覆蓋著斑駁的鐵鏽舊化紋理，卻在中國紅金剪紙的裁切下顯得熱鬧而堅定。下方車流化作細碎金線，黑貓踩過草坡替晚歸的山貓探路。閃光燈直打讓每一道紙雕邊緣都亮得像剛鑄好的銅錢。",
+    "number": 3854,
+    "avoid_list": [
+      "四足貓低伏嗅聞",
+      "夜間海邊燈塔巡邏",
+      "歐亞水獺河畔對望",
+      "手工布料紋理混媒",
+      "絞染布紋與藍黃對比",
+      "銀白月光與金邊勾勒",
+      "角落UTC時間戳記",
+      "霓虹燈箱與體積光",
+      "橘白貓特寫凝視",
+      "傳統聚落夜巡燈火",
+      "復古建築窗框構圖",
+      "繁體中文防簡體警語"
+    ],
+    "style_picks": {
+      "art_style": "Papercut Art",
+      "composition": "Ultra Wide Angle",
+      "lighting": "Direct Flash",
+      "texture": "Rust / Weathered",
+      "color_palette": "Festive Red and Gold"
+    },
+    "idea": "以剪紙藝術呈現超廣角畫面，一隻四足黑貓正用前掌撥動橫跨鏽蝕高速公路的野生動物通道上的落葉，紅金紙層在直打閃光燈下投射出銳利陰影。",
+    "title": "鏽橋紅金貓徑",
+    "inspiration": "美國加州阿古拉希爾斯（Agoura Hills, California）啟用了橫跨10線道高速公路的瓦利斯·安嫩伯格野生動物通道（Wallis Annenberg Wildlife Crossing），讓美洲獅、山貓與鹿群能安全通行。",
+    "news_inspiration": [
+      "美國加州阿古拉希爾斯（Agoura Hills, California）啟用了橫跨10線道高速公路的瓦利斯·安嫩伯格野生動物通道（Wallis Annenberg Wildlife Crossing），讓美洲獅、山貓與鹿群能安全通行。",
+      "澳洲凱恩斯（Cairns, Australia）外海的大堡礁海域被潛水員發現一處面積約半個足球場大小的巨型珊瑚群落，可能已存活數個世紀。",
+      "英國布拉德福德（Bradford, England）一座清真寺為50歲以上男性開設每週彼拉提斯課程，參與人數從約7人成長至約25人並引發各地仿效。",
+      "美國史丹佛大學（Stanford, California）研究人員發現海鞘中的天然化合物在老化小鼠實驗中展現改善記憶、減輕腦部發炎與促進毛髮生長的潛力。"
+    ]
   }
 ]
