@@ -1324,6 +1324,26 @@
       "zh": "風格化3D動畫電影",
       "en": "Stylized 3D Animated Film",
       "prompt": "stylized 3D animated feature film still, expressive characters with exaggerated appealing proportions and large emotive eyes, smooth subsurface-scattered skin, richly detailed cinematic set, warm global illumination, polished family-animation studio rendering"
+    },
+    {
+      "zh": "書法墨環武俠海報",
+      "en": "Ink-Ring Wuxia Poster",
+      "prompt": "ink-ring wuxia poster, martial hero framed by a giant sweeping circular calligraphy brushstroke, ensō-like ink ring with splattered dry-brush edges, stark off-white ground with bold black ink and red seal accents, dynamic cinematic swordsman pose, minimalist Eastern action poster design"
+    },
+    {
+      "zh": "縫綴麻布相片拼貼人像",
+      "en": "Stitched Burlap Photo Collage Portrait",
+      "prompt": "stitched burlap photo collage portrait, fragmented photographic pieces of a face sewn onto coarse hessian cloth, visible hand stitches and loose threads joining misaligned strips, frayed fabric edges and tape scraps, tactile analog mixed-media artwork"
+    },
+    {
+      "zh": "揉紙摺紙公仔攝影",
+      "en": "Crumpled Paper Origami Figurine Photography",
+      "prompt": "crumpled paper origami figurine photography, small characters folded and scrunched from wrinkled paper, soft creased surfaces and torn edges, staged in a real-world tabletop setting, shallow depth of field, gentle natural light, handmade whimsical storytelling"
+    },
+    {
+      "zh": "日常物件微型居所",
+      "en": "Everyday-Object Miniature Dwelling",
+      "prompt": "everyday-object miniature dwelling, a common item such as a mitten, thread spool or gift box transformed into a tiny house, cut-open doorways and windows revealing a cozy furnished room lit by warm lamps, material of the object preserved, whimsical macro photography"
     }
   ],
   "composition": [
@@ -1601,6 +1621,11 @@
       "zh": "上下疊坐構圖",
       "en": "Stacked Totem Composition",
       "prompt": "stacked totem composition, several characters or animals perched one on top of another in a vertical column, each balanced on the head or shoulders of the one below, centered upright tower silhouette, playful vertical stacking"
+    },
+    {
+      "zh": "屋頂城景棲坐構圖",
+      "en": "Rooftop Perch over Cityscape",
+      "prompt": "rooftop perch over cityscape, figure sitting or crouching on the edge of a high roof in one side of the foreground, sprawling town panorama spread out below, open sky filling the rest of the frame, contemplative elevated viewpoint"
     }
   ],
   "lighting": [
@@ -1748,6 +1773,11 @@
       "zh": "紅燈籠暖光",
       "en": "Red Lantern Glow",
       "prompt": "red lantern glow, warm crimson light spilling from hanging paper lanterns, soft red-orange cast on faces, festive oriental night ambience"
+    },
+    {
+      "zh": "暖窗透光對比",
+      "en": "Warm Interior Glow Through Openings",
+      "prompt": "warm interior glow through openings, small lamps casting amber-orange light outward from doors and windows, cozy lit interior contrasted against a cool dark exterior shell or environment, inviting inside-out illumination"
     }
   ],
   "texture": [
@@ -2075,6 +2105,11 @@
       "zh": "粗針織毛衣質感",
       "en": "Chunky Knit Sweater Texture",
       "prompt": "chunky knit sweater texture, thick woolen yarn, visible cable-knit stitches, soft cozy tactile feel"
+    },
+    {
+      "zh": "狂草飛白墨痕",
+      "en": "Dry-Brush Calligraphy Strokes",
+      "prompt": "dry-brush calligraphy strokes texture, wild cursive ink sweeps with flying-white streaks where the bristles split, broken scratchy edges revealing paper beneath, energetic gestural brush marks, raw expressive sumi energy"
     }
   ],
   "color_palette": [
