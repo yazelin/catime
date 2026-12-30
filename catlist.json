@@ -36764,5 +36764,16 @@
     "timestamp": "2026-12-30 09:25 UTC",
     "number": 3871,
     "title": "枯枝上的電報信使"
+  },
+  {
+    "character_name": "船長",
+    "character": "captain",
+    "inspiration": "original",
+    "title": "燈塔海圖夜巡",
+    "timestamp": "2026-12-30 13:25 UTC",
+    "status": "success",
+    "number": 3872,
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-30_1325_UTC.webp"
   }
 ]

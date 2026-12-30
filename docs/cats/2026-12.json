@@ -6647,5 +6647,38 @@
       "color_palette": "Gold and Black Luxury"
     },
     "prompt": "A 35mm documentary photograph of a mixed-media driftwood assemblage sculpture of a four-legged cat, perched sitting on a gnarled, weathered dead tree branch stretching outside the wooden window of an old historic telegraph office at night. The cat sculpture leans its head downward, curiously sniffing a curling, newly delivered ribbon of brass telegraph tape that spills out from the rustic window sill. The sculpture is painstakingly handcrafted from charred black driftwood, aged wood pieces, textured raw clay, and gilded ceramic shards, revealing rough natural wood grain, cracks, and rustic joint work fused with luxurious metallic gold accents and dark glazed ceramic fragments. The cat's four legs and perched posture rest securely on the branch sweeping diagonally across the frame, framed by sparse bare twigs. Outside the aged window with peeling paint and warm incandescent interior light, a distant night sky reveals a soft, colorful nebula-like cosmic glow of purple, indigo, and amber with faint luminous particles. A small weathered brass plate attached to the wooden window ledge, right beside the brass telegraph ribbon, is visibly etched with the clear text '2026-12-30 09:25 UTC'. Slightly low-angle shot, 35mm lens, f/2.2, natural night ambient illumination with golden rim lighting catching the sculpture's gold and clay contours, realistic film texture, shallow depth of field, authentic photography of a land-art sculpture installation. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
+  },
+  {
+    "idea": "以新中式觀音聖像插畫風格呈現，在臨海高聳燈塔的穆夏式神龕拱框窗前，獨眼虎斑貓「船長」俯身於青石案台，以厚實的白前爪壓按住隨風翻捲的航海圖卷，神情堅毅地審視海圖上的島礁航線。",
+    "character_name": "船長",
+    "comment_id": 8222413086,
+    "avoid_list": [
+      "角落UTC時間戳記",
+      "對稱正面構圖",
+      "四足貓前爪撥弄",
+      "浮標與水波互動",
+      "花卉與植物疊層",
+      "冷暖互補雙色調",
+      "黑貓蹲伏觀察",
+      "校準與監測隱喻",
+      "繁體正體字警語",
+      "復古工坊與碼頭",
+      "極端微距與俯瞰",
+      "光影折射與閃光"
+    ],
+    "inspiration": "original",
+    "character": "captain",
+    "title": "燈塔海圖夜巡",
+    "news_inspiration": [],
+    "prompt": "A sacred neo-Chinese Guanyin icon-inspired illustration with Mucha-style Art Nouveau arched framing, depicting a large, stocky four-legged brown classic tabby cat named 'Captain' crouched on a weathered bluestone altar table at the high open-arched window of a seaside lighthouse during a stormy night. The cat is fully a literal animal, large and muscular with coarse, scruffy brown #5C4033 fur and bold black #1A1A1A stripes, leaning forward on all fours, pressing its heavy white mitten front paws down firmly on an antique, wind-curled parchment navigation chart spread across the stone surface. The cat's left eye (viewer's left) is completely covered by a natural dark fur marking #2B1B0E over the eye socket with no eye visible (strictly natural fur, no fabric, no patch, no straps). Its right eye (viewer's right) is a single, piercing emerald green #50C878 eye gazing intently down at the map's reef markings and island routes. It has a prominent V-shaped notch in its left ear, a distinctive dark M-mark on its forehead, white #FFFFFF chest bib, white mitten paws, long wild white whiskers, and a faded red #CD5C5C bandana tied loosely around its neck. Intricate gilded gold linework, mineral pigments, ink-wash cloud textures, and ornamental Art Nouveau floral, wave, and lotus motifs encircle the sacred rounded shrine arch framing the composition. Behind the lighthouse window, an enormous glowing moon disc fills the nocturnal sky, pouring out a vivid dual-tone palette of cold ice-blue and hot crimson-scarlet illumination, creating radiant glowing filaments, streaming light threads, and swirling silk-like luminous vapors. In the background far below, stormy dark ocean waves crash against rocky reefs, illuminated by distant sea foam and lighthouse light. On the front carved edge of the bluestone table, the text '2026-12-30 13:25 UTC' is inscribed clearly in elegant, crisp lettering integrated with gilded ornamental scrollwork. Devotional, majestic, serene, rich gold leaf detailing, intricate line art, balanced symmetry of a divine bodhisattva altar layout. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "style_picks": {
+      "art_style": "Neo-Chinese Guanyin Icon Illustration",
+      "composition": "Mucha Arched Frame Composition",
+      "lighting": "Giant Moon Glow",
+      "texture": "Glowing Filament Flow",
+      "color_palette": "Crimson and Ice Blue"
+    },
+    "story": "巨月如輪，灑落澄澈的冰藍與緋紅光華，照亮燈塔頂端的海圖案台。老船長立於高處，迎著呼嘯海風，正用前爪穩穩按住古舊的海路輿圖，銳利的翠綠右眼凝視著圖上的暗礁標記與遠方海面。褪色的紅頭巾與長白鬍鬚在發光絲流般的雲氣中飄揚，牠如同守護海域的威嚴尊者，為深夜風浪中的漁船指引歸途。",
+    "number": 3872
   }
 ]
