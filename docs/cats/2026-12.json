@@ -6680,5 +6680,38 @@
     },
     "story": "巨月如輪，灑落澄澈的冰藍與緋紅光華，照亮燈塔頂端的海圖案台。老船長立於高處，迎著呼嘯海風，正用前爪穩穩按住古舊的海路輿圖，銳利的翠綠右眼凝視著圖上的暗礁標記與遠方海面。褪色的紅頭巾與長白鬍鬚在發光絲流般的雲氣中飄揚，牠如同守護海域的威嚴尊者，為深夜風浪中的漁船指引歸途。",
     "number": 3872
+  },
+  {
+    "avoid_list": [
+      "角落UTC時間戳記",
+      "對稱正面構圖",
+      "四足貓前爪撥弄",
+      "浮標與水波互動",
+      "花卉與植物疊層",
+      "冷暖互補雙色調",
+      "黑貓蹲伏觀察",
+      "校準與監測隱喻",
+      "繁體正體字警語",
+      "復古工坊與碼頭",
+      "極端微距與俯瞰",
+      "光影折射與閃光"
+    ],
+    "character_name": "墨墨",
+    "character": "momo",
+    "style_picks": {
+      "art_style": "Chromolithography",
+      "composition": "Centered Subject Composition",
+      "lighting": "Dappled Light",
+      "texture": "3D Render",
+      "color_palette": "Purple, Black and White"
+    },
+    "number": 3873,
+    "news_inspiration": [],
+    "inspiration": "original",
+    "title": "藍圖上的暗影校對",
+    "idea": "以彩色石版印刷結合3D渲染質感的視覺風格，採用居中主體構圖呈現戴著左耳金環、胸前白毛與尾端深灰環紋的純黑短毛貓墨墨，牠四肢伏在美術館雕塑展台的高處角落，正以金琥珀色雙眼專注凝視並嗅聞一卷展開的古老建築藍圖。透過紫黑白三色調與百葉窗灑落的斑駁光影，勾勒出緞面黑毛下隱約泛出的深棕暖調與顯眼白鬚。",
+    "story": "閉館後的美術館只剩紫黑白三色的靜謐輪廓，墨墨像影子般掠上高聳的石膏底座，用鼻子輕輕核對藍圖上的拱門線條。牠偶爾停下動作，讓斑駁光影落在胸前的白毛領結上，彷彿在替策展人校準空間的呼吸。直到遠處傳來守衛的腳步聲，牠才甩了甩帶環紋的尾巴，優雅地縮回暗影之中。",
+    "comment_id": 8223871792,
+    "prompt": "An ornate chromolithograph fused with polished 3D render aesthetics (Cinema 4D aesthetic, multi-layered vintage print texture, smooth materials, clean geometry, soft global illumination) depicting Momo, a sleek, slender four-legged solid-black Bombay-style shorthair cat with satin-sheen fur showing faint warm brown undertones in the light. In the viewer's perspective, attached to Momo's left ear is a single tiny 3mm gold hoop earring #FFD700 at the mid-ear edge (no earring on right ear). On the ventral chest is a tiny, natural white fur locket tuft #FFFFFF (no collar, no bandana). The tip of the cat's tail has a single dark-grey #696969 ring and curls slightly upward. Large luminous golden-amber #D4A017 eyes, long prominent white whiskers. The cat is fully on four paws, perched low on the corner of a high museum plaster sculpture pedestal in a centered, symmetrical iconic composition. Momo leans forward with an attentive, inquisitive expression, sniffing and examining an unfurled ancient architectural blueprint roll spread across the top surface, displaying delicate archway lines and traditional drafting details. Ornate Victorian-era poster composition with decorative border elements and balanced symmetrical framing. Dappled light and soft mottled shadow patterns filter through louvered blinds across the scene, cutting through the quiet, shadowed museum gallery where classical plaster statues, arches, and high pedestals are visible in the background. Rich tricolor palette dominated by deep violet and purple tones, velvety black shadows, and crisp white highlights with gold accents on the earring, blueprint margins, and amber eyes. At the bottom-center margin of the decorative poster frame, cleanly printed in crisp typography, is the text: '2026-12-30 14:19 UTC', accompanied by Traditional Chinese decorative lettering '美術館之夜 — 墨墨' on the plaque. High artistic craftsmanship, rich ink layering, graphic elegance, direct iconic centered presentation. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
   }
 ]
