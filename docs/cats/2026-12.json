@@ -6750,5 +6750,41 @@
     "idea": "以童話水彩繪本呈現的微縮立體模型場景中，一隻玳瑁貓正鑽進日內瓦卡車貨斗旁的金色磁力陷阱箱嗅探，四周在暴風雪朦朧與棉花糖雲朵般的粉金氣霧中透出黑金奢華光澤。",
     "comment_id": 8229003071,
     "number": 3874
+  },
+  {
+    "inspiration": "在百慕達的聖喬治（St. George's），當地籌劃以全新的40英尺洋蔥降落活動迎接2027年跨年夜，展現獨特的海島節慶傳統。",
+    "idea": "以油畫筆觸描繪一隻四腳橘白貓在百慕達聖喬治跨年廣場的暴風雪朦朧中，透過強制透視伸向前爪試圖觸碰巨大的充氣PVC紫橘色洋蔥裝置，畫面以橘紫互補色營造濃厚張力。",
+    "story": "當寒風捲起海島罕見的雪霧，鎮上的橘白貓在巨型充氣洋蔥降落前躍上欄杆，前肢在鏡頭前被誇張放大。人群在紫羅蘭色的暮靄中仰望倒數，彷彿整座港灣都為這顆發光的節慶洋蔥屏息。貓咪緊盯著微微晃動的PVC表層，替2027年的第一聲鐘響拉開荒誕又溫柔的序幕。",
+    "comment_id": 8235053366,
+    "number": 3875,
+    "style_picks": {
+      "art_style": "Oil Painting",
+      "composition": "Forced Perspective Reach",
+      "lighting": "Snowstorm Haze",
+      "texture": "Inflatable PVC",
+      "color_palette": "Orange and Violet Complementary"
+    },
+    "title": "洋蔥降臨前的貓",
+    "news_inspiration": [
+      "位於太平洋吉里巴斯的聖誕島（Kiritimati）率先迎接2027年跨年倒數，成為全球最早進入新年的地區之一。",
+      "在美國奧勒岡州本德與波特蘭，多座兒童博物館與航空博物館在歷經風災與疫情低谷後迎來重建與開幕熱潮，為社區增添溫暖亮點。",
+      "在百慕達的聖喬治（St. George's），當地籌劃以全新的40英尺洋蔥降落活動迎接2027年跨年夜，展現獨特的海島節慶傳統。",
+      "在墨西哥，有牙醫開始接受可收集的寶可夢卡牌作為牙科治療的付款方式，引發社群熱議。"
+    ],
+    "avoid_list": [
+      "四足黑貓蹲伏",
+      "金箔鑲邊與飾框",
+      "穆夏式拱框構圖",
+      "前爪撥弄物件",
+      "俯身嗅聞物品",
+      "微縮立體模型",
+      "冷冽冰藍緋紅對比",
+      "角落 UTC 時間戳記",
+      "奢華黑金光澤",
+      "奇幻光影與星塵",
+      "傳統工藝混搭",
+      "老街與歷史建築"
+    ],
+    "prompt": "Oil painting with thick impasto brushstrokes and visible canvas texture, forced perspective composition with exaggerated foreshortening and dynamic confrontational framing. A four-legged orange-and-white cat perched on a railing in St. George's Square, Bermuda thrusts a magnified front paw toward the camera as if trying to touch a massive, puffy, high-gloss inflatable PVC onion sculpture glowing in orange and violet. Heavy falling snow veil, muted diffused daylight, cold blue-white flurries, and deep violet harbor twilight create high tension between vivid warm orange and deep purple complementary colors. Distant countdown crowd and harbor lights are obscured by snowstorm fog. A glowing digital banner on the square reads '2026-12-30 21:19 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字)."
   }
 ]
