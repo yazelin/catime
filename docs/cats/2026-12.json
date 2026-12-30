@@ -6580,5 +6580,41 @@
       "texture": "Translucent Resin",
       "color_palette": "Crimson and Ice Blue"
     }
+  },
+  {
+    "style_picks": {
+      "art_style": "Christmas Ornament Diorama",
+      "composition": "Knolling Photography",
+      "lighting": "Volumetric Light",
+      "texture": "Clay / Ceramic",
+      "color_palette": "Lavender and Mountain Green"
+    },
+    "number": 3870,
+    "idea": "以聖誕裝飾球微縮模型呈現的場景，一隻四足虎斑貓正沿著橫跨高速公路的生態廊道模型嗅探前方的微型松果，周圍零件以Knolling排列攝影整齊陳列於薰衣草紫與山林綠背景上。黏土與陶瓷質感在柔和體積光照射下顯得溫潤細膩。",
+    "prompt": "Flat lay overhead knolling photograph of a transparent glass Christmas bauble diorama on a lavender and mountain green surface, enclosing a miniature wildlife overpass over a highway with tiny deer on a distant ramp and a quadruped tabby cat crouching on matte terracotta roadbed sniffing a miniature pinecone. Disassembled ceramic guardrails, streetlights, and clay shrubs are arranged at 90-degree angles in a clean grid around the bauble, with a neat printed archive label reading '2026-12-30 06:14 UTC'. Shot on a 50mm lens, f/4, natural studio lighting, subtle film grain, cinematic glass reflections, volumetric light rays and dust motes casting soft shadows, sculpted clay and handmade ceramic textures with minor imperfections, warm earthy tones balanced by soft violet blooms and deep forest greens. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "角落UTC時間戳記",
+      "對稱正面構圖",
+      "四足貓前爪撥弄",
+      "浮標與水波互動",
+      "花卉與植物疊層",
+      "冷暖互補雙色調",
+      "黑貓蹲伏觀察",
+      "校準與監測隱喻",
+      "繁體正體字警語",
+      "復古工坊與碼頭",
+      "極端微距與俯瞰",
+      "光影折射與閃光"
+    ],
+    "inspiration": "美國洛杉磯啟用全球規模最大的瓦利斯安嫩伯格野生動物廊道（Wallis Annenberg Wildlife Crossing），橫跨文圖拉高速公路以協助動物安全通行。",
+    "comment_id": 8212076458,
+    "news_inspiration": [
+      "美國洛杉磯啟用全球規模最大的瓦利斯安嫩伯格野生動物廊道（Wallis Annenberg Wildlife Crossing），橫跨文圖拉高速公路以協助動物安全通行。",
+      "瑞士高山滑雪選手馬可·奧德馬特（Marco Odermatt）在美國科羅拉多州比弗克里克舉行的世界盃男子大曲道奪冠，締造瑞士選手生涯第56勝紀錄。",
+      "中國北京舉行的世界泳聯短道游泳錦標賽中，美國與匈牙利選手共刷新五項世界紀錄，涵蓋個人與接力項目。",
+      "阿拉伯聯合大公國阿布達比大獎賽上，紅牛車隊車手馬克斯·維斯塔潘（Max Verstappen）第六度奪冠，刷新亞斯碼頭賽道勝場紀錄。"
+    ],
+    "story": "微縮球體封存了文圖拉高速公路上方的綠意橋梁，幾隻迷你鹿群走在遠端坡道，虎斑貓則低身踏過粗糙的陶土路基。拆解出的護欄、路燈與植栽依直角整齊排開，像一份等待組裝的冬日地理檔案。體積光穿過半透明球殼，在山林綠底板上拉出靜謐的剪影。",
+    "title": "綠橋上的冬日球景"
   }
 ]
