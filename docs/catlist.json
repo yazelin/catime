@@ -36844,5 +36844,18 @@
     "inspiration": "在哥斯大黎加，保育團體於樹冠層架設了 410 座繩索橋，協助樹懶等野生動物避開地面與電線危險。",
     "status": "success",
     "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-31_1025_UTC.webp"
+  },
+  {
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-31_1425_UTC.webp",
+    "status": "success",
+    "inspiration": "original",
+    "season": "winter",
+    "number": 3880,
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "is_seasonal": true,
+    "character": "captain",
+    "title": "寒夜鏡影守浪人",
+    "character_name": "船長",
+    "timestamp": "2026-12-31 14:25 UTC"
   }
 ]
