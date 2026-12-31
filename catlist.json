@@ -36857,5 +36857,14 @@
     "title": "寒夜鏡影守浪人",
     "character_name": "船長",
     "timestamp": "2026-12-31 14:25 UTC"
+  },
+  {
+    "status": "success",
+    "title": "琥珀鏡影與柑橘夜",
+    "number": 3881,
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "inspiration": "original",
+    "timestamp": "2026-12-31 18:25 UTC",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-31_1825_UTC.webp"
   }
 ]
