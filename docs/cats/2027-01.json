@@ -198,5 +198,36 @@
       "丹麥（Denmark）部分民眾戴上造型奇特的帽子跳入北海，以充滿趣味的傳統方式迎接新的一年。",
       "英國（England, UK）一所中學打造的迷你帆船計畫「Mr. Boat-Jangles」在歷經197天航行後順利返抵當地。"
     ]
+  },
+  {
+    "story": "深夜的山林公車站早已沒有末班車，唯有路燈下的苔蘚與菌菇散發微弱的生物發光。四足黑貓低頭嗅探著孢子留下的路線，彷彿在替迷路的旅人校對下一站的方位。金線描繪的輪廓在雙色鉛筆的層疊中微微顫動，把等待變成一場安靜的儀式。",
+    "title": "菌菇站牌的守夜人",
+    "avoid_list": [
+      "前爪撥弄物件",
+      "鏡像異我構圖",
+      "莫蘭迪低飽和色調",
+      "橘紫互補色張力",
+      "霓虹螢光夜光",
+      "黃銅齒輪機械機關",
+      "蕾絲鏤空紋理",
+      "跨年煙火與倒數",
+      "海港與碼頭夜景",
+      "手作機關偶風格",
+      "暴風雪與寒霧籠罩",
+      "UTC時間戳銘牌"
+    ],
+    "style_picks": {
+      "art_style": "Colored Pencil Drawing",
+      "composition": "Symmetrical Composition",
+      "lighting": "Bioluminescence",
+      "texture": "Gilded Ink Outline",
+      "color_palette": "Duotone"
+    },
+    "prompt": "Colored pencil illustration with visible pencil grain, layered hues, and rough sketchbook paper texture, featuring a perfectly symmetrical composition, centered subject, mirror-like balance, and architectural framing. A four-legged black cat crouches on mossy stone steps beside a vintage mountain bus stop sign, sniffing glowing mushrooms. Gilded ink outline texture with fine black brush lines edged with metallic gold and lustrous gilt contours defines the cat, steps, and ornamental hand-drawn detailing on a dark ground. Duotone color treatment limited to deep ocean blue and amber gold weaves bioluminescent lighting, organic glow from living organisms, deep blue-green radiance, underwater phosphorescence, and ethereal natural light across the night forest scene. The vintage sign displays a Traditional Chinese bus stop label and clearly reads '2027-01-01 20:25 UTC'. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "idea": "以描金墨線勾勒的色鉛筆畫呈現對稱構圖，一隻四足黑貓正伏在老式公車站牌旁的苔蘚石階上嗅聞發光的菌菇，四周由深海藍與琥珀金雙色調交織出生物發光。",
+    "inspiration": "original",
+    "news_inspiration": [],
+    "number": 3889,
+    "comment_id": 8290203313
   }
 ]
