@@ -128,5 +128,38 @@
     "news_inspiration": [],
     "story": "深夜的鶯歌老窯坊裡，熟睡的修瓷師傅還未醒來，白貓卻順著月光躍上工作台，在散落的青花瓷片之間靈巧穿梭、替師傅丈量拼貼的縫隙。亮面漆皮的皮革捲尺與釉彩罐被撞得錯落有致，宛如一場無聲卻張力十足的街頭夜襲。天亮前，這場荒誕又俐落的夜間作業，只留下幾道淡淡的爪印與對齊的藍白紋路。",
     "idea": "以GTA風格描繪一隻四足白貓在傳統陶瓷修復工作坊的長桌上跳躍踩踏瓷片，周圍散點平鋪著青花藍白碎瓷與亮面漆皮工具包，冷冽月光自天窗灑落並在釉面與漆皮上折射出銳利高光。"
+  },
+  {
+    "character_name": "船長",
+    "inspiration": "original",
+    "character": "captain",
+    "story": "退休老水手「船長」趁著午後微涼爬上燈塔最高處，用銳利的翠綠右眼替下方躲雨的巷弄貓群盯緊海風動向。紅外線鏡頭把山林綠葉片染成夢幻的薰衣草紫，連蓬亂白鬍鬚與粗壯船舵尾巴都在柔光裡顯得格外威風。只要樓下魚販不把新鮮漁獲抬出來，牠就能一路穩穩守到黃昏。",
+    "prompt": "Infrared candid photograph, 35mm lens, f/2.8, film grain, eye-level frontal composition, straight-on symmetrical view, subject facing camera directly, neutral honest perspective, confrontational balance. Captain, a large muscular stocky brown classic tabby cat with bold black stripes, M-mark on forehead, scruffy coarse uneven fur, white chest bib, white mitten paws on all four feet, and a thick sturdy tail, stands firmly on all fours atop a lighthouse railing patrolling into the wind. From viewer perspective, his left eye is permanently concealed by a natural dark-pigmented fur patch over the eye socket (no fabric, leather, or straps), his single right eye is piercing emerald green, his left ear has a prominent V-shaped notch, and a faded red bandana is tied loosely around his neck. Soft diffused natural light under an overcast sky, even illumination, no harsh shadows, gentle tones. Behind him, infrared photography renders white foliage and soft violet blooms against deep forest and hillside greens, beneath a dark sky filled with cotton candy cloud texture, fluffy pastel pink and blue cumulus puffs, marshmallow-like softness, and whimsical volumetric clouds. Small timestamp text '2027-01-01 15:25 UTC' printed cleanly in the upper corner. No humans, no anthropomorphic features, no sleek fur, no fabric eye patch. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "news_inspiration": [],
+    "title": "紫雲下的燈塔守望",
+    "comment_id": 8284320253,
+    "number": 3887,
+    "avoid_list": [
+      "前爪撥弄物件",
+      "鏡像異我構圖",
+      "莫蘭迪低飽和色調",
+      "橘紫互補色張力",
+      "霓虹螢光夜光",
+      "黃銅齒輪機械機關",
+      "蕾絲鏤空紋理",
+      "跨年煙火與倒數",
+      "海港與碼頭夜景",
+      "手作機關偶風格",
+      "暴風雪與寒霧籠罩",
+      "UTC時間戳銘牌"
+    ],
+    "idea": "以紅外線攝影搭配平視正面構圖拍攝，壯碩的虎斑貓「船長」四腳穩踏在燈塔頂端欄杆上迎風巡視，深色眼罩、褪色紅頭巾與左耳V型缺口清晰可見，身後是山林綠植被與棉花糖雲朵般的薰衣草紫天空，在自然漫射光下呈現超現實卻寫實的色調反差。",
+    "style_picks": {
+      "art_style": "Infrared Photography",
+      "composition": "Eye-Level Frontal Composition",
+      "lighting": "Soft Diffused Natural Light",
+      "texture": "Cotton Candy Clouds",
+      "color_palette": "Lavender and Mountain Green"
+    }
   }
 ]
