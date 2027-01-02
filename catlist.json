@@ -36986,5 +36986,18 @@
     "model": "gpt-image-2 (codex-image-service / $imagegen)",
     "inspiration": "original",
     "is_seasonal": true
+  },
+  {
+    "season": "winter",
+    "url": "https://github.com/yazelin/catime/releases/download/cats-2027-01/cat_2027-01-02_1125_UTC.webp",
+    "status": "success",
+    "character": "lingling",
+    "inspiration": "original",
+    "model": "gpt-image-2 (codex-image-service / $imagegen)",
+    "character_name": "鈴鈴",
+    "is_seasonal": true,
+    "number": 3894,
+    "title": "冬雪與蕾絲的追逐曲",
+    "timestamp": "2027-01-02 11:25 UTC"
   }
 ]

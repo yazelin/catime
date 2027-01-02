@@ -372,5 +372,39 @@
       "UTC時間戳銘牌"
     ],
     "news_inspiration": []
+  },
+  {
+    "prompt": "Hyperrealistic anime illustration with a realistic-anime hybrid aesthetic, captured via an extreme 360-degree fisheye wide-angle lens with strong barrel distortion and exaggerated close-up foreground. On a snow-covered glass roof terrace of a greenhouse florist shop, the four-legged cat Lingling—an extraordinarily fluffy, cloud-like pure white longhair Ragdoll cat—is caught mid-action leaning forward, tilting her head playfully, and stretching out her front paw to pounce at a small winter yellow-spotted butterfly (yellow-spotted winter butterfly) perched on a pile of delicate lace openwork fabric, drying linen mats, and dried earth-toned flowers overflowing from a rustic terracotta and wicker basket in the snowy foreground. Lingling has pure, entirely white voluminous long fur with no markings, huge round sapphire-blue #0F52BA eyes occupying one-third of her face, a tiny pale pink #FFB6C1 nose and inner pink ears, and a pink #FF69B4 ribbon bow collar with a clearly visible, centered small golden #FFD700 bell beneath the bow knot. Her enormous feathery white plume tail swishes behind her, and pink paw pads peek out from chaotic paw prints in the melting, powdery snow. The ground shows tangled, round paw prints, scattered snow dust, and delicate translucent filigree lace scalloped edges caught on frozen branches and dried botanicals. In the background, curved greenhouse glass panels and snowy rooftop structures distort under the fisheye curvature, with a florist warmly smiling from an open attic window. Harsh, blinding midday sunlight casts strong, hard-edged shadows on the melting snow, terracotta pots, olive green frames, and warm brown wicker. Natural earthy tones mix with brilliant white snow. At the bottom right corner, a crisp digital timestamp reading '2027-01-02 11:25 UTC' is clearly rendered in small, clean sans-serif font. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "鏡像異我構圖",
+      "四足黑貓前爪撥弄",
+      "港口與海事場景",
+      "霓虹燈光疊加",
+      "苔蘚與植物覆蓋",
+      "對稱置中構圖",
+      "獨眼虎斑貓船長",
+      "復古工坊與修復桌",
+      "微距底片顆粒感",
+      "發光生物與菌菇",
+      "UTC時間戳銘牌"
+    ],
+    "season": "winter",
+    "idea": "在超寫實動漫風格中，透過超廣角魚眼鏡頭捕捉在鋪滿積雪的溫室花園玻璃頂棚露台上，極度蓬鬆的布偶貓「鈴鈴」戴著聖誕紅蝴蝶結鈴鐺項圈，正伸長前爪、歪著腦袋撲咬一隻停在蕾絲織物與枯黃乾花堆上的冬季黃斑蝶，在耀眼的硬光日照與融雪大地色系中留下混亂的蓬鬆腳印。",
+    "story": "花店的玻璃頂棚露台落滿冬雪，鈴鈴戴著鮮豔的聖誕紅蝴蝶結，在積雪中興奮地追逐一隻飛舞的冬蝶，結果一頭栽進晾曬蕾絲花墊與乾燥花的大地色藤籃旁。她被揚起的雪粉和蕾絲花邊絆了一下，清脆的鈴鐺聲在刺眼的冬日暖陽下迴盪，留下一串串圓滾滾、像梅花般的蓬鬆腳印。遠處花店店員正笑著探出頭來，看著這團像棉花糖般、正笨拙地伸爪捕捉光影與蝴蝶的小白貓。",
+    "inspiration": "original",
+    "style_picks": {
+      "art_style": "Hyperrealistic Anime",
+      "composition": "Fisheye Lens",
+      "lighting": "Harsh Midday Sun",
+      "texture": "Lace Openwork Texture",
+      "color_palette": "Earth Tones"
+    },
+    "comment_id": 8305795109,
+    "character": "lingling",
+    "character_name": "鈴鈴",
+    "is_seasonal": true,
+    "number": 3894,
+    "title": "冬雪與蕾絲的追逐曲",
+    "news_inspiration": []
   }
 ]
