@@ -265,5 +265,41 @@
     ],
     "title": "碎瓷與橘影迎新",
     "inspiration": "義大利羅馬在古羅馬競技場外吸引群眾歡呼迎新，同時市府為顧及寵物與野生動物而對部分煙火施放設限至1月6日。"
+  },
+  {
+    "idea": "以羊毛氈工藝塑形的三花貓在墨西哥城獨立紀念碑旁的露天長椅上追逐落下的液態金屬光點，畫面採用直式書法海報留白構圖，高飽和鮮豔色與倫勃朗光勾勒出絨毛與光影的強烈對比。",
+    "style_picks": {
+      "art_style": "Needle-Felted Wool Craft",
+      "composition": "Vertical Calligraphy Poster",
+      "lighting": "Rembrandt Lighting",
+      "texture": "Liquid Metal",
+      "color_palette": "High Saturation Vivid"
+    },
+    "title": "光影絨毛裡的羊年",
+    "prompt": "Vertical East Asian movie poster composition with generous negative space and a side calligraphy panel featuring subtle red seal accents, ornamental border elements, and clean English stamp text '2027-01-02 02:25 UTC'. At the center, a needle-felted wool craft calico cat figurine with soft fuzzy fiber texture and cozy tactile handmade plush detail crouches on a stone bench beside the Angel of Independence in Mexico City, nose touching falling liquid metal light droplets with mercury-like reflective flow, chrome dripping texture, and molten mirror finish rolling over the wool fibers. In the background, a drone light show forms a glowing array above a cheering crowd looking up. Dramatic Rembrandt lighting from a single 45-degree source casts a signature triangle of light on the shadowed cheek, strong chiaroscuro, high saturation vivid colors, bold vibrant hues, multi-layered depth. IMPORTANT: any text rendered in the image (date/time, title, signs, captions) must use Traditional Chinese (繁體中文 / 正體字) glyphs or English only. NEVER render Simplified Chinese (简体字).",
+    "avoid_list": [
+      "鏡像異我構圖",
+      "四足黑貓前爪撥弄",
+      "港口與海事場景",
+      "霓虹燈光疊加",
+      "苔蘚與植物覆蓋",
+      "對稱置中構圖",
+      "獨眼虎斑貓船長",
+      "復古工坊與修復桌",
+      "微距底片顆粒感",
+      "發光生物與菌菇",
+      "UTC時間戳銘牌"
+    ],
+    "number": 3891,
+    "inspiration": "墨西哥墨西哥市今年改以無人機與燈光秀在獨立紀念碑周邊慶祝2027年，吸引約20萬名民眾在無煙火的氛圍中歡度跨年。",
+    "comment_id": 8296807567,
+    "story": "無人機燈光秀在夜空排開璀璨陣列，廣場上聚滿抬頭仰望的人群，唯有這隻四足小貓蹲伏在石椅邊緣，專注地用鼻尖輕觸從光束折射出的鏡面反光。液態金屬般的流淌光澤沿著羊毛氈纖維滾落，彷彿把整座城市的跨年歡呼都揉進了暖呼呼的毛球裡。下方留白的書法墨韻替喧鬧的慶典留下一口靜謐的呼吸。",
+    "news_inspiration": [
+      "澳洲雪梨在雪梨歌劇院與港灣大橋上空施放跨年煙火，與全球民眾一同迎接2027年的到來。",
+      "墨西哥墨西哥市今年改以無人機與燈光秀在獨立紀念碑周邊慶祝2027年，吸引約20萬名民眾在無煙火的氛圍中歡度跨年。",
+      "加拿大溫哥華舉辦第107屆年度北極熊冬泳活動，吸引大批勇者跳入冰冷的太平洋海水開啟新年。",
+      "新加坡聚集超過1,100名祅教徒參與大會，透過文化與歷史交流展現該信仰在東方的傳承。",
+      "日本千葉縣船橋市在跨年倒數期間推出無人機燈光秀，於夜空中排出發光的山羊圖案迎接農曆羊年氛圍。"
+    ]
   }
 ]
